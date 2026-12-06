@@ -5,103 +5,59 @@ CALSCALE:GREGORIAN
 X-WR-CALDESC:Events collected from VisitArizona.com
 X-WR-CALNAME:Visit Arizona Events
 BEGIN:VEVENT
-SUMMARY:The North Pole Experience
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261205T191951Z
-UID:f9a43995da800bc45f8399f6@visitarizona-calendar
-DESCRIPTION:The North Pole Experience’s Trolley Launch Station is locate
- d on 500 acres of beautiful forest\, decorated with more than a million Ch
- ristmas lights. The perfect backdrop for Christmas. Families take a trolle
- y ride through the magic portal to Santa’s massive workshop and work wit
- h Santa and his elves\, building toys.\n\nEvent website: https://flagstaff
- .littleamerica.com/north-pole-experience/\n\nVisit Arizona listing: https:
- //www.visitarizona.com/events/the-north-pole-experience
-LAST-MODIFIED:20261205T191951Z
-LOCATION:Little America Hotel\, East Butler Avenue\, Flagstaff\, AZ\, USA
-URL:https://www.visitarizona.com/events/the-north-pole-experience
+SUMMARY:33rd Annual Chocolate Walk
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+DTSTAMP:20261206T191851Z
+UID:4978b82143ad7d6a6ef56384@visitarizona-calendar
+DESCRIPTION:Purchase your ticket\, receive map & collect chocolates. (choc
+ olate walk limited to 300).\n\nEvent website: https://www.oldtown.org/choc
+ olate.html\n\nVisit Arizona listing: https://www.visitarizona.com/events/3
+ 3rd-annual-chocolate-walk
+LAST-MODIFIED:20261206T191851Z
+LOCATION:Old Town Cottonwood\, North Main Street\, Cottonwood\, AZ\, USA
+URL:https://www.visitarizona.com/events/33rd-annual-chocolate-walk
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:33rd Annual Glendale Glitters
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20270102
-DTSTAMP:20261205T191951Z
-UID:cda2bccac1679cf2e11fa26d@visitarizona-calendar
-DESCRIPTION:Exquisite arrangement of lights\, complimented by interactive 
- features and holiday displays! Products from vendors\, holiday songs from 
- carolers\, and a visit with Santa!The Light display remains up until Janua
- ry 1st.\n\nEvent website: https://www.glendaleaz.gov/Play/Special-Events\n
- \nVisit Arizona listing: https://www.visitarizona.com/events/33rd-annual-g
- lendale-glitters
-LAST-MODIFIED:20261205T191951Z
-LOCATION:Murphy Park\, West Glendale Avenue\, Glendale\, AZ\, USA
-URL:https://www.visitarizona.com/events/33rd-annual-glendale-glitters
+SUMMARY:39th Annual APS Electric Light Parade
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+DTSTAMP:20261206T191851Z
+UID:9de0c0e9f197b7ba8c91ed2e@visitarizona-calendar
+DESCRIPTION:For more than three decades\, the APS Electric Light Parade ha
+ s been an event where families\, neighborhood groups and businesses from a
+ cross the city come together to celebrate the joy of the holiday season.\n
+ \nEvent website: https://www.phoenix.gov/administration/departments/parks/
+ classes-programs/featured-events/aps-electric-light-parade.html\n\nVisit A
+ rizona listing: https://www.visitarizona.com/events/39th-annual-aps-electr
+ ic-light-parade
+LAST-MODIFIED:20261206T191851Z
+URL:https://www.visitarizona.com/events/39th-annual-aps-electric-light-par
+ ade
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Dirt Expo
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-DTSTAMP:20261205T191951Z
-UID:4ae516eb92a4016d1e2e774b@visitarizona-calendar
-DESCRIPTION:Celebrates all forms of off-road adventure. Includes off-road 
- travel\, exploration\, and racing. For all adventurers\, whether you seek 
- the thrill of racing or serene backcountry exploration\, everyone is invit
- ed to be part of Arizona's original and largest off-road community gatheri
- ng. Experience the camaraderie\, excitement\, and passion that defines the
-  spirit of off-roading!\n\nEvent website: https://thedirtexpo.com/\n\nVisi
- t Arizona listing: https://www.visitarizona.com/events/the-dirt-expo
-LAST-MODIFIED:20261205T191951Z
-LOCATION:WestWorld of Scottsdale\, N Pima Rd\, Scottsdale\, AZ\, USA
-URL:https://www.visitarizona.com/events/the-dirt-expo
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:21st Annual Vail Jingle Trail
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261205T191951Z
-UID:c4c8669eb2e069795e1cf1b2@visitarizona-calendar
-DESCRIPTION:Enjoy a holiday themed race with course decorations\, cheering
-  and motivation from Mica Mountain Cross Country\, themed shirts\, and awa
- rds.\n\nEvent website: https://runsignup.com/Race/AZ/Tucson/VailJingleTrai
- l\n\nVisit Arizona listing: https://www.visitarizona.com/events/21st-annua
- l-vail-jingle-trail
-LAST-MODIFIED:20261205T191951Z
-LOCATION:Mica Mountain High School
-URL:https://www.visitarizona.com/events/21st-annual-vail-jingle-trail
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vrbo Fiesta Bowl Football Classic
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261205T191951Z
-UID:1406510439e86d6853056bb6@visitarizona-calendar
-DESCRIPTION:An annual American college football bowl game. The Vrbo Fiesta
-  Bowl is a must-see postseason game\, with some of college football’s mo
- st memorable moments and signature games\, taking place in the Valley of t
- he Sun.\n\nEvent website: https://www.fiestasportsfoundation.org/\n\nVisit
-  Arizona listing: https://www.visitarizona.com/events/vrbo-fiesta-bowl-foo
- tball-classic
-LAST-MODIFIED:20261205T191951Z
-LOCATION:State Farm Stadium\, Cardinals Drive\, Glendale\, AZ\, USA
-URL:https://www.visitarizona.com/events/vrbo-fiesta-bowl-football-classic
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:2025 Taco Bell New Year’s Eve Downtown Bowl Bash
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261205T191951Z
-UID:d104c3721bf1bc4536858a03@visitarizona-calendar
-DESCRIPTION:Live music throughout the night\, headlined by the Lucky Devil
- s Band! A Silent Disco\, presented by Tucson Federal Credit Union. Food tr
- ucks and beer stations throughout the area to keep you fueled up for the b
- ig countdown to the taco touchdown. When the clock strikes 12:00:00 a big 
- taco is lowered from the sky to welcome 2026!\n\nEvent website: https://th
- earizonabowl.com/event/2025-taco-bell-new-years-eve-downtown-bowl-bash/\n\
- nVisit Arizona listing: https://www.visitarizona.com/events/2025-taco-bell
- -new-year-s-eve-downtown-bowl-bash
-LAST-MODIFIED:20261205T191951Z
-LOCATION:Jácome Plaza\, North Stone Avenue\, Tucson\, AZ\, USA
-URL:https://www.visitarizona.com/events/2025-taco-bell-new-year-s-eve-down
- town-bowl-bash
+SUMMARY:Colossal Vail 50/50
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+DTSTAMP:20261206T191851Z
+UID:bf54f747e694eeac359942f6@visitarizona-calendar
+DESCRIPTION:An ultra run on portions of the Arizona Trail near the communi
+ ty of Vail (24 miles southeast of Tucson). It is the first leg in the[Sout
+ hern Arizona Triple 50](https://runazt.org/southern-arizona-triple-50/). S
+ tarting and finishing at Colossal Cave Mountain Park\, the 50-mile\, 55K a
+ nd Half-Marathon courses feature some of the greatest high desert trail ru
+ nning opportunities in this part of the state. The course is designed as a
+  relatively fast trail ultra on rolling terrain with great scenery. The CV
+  50/50 uses most of the Arizona Trail Passages 7 & 8\, which link the Sant
+ a Rita Mountains south of the Tucson Basin to the Rincon Mountains on the 
+ east side of the Basin on the ancestral lands of the Tohono O’odham and 
+ Pascua Yaqui. Parts of the trail skirt the east edge of the Sonoran Desert
+ \, where the Mexican Highlands borders it\, a transition zone to the Chihu
+ ahuan Desert and some of the Sky Islands mountain ranges of southeast Ariz
+ ona.[](https://runazt.org/colossal-vail-50-50/)\n\nEvent website: https://
+ runazt.org/colossal-vail-50-50/\n\nVisit Arizona listing: https://www.visi
+ tarizona.com/events/colossal-vail-50-50
+LAST-MODIFIED:20261206T191851Z
+URL:https://www.visitarizona.com/events/colossal-vail-50-50
 END:VEVENT
 END:VCALENDAR
