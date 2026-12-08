@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Community Open Studio (every Wed & Sat)
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:60c3e9c82e2d6d3a20ceeb5b@arizona-regional
 DESCRIPTION:Sol CIty Clay Mesa 943 S Gilbert Rd\, Suite 102 Mesa\, Arizona
   85204\n\nSource: https://www.visitmesa.com/events/community-open-studio-e
@@ -18,7 +18,7 @@ BEGIN:VEVENT
 SUMMARY:Thieves Market
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270404
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:58e30cd96ec16cb20486b15c@arizona-regional
 DESCRIPTION:EVIT Main St. Campus 1601 W Main ST Mesa\, Arizona 85201\n\nSo
  urce: https://www.visitmesa.com/events/thieves-market/
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:Beginner/âIntermediate Drawing: Animal Portraits
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:6ec0aff25bcb9f900ee85898@arizona-regional
 DESCRIPTION:Drawing/Painting Studio 1 E Main St Mesa\, Arizona\n\nSource: 
  https://www.visitmesa.com/events/beginner-intermediate-drawing-animal-port
@@ -41,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Celebration
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20271108
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:fb9ba3147be2c367638257e5@arizona-regional
 DESCRIPTION:Mesa Arts Center - Ikeda Theater 1 West Main Street Mesa\, Ari
  zona 85201\n\nSource: https://www.visitmesa.com/events/celebration/
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:Winter 6wk Session BOOKING NOW
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:5ebf23078feda318d800782a@arizona-regional
 DESCRIPTION:943 S Gilbert Rd STE 102 943 S Gilbert Rd STE 102 Mesa\, Arizo
  na 85204\n\nSource: https://www.visitmesa.com/events/winter-6wk-session-bo
@@ -65,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:Saturday Speakers Program
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:8fa3a5da0294b8771ddc07a3@arizona-regional
 DESCRIPTION:2017 N Greenfield Rd Mesa\, Arizona\n\nSource: https://www.vis
  itmesa.com/events/saturday-speakers-program/
@@ -75,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:ZooLights: Timeless tradition. Endless wonder. Presented by SRP
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:dadbb6402317619c0c496ceb@arizona-regional
 DESCRIPTION:Phoenix Zoo 455 North Galvin Parkway Phoenix\, AZ 85008\n\nSou
  rce: https://www.visitmesa.com/events/zoolights-timeless-tradition-endless
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Wonderland Ice Rink
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:1143df234457468703bd583d@arizona-regional
 DESCRIPTION:Mesa City Center 56 E Main St Mesa\, AZ 85201\n\nSource: https
  ://www.visitmesa.com/events/winter-wonderland-ice-rink/
@@ -99,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:Mesa Arizona Temple Lights
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:18bdb122603b847d25450d89@arizona-regional
 DESCRIPTION:Mesa\, Arizona Temple Visitors' Center 455 E. main St Mesa\, A
  rizona 85204\n\nSource: https://www.visitmesa.com/events/mesa-arizona-temp
@@ -111,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:A Christmas Carol
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:941345866d6a305b0d472f26@arizona-regional
 DESCRIPTION:Hale Centre Theatre 50 W Page Ave Gilbert\, AZ 85233\n\nSource
  : https://www.visitmesa.com/events/a-christmas-carol-play-with-music/
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Visits with Santa
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261208T003414Z
+DTSTAMP:20261208T223424Z
 UID:22b9694c5802140eaae2e8e3@arizona-regional
 DESCRIPTION:The Post 26 N Macdonald Mesa\, AZ 85201\n\nSource: https://www
  .visitmesa.com/events/visits-with-santa-2/
