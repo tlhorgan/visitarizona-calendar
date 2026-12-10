@@ -3,44 +3,11 @@ VERSION:2.0
 PRODID:-//Arizona Regional Events//EN
 X-WR-CALNAME:Flagstaff Events
 BEGIN:VEVENT
-SUMMARY:Wily Writers
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261208T223431Z
-UID:c1f7f268b16eab40d51f1422@arizona-regional
-DESCRIPTION:Wily Writers December 9\, 2026\, 5:30 PM - 7:00 PM @ Community
-  Room Wily Writers 2026-12-09T17:30:00 Join our weekly writing group to pr
- actice your writing habit! Community Room Downtown Library Flagstaff AZ 86
- 001 Join our weekly writing group to practice your writing habit! More Det
- ails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4450&month=
- 12&year=2026&day=8&calType=0
-URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4450&month=12&year=2026
- &day=8&calType=0
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Planning and Zoning Commission Meeting
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261208T223431Z
-UID:fccefa86ac31395b999229a7@arizona-regional
-DESCRIPTION:Planning and Zoning Commission Meeting December 9\, 2026\, 4:0
- 0 PM @ This is a hybrid meeting. The meeting will be held in Council Chamb
- ers at City Hall. The Teams link is available in the meeting agenda\, whic
- h will be uploaded to flagstaff.az.gov/2845/Planning-Zoning-Commission pri
- or to the meeting. Planning and Zoning Commission Meeting 2026-12-09T16:00
- :00 The Planning and Zoning Commission consists of seven citizen members\,
-  and serves as an advisory board to the Council on matters relating to t\n
- \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3242&month=12&yea
- r=2026&day=8&calType=0
-URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3242&month=12&year=2026
- &day=8&calType=0
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Thursday Night Book Club
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261208T223431Z
-UID:3e38cb0d8e12c095b4da00e0@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:90b98a8f0575ecca5027516f@arizona-regional
 DESCRIPTION:Thursday Night Book Club December 10\, 2026\, 6:00 PM - 7:00 P
  M @ Community Room Thursday Night Book Club 2026-12-10T18:00:00 Join the L
  ibrary's longest running book club on the 2nd Thursday of every month to d
@@ -48,16 +15,16 @@ DESCRIPTION:Thursday Night Book Club December 10\, 2026\, 6:00 PM - 7:00 P
  ntown Library Flagstaff AZ 86001 Join the Library's longest running book c
  lub on the 2nd Thursday of every month to discuss a new book! This months 
  book is to be announced! More Details\n\nSource: https://www.flagstaff.az.
- gov/Calendar.aspx?EID=4317&month=12&year=2026&day=8&calType=0
+ gov/Calendar.aspx?EID=4317&month=12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4317&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261208T223431Z
-UID:1e85ab6a72fc419e59626f08@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:5c072957d584f0b267e15c07@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting December 10\, 2026\, 11:00 AM - 
  12:30 PM @ The commission will be in-person and community members will hav
  e a Teams link to join. The Teams link is available on the meeting agenda.
@@ -66,16 +33,16 @@ DESCRIPTION:Indigenous Commission Meeting December 10\, 2026\, 11:00 AM -
  ting 2026-12-10T11:00:00 The Indigenous Commission serves as an advisory b
  oard to City Council\, makes recommendations with respect to certain po\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3780&month=12&year
- =2026&day=8&calType=0
+ =2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3780&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Airport Commission Meeting
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261208T223431Z
-UID:2752fbc49d2d6247acd66d4f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:b356742af7b0b23e60d5a4cd@arizona-regional
 DESCRIPTION:Airport Commission Meeting December 10\, 2026\, 1:00 PM @ This
   is a hybrid meeting. The meeting will be held at the Airport Terminal Con
  ference Room. The Teams link is available in the meeting agenda\, which wi
@@ -84,46 +51,46 @@ DESCRIPTION:Airport Commission Meeting December 10\, 2026\, 1:00 PM @ This
  on consists of seven citizens\, and is responsible for reviewing and repor
  ting to the Council on the development of the Airpark and on matters aff\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3450&month=12&yea
- r=2026&day=8&calType=0
+ r=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3450&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261208T223431Z
-UID:baa1a0ba399a1f096436668f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:5cb4fcc590c15b479f4966ff@arizona-regional
 DESCRIPTION:The Knitting Hour December 11\, 2026\, 1:00 PM - 3:00 PM @ Nor
  thwest Fireplace The Knitting Hour 2026-12-11T13:00:00 Want to learn to kn
  it? Need help with a knitting project? Northwest Fireplace Downtown Librar
  y Flagstaff AZ 86001 Want to learn to knit? Need help with a knitting proj
  ect? More Details\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EI
- D=4329&month=12&year=2026&day=8&calType=0
+ D=4329&month=12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4329&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Saturday Story Stop
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261208T223431Z
-UID:d896586f04e8b97fd404fa84@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:e262b0e3e1ca66d9b584e5a2@arizona-regional
 DESCRIPTION:Saturday Story Stop December 12\, 2026\, 10:30 AM - 11:00 AM @
   Community Room Saturday Story Stop 2026-12-12T10:30:00 Come to a fun-fill
  ed morning of storytime for ALL AGES. Community Room Downtown Library Flag
  staff AZ 86001 Come to a fun-filled morning of storytime for ALL AGES. Mor
  e Details\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4390&m
- onth=12&year=2026&day=8&calType=0
+ onth=12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4390&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beautification & Public Art Commission Meeting
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261208T223431Z
-UID:d0d70de746c0af6ca44e2e50@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:e26227e5b8eee6a25e0080d9@arizona-regional
 DESCRIPTION:Beautification & Public Art Commission Meeting December 14\, 2
  026\, 4:00 PM @ This is a hybrid meeting. The meeting will be held in the 
  Staff Conference Room on the 2nd floor of City Hall\, or on Teams. The Tea
@@ -132,16 +99,16 @@ DESCRIPTION:Beautification & Public Art Commission Meeting December 14\, 2
  ic-Art-Commission prior to the meeting. Beautification & Public Art Commis
  sion Meeting 2026-12-14T16:00:00 The Beautification and Public Art Comm\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2617&month=12&year
- =2026&day=8&calType=0
+ =2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2617&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Senior Book Club
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261208T223431Z
-UID:fb92be8cc02cdc2d385a2a44@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:8f0f287587ab42156d8d80e1@arizona-regional
 DESCRIPTION:Senior Book Club December 16\, 2026\, 2:00 PM Senior Book Club
   2026-12-16T14:00:00 The Senior Book Club meets on the 3rd Wednesday of ev
  ery month at the Joe C. Montoya Senior and Community Center. This Months B
@@ -149,31 +116,31 @@ DESCRIPTION:Senior Book Club December 16\, 2026\, 2:00 PM Senior Book Club
  enter Flagstaff AZ 86001 The Senior Book Club meets on the 3rd Wednesday o
  f every month at the Joe C. Montoya Senior and Community Center. This Mont
  hs Book it to be determined. More Details\n\nSource: https://www.flagstaff
- .az.gov/Calendar.aspx?EID=4437&month=12&year=2026&day=8&calType=0
+ .az.gov/Calendar.aspx?EID=4437&month=12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4437&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261208T223431Z
-UID:e0237a6db40730ac00c44c49@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:1689d5fc98a28cf2ec2390cc@arizona-regional
 DESCRIPTION:Wily Writers December 16\, 2026\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2026-12-16T17:30:00 Join our weekly writing group to p
  ractice your writing habit! Community Room Downtown Library Flagstaff AZ 8
  6001 Join our weekly writing group to practice your writing habit! More De
  tails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4451&month
- =12&year=2026&day=8&calType=0
+ =12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4451&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Southwest Reads: The Monkey Wrench Gang
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261208T223431Z
-UID:e2bb5c940479e5d1d8802027@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:bd0b0433f959d1c8a2e6c22e@arizona-regional
 DESCRIPTION:Southwest Reads: The Monkey Wrench Gang December 16\, 2026\, 6
  :00 PM - 7:00 PM @ Northwest Corner Southwest Reads: The Monkey Wrench Gan
  g 2026-12-16T18:00:00 Discuss the stories of the Southwest with the Southw
@@ -182,16 +149,16 @@ DESCRIPTION:Southwest Reads: The Monkey Wrench Gang December 16\, 2026\, 6
   is The Monkey Wrench Gang by Edward Abbey. Northwest Corner Downtown Libr
  ary Flagstaff AZ 86001 Discuss the stories of the Southwest with the S\n\n
  Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=4539&month=12&year=
- 2026&day=8&calType=0
+ 2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4539&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heritage Preservation Commission Meeting
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261208T223431Z
-UID:d31ad067fd7194a81c758943@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:35b022f544b34cc17c98a38f@arizona-regional
 DESCRIPTION:Heritage Preservation Commission Meeting December 16\, 2026\, 
  4:00 PM @ This is a hybrid meeting. The meeting will be held in Council Ch
  ambers in City Hall. The Teams link is available in the meeting agenda\, w
@@ -200,16 +167,16 @@ DESCRIPTION:Heritage Preservation Commission Meeting December 16\, 2026\,
   2026-12-16T16:00:00 The Heritage Preservation Commission consists of seve
  n citizens: At least two (2) members must be professionals in the areas\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3992&month=12&year
- =2026&day=8&calType=0
+ =2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3992&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sustainability Commission Meeting
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261208T223431Z
-UID:305bb35715da6ac169cb190b@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:ba63e36cf04c6ed068e78a9e@arizona-regional
 DESCRIPTION:Sustainability Commission Meeting December 16\, 2026\, 4:30 PM
   @ This is a hybrid meeting. The meeting will be held in the Staff Confere
  nce Room on the 2nd floor of City Hall\, or on Teams. The Teams link can b
@@ -218,16 +185,16 @@ DESCRIPTION:Sustainability Commission Meeting December 16\, 2026\, 4:30 PM
  Commission consists of seven Council-appointed volunteer Flagstaff communi
  ty members. The commission serves in an advisory and working capacity t\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2565&month=12&year
- =2026&day=8&calType=0
+ =2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2565&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Flagstaff Housing Authority Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261208T223431Z
-UID:3d67959cd1525e3a6d170f87@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:057b7c8ce91dea2ae5203740@arizona-regional
 DESCRIPTION:Flagstaff Housing Authority Meeting December 17\, 2026\, 9:00 
  AM @ This meeting is virtual only and can be joined at this Teams link (pa
  sscode zrXFhy). The meeting agenda will be uploaded to flagstaff.az.gov/27
@@ -236,16 +203,16 @@ DESCRIPTION:Flagstaff Housing Authority Meeting December 17\, 2026\, 9:00
  s of the Mayor and six citizens and oversees the functions of the Housing 
  Authority. One seat is set aside for a participant in the Section 8 or\n\n
  Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=2722&month=12&year=
- 2026&day=8&calType=0
+ 2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2722&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Water Commission Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261208T223431Z
-UID:11b4d094b2625823daa18bba@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:7b4e0f17853025c2ae5600c5@arizona-regional
 DESCRIPTION:Water Commission Meeting December 17\, 2026\, 4:00 PM @ This i
  s a hybrid meeting. The meeting will be held in Council Chambers at City H
  all. The Teams link is available in the meeting agenda\, which will be upl
@@ -254,16 +221,16 @@ DESCRIPTION:Water Commission Meeting December 17\, 2026\, 4:00 PM @ This i
  seven citizens and a representative from the Planning and Zoning Commissio
  n. It reviews extensions of the water and sewer collection systems\, tre\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3086&month=12&yea
- r=2026&day=8&calType=0
+ r=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3086&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Southside Community Flooding Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261208T223431Z
-UID:680cdee8d975d8a6d594ea45@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:f9d6c19abd2816c069124c4a@arizona-regional
 DESCRIPTION:Southside Community Flooding Meeting December 17\, 2026\, 6:00
   PM - 7:00 PM @ Council Chambers Southside Community Flooding Meeting 2026
  -12-17T18:00:00 The City of Flagstaff is hosting a Southside Community Mee
@@ -272,16 +239,16 @@ DESCRIPTION:Southside Community Flooding Meeting December 17\, 2026\, 6:00
  f City Hall Flagstaff AZ 86001 The City of Flagstaff is hosting a Southsid
  e Community Meeting to discuss recent flooding events and next steps. \n\n
  Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=4647&month=12&year=
- 2026&day=8&calType=0
+ 2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4647&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Commission on Diversity Awareness
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261208T223431Z
-UID:39571c78696f4fe6a0edcf7e@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:a725387e6f87a7a700286342@arizona-regional
 DESCRIPTION:Commission on Diversity Awareness December 18\, 2026\, 1:30 PM
   @ Hybrid meeting\, Teams link is available on the meeting agenda. The mee
  ting agenda will be uploaded to https://public.destinyhosted.com Commissio
@@ -289,31 +256,31 @@ DESCRIPTION:Commission on Diversity Awareness December 18\, 2026\, 1:30 PM
  s available on the meeting agenda. The meeting agenda will be uploaded to 
  https://public.destinyhosted.com Flagstaff AZ 86001 More Details\n\nSource
  : https://www.flagstaff.az.gov/Calendar.aspx?EID=4043&month=12&year=2026&d
- ay=8&calType=0
+ ay=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4043&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Saturday Story Stop
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261208T223431Z
-UID:344602282a5da330a1ed2e6e@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:0f17fa43675338334d622616@arizona-regional
 DESCRIPTION:Saturday Story Stop December 19\, 2026\, 10:30 AM - 11:00 AM @
   Community Room Saturday Story Stop 2026-12-19T10:30:00 Come to a fun-fill
  ed morning of storytime for ALL AGES. Community Room Downtown Library Flag
  staff AZ 86001 Come to a fun-filled morning of storytime for ALL AGES. Mor
  e Details\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4391&m
- onth=12&year=2026&day=8&calType=0
+ onth=12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4391&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Parks and Recreation Commission Meeting
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261208T223431Z
-UID:10dce98ac4b15f7f06cff2d4@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:7a0b8eac11baf4b1789b11ec@arizona-regional
 DESCRIPTION:Parks and Recreation Commission Meeting December 21\, 2026\, 4
  :00 PM @ This is a hybrid meeting. The meeting will be held in the Aquaple
  x Community Room. The Teams link is available in the meeting agenda\, whic
@@ -322,31 +289,31 @@ DESCRIPTION:Parks and Recreation Commission Meeting December 21\, 2026\, 4
  6-12-21T16:00:00 The Flagstaff Parks and Recreation Commission consists of
   seven citizens\, and makes recommendations to the Council regarding Cit\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2982&month=12&yea
- r=2026&day=8&calType=0
+ r=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2982&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261208T223431Z
-UID:9b1ca4b76477fde70b293405@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:6cba06f128698dd1e4ef2019@arizona-regional
 DESCRIPTION:Wily Writers December 23\, 2026\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2026-12-23T17:30:00 Join our weekly writing group to p
  ractice your writing habit! Community Room Downtown Library Flagstaff AZ 8
  6001 Join our weekly writing group to practice your writing habit! More De
  tails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4452&month
- =12&year=2026&day=8&calType=0
+ =12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4452&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Commission on Inclusion and Adaptive Living Meeting
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261208T223431Z
-UID:bfb36c35ae6c8238551c1638@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:273bcfd350f76d0fc36227f8@arizona-regional
 DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting December 2
  3\, 2026\, 11:00 AM @ Hybrid Meeting\, the Teams meeting link is available
   on the posted agenda flagstaff.az.gov/2784/Commission-on-Disability-Aware
@@ -355,16 +322,16 @@ DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting December 2
  ens\, and serves the disabled community in Flagstaff. The commission's goa
  ls are to expand educational opportunities\, improve access to housing\, b
  \n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2670&month=12&y
- ear=2026&day=8&calType=0
+ ear=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2670&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261208T223431Z
-UID:b5ce3440e13238ff239cfa33@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:a519b6b56c4134e83cf536c9@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting December 23\, 2026\, 4:
  00 PM @ This is a hybrid meeting. The meeting will be held in Council Cham
  bers at City Hall. The Teams link is available in the meeting agenda\, whi
@@ -373,16 +340,16 @@ DESCRIPTION:Planning and Zoning Commission Meeting December 23\, 2026\, 4:
  0:00 The Planning and Zoning Commission consists of seven citizen members\
  , and serves as an advisory board to the Council on matters relating to \n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3294&month=12&yea
- r=2026&day=8&calType=0
+ r=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3294&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Library Board Meeting
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261208T223431Z
-UID:8f4914b71b3e0d70b4ad588a@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:0a1ec9234856c65dbdd55b2e@arizona-regional
 DESCRIPTION:Library Board Meeting December 24\, 2026\, 1:00 PM - 2:30 PM @
   This is a hybrid meeting. The meeting will be held in the Downtown Librar
  y conference room. The Teams link is available in the meeting agenda\, whi
@@ -391,16 +358,16 @@ DESCRIPTION:Library Board Meeting December 24\, 2026\, 1:00 PM - 2:30 PM @
  no County Public Library Board consists of two County residents\, four Cit
  y residents\, and one each non-voting member of the City Council and Boar\
  n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3618&month=12&ye
- ar=2026&day=8&calType=0
+ ar=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3618&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tourism Commission Meeting
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261208T223431Z
-UID:82b9d43020d90637165acaa5@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:8bb932aa4b5a4d075cae36eb@arizona-regional
 DESCRIPTION:Tourism Commission Meeting December 24\, 2026\, 1:30 PM @ This
   is a hybrid meeting. The meeting will be held in the Staff Conference Roo
  m on the 2nd floor of City Hall. The Teams link is available in the meetin
@@ -409,44 +376,44 @@ DESCRIPTION:Tourism Commission Meeting December 24\, 2026\, 1:30 PM @ This
  he Tourism Commission consists of seven citizens. The mission of the Touri
  sm Commission is to develop\, promote\, and maintain Flagstaff as a year-\
  n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3034&month=12&ye
- ar=2026&day=8&calType=0
+ ar=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3034&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261208T223431Z
-UID:d804cd967bbf58b49509c827@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:7d27f6d9e6bb135064e7ddaa@arizona-regional
 DESCRIPTION:The Knitting Hour December 25\, 2026\, 1:00 PM - 3:00 PM @ Nor
  thwest Corner The Knitting Hour 2026-12-25T13:00:00 Northwest Corner Downt
  own Library Flagstaff AZ 86001 More Details\n\nSource: https://www.flagsta
- ff.az.gov/Calendar.aspx?EID=4353&month=12&year=2026&day=8&calType=0
+ ff.az.gov/Calendar.aspx?EID=4353&month=12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4353&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Saturday Story Stop
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261208T223431Z
-UID:277a367da4e0cd7e9b59bf88@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:c712b49a24e3c65daec01b31@arizona-regional
 DESCRIPTION:Saturday Story Stop December 26\, 2026\, 10:30 AM - 11:00 AM @
   Community Room Saturday Story Stop 2026-12-26T10:30:00 Come to a fun-fill
  ed morning of storytime for ALL AGES. Community Room Downtown Library Flag
  staff AZ 86001 Come to a fun-filled morning of storytime for ALL AGES. Mor
  e Details\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4540&m
- onth=12&year=2026&day=8&calType=0
+ onth=12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4540&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Open Spaces Commission
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261208T223431Z
-UID:a4e0d6450b5f98a81ede17af@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:e2b3904649a7152e13cc7231@arizona-regional
 DESCRIPTION:Open Spaces Commission December 28\, 2026\, 4:00 PM @ This is 
  a hybrid meeting. The meeting will be held in Aquaplex Community Room. The
   Teams link is available in the meeting agenda\, which will be uploaded to
@@ -455,46 +422,46 @@ DESCRIPTION:Open Spaces Commission December 28\, 2026\, 4:00 PM @ This is
  ssion was established in 2003 to serve as an advisory body on the acquisit
  ion\, management\, use\, restoration\, enhancement\, protection\, and cons
  erv\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2930&month=1
- 2&year=2026&day=8&calType=0
+ 2&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2930&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261208T223431Z
-UID:d71be7949bd630efdac0a5e9@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:f802d98ce74e9243fed44881@arizona-regional
 DESCRIPTION:Wily Writers December 30\, 2026\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2026-12-30T17:30:00 Join our weekly writing group to p
  ractice your writing habit! Community Room Downtown Library Flagstaff AZ 8
  6001 Join our weekly writing group to practice your writing habit! More De
  tails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4541&month
- =12&year=2026&day=8&calType=0
+ =12&year=2026&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4541&month=12&year=2026
- &day=8&calType=0
+ &day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261208T223431Z
-UID:b6269bf4dd228390b8fd9919@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:66cbb9e30e349b965a1636ec@arizona-regional
 DESCRIPTION:Wily Writers January 6\, 2027\, 5:30 PM - 7:00 PM @ Community 
  Room Wily Writers 2027-01-06T17:30:00 Join our weekly writing group to pra
  ctice your writing habit! Community Room Downtown Library Flagstaff AZ 860
  01 Join our weekly writing group to practice your writing habit! More Deta
  ils\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4546&month=1
- &year=2027&day=8&calType=0
+ &year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4546&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261208T223431Z
-UID:b1ebed4fcf4b3e60db9cee62@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:e0ad371230eae2e78ae41184@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting January 7\, 2027\, 11:00 AM - 12
  :30 PM @ This meeting is virtual only. The Teams link is available on the 
  meeting agenda. The meeting agenda will be uploaded to https://public.dest
@@ -503,16 +470,16 @@ DESCRIPTION:Indigenous Commission Meeting January 7\, 2027\, 11:00 AM - 12
  s an advisory board to City Council\, makes recommendations with respect t
  o certain policies\, needs\, issues\, and methods in promoting the Strateg
  \n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3781&month=1&ye
- ar=2027&day=8&calType=0
+ ar=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3781&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beautification & Public Art Commission Meeting
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261208T223431Z
-UID:2bc05c3991d0a0e3a3f8a519@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:bee62e53c2b76f9a19026a9a@arizona-regional
 DESCRIPTION:Beautification & Public Art Commission Meeting January 11\, 20
  27\, 4:00 PM @ This is a hybrid meeting. The meeting will be held in the S
  taff Conference Room on the 2nd floor of City Hall\, or on Teams. The Team
@@ -521,31 +488,31 @@ DESCRIPTION:Beautification & Public Art Commission Meeting January 11\, 20
  c-Art-Commission prior to the meeting. Beautification & Public Art Commiss
  ion Meeting 2027-01-11T16:00:00 The Beautification and Public Art Commi\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2618&month=1&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2618&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261208T223431Z
-UID:22f7d88794218567951fe156@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:111487f3fc004ea406210c0d@arizona-regional
 DESCRIPTION:Wily Writers January 13\, 2027\, 5:30 PM - 7:00 PM @ Community
   Room Wily Writers 2027-01-13T17:30:00 Join our weekly writing group to pr
  actice your writing habit! Community Room Downtown Library Flagstaff AZ 86
  001 Join our weekly writing group to practice your writing habit! More Det
  ails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4547&month=
- 1&year=2027&day=8&calType=0
+ 1&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4547&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261208T223431Z
-UID:28b02ec0398ef252569446f6@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:a28f6b1d674b670aa6b6dfa3@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting January 13\, 2027\, 4:0
  0 PM @ This is a hybrid meeting. The meeting will be held in Council Chamb
  ers at City Hall. The Teams link is available in the meeting agenda\, whic
@@ -554,32 +521,32 @@ DESCRIPTION:Planning and Zoning Commission Meeting January 13\, 2027\, 4:0
  :00 The Planning and Zoning Commission consists of seven citizen members\,
   and serves as an advisory board to the Council on matters relating to t\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3243&month=1&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3243&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thursday Night Book Club
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261208T223431Z
-UID:269db404a7d606862ad3aa78@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:b4bb56626e96727778986500@arizona-regional
 DESCRIPTION:Thursday Night Book Club January 14\, 2027\, 6:00 PM - 7:00 PM
   @ Community Room Thursday Night Book Club 2027-01-14T18:00:00 Join the Li
  brary's longest running book club on the 2nd Thursday of every month to di
  scuss a new book! Community Room Downtown Library Flagstaff AZ 86001 Join 
  the Library's longest running book club on the 2nd Thursday of every month
   to discuss a new book! More Details\n\nSource: https://www.flagstaff.az.g
- ov/Calendar.aspx?EID=4318&month=1&year=2027&day=8&calType=0
+ ov/Calendar.aspx?EID=4318&month=1&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4318&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Airport Commission Meeting
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261208T223431Z
-UID:53ca3d9ec8459eced199179a@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:820cccbdaf0604f8fe7c0386@arizona-regional
 DESCRIPTION:Airport Commission Meeting January 14\, 2027\, 1:00 PM @ This 
  is a hybrid meeting. The meeting will be held at the Airport Terminal Conf
  erence Room. The Teams link is available in the meeting agenda\, which wil
@@ -588,16 +555,16 @@ DESCRIPTION:Airport Commission Meeting January 14\, 2027\, 1:00 PM @ This
  n consists of seven citizens\, and is responsible for reviewing and report
  ing to the Council on the development of the Airpark and on matters affe\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3451&month=1&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3451&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Commission on Diversity Awareness
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261208T223431Z
-UID:0c8d5ab8137009423c05b33c@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:6d8ad2b42f4323c95bbc3b3b@arizona-regional
 DESCRIPTION:Commission on Diversity Awareness January 15\, 2027\, 1:30 PM 
  @ Hybrid meeting\, Teams link is available on the meeting agenda. The meet
  ing agenda will be uploaded to https://public.destinyhosted.com Commission
@@ -605,16 +572,16 @@ DESCRIPTION:Commission on Diversity Awareness January 15\, 2027\, 1:30 PM
   available on the meeting agenda. The meeting agenda will be uploaded to h
  ttps://public.destinyhosted.com Flagstaff AZ 86001 More Details\n\nSource:
   https://www.flagstaff.az.gov/Calendar.aspx?EID=4044&month=1&year=2027&day
- =8&calType=0
+ =9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4044&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Parks and Recreation Commission Meeting
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261208T223431Z
-UID:d67770b12a568922c22fc786@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:d8883fc6606264e8eb65e544@arizona-regional
 DESCRIPTION:Parks and Recreation Commission Meeting January 18\, 2027\, 4:
  00 PM @ This is a hybrid meeting. The meeting will be held in the Aquaplex
   Community Room. The Teams link is available in the meeting agenda\, which
@@ -623,16 +590,16 @@ DESCRIPTION:Parks and Recreation Commission Meeting January 18\, 2027\, 4:
  -01-18T16:00:00 The Flagstaff Parks and Recreation Commission consists of 
  seven citizens\, and makes recommendations to the Council regarding City\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2983&month=1&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2983&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Senior Book Club
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261208T223431Z
-UID:98186dde02b6cb8ebf74f497@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:0a14dafb6a44e003f904e7a9@arizona-regional
 DESCRIPTION:Senior Book Club January 20\, 2027\, 2:00 PM - 3:00 PM Senior 
  Book Club 2027-01-20T14:00:00 The Senior Book Club meets on the 3rd Wednes
  day of every month at the Joe C. Montoya Senior and Community Center. This
@@ -640,31 +607,31 @@ DESCRIPTION:Senior Book Club January 20\, 2027\, 2:00 PM - 3:00 PM Senior
   Senior Center Flagstaff AZ 86001 The Senior Book Club meets on the 3rd We
  dnesday of every month at the Joe C. Montoya Senior and Community Center. 
  This Months Book it to be determined. More Details\n\nSource: https://www.
- flagstaff.az.gov/Calendar.aspx?EID=4621&month=1&year=2027&day=8&calType=0
+ flagstaff.az.gov/Calendar.aspx?EID=4621&month=1&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4621&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261208T223431Z
-UID:bac95183c6f44eecc1556a44@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:c6f9f405e8e07814a5846a6b@arizona-regional
 DESCRIPTION:Wily Writers January 20\, 2027\, 5:30 PM - 7:00 PM @ Community
   Room Wily Writers 2027-01-20T17:30:00 Join our weekly writing group to pr
  actice your writing habit! Community Room Downtown Library Flagstaff AZ 86
  001 Join our weekly writing group to practice your writing habit! More Det
  ails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4548&month=
- 1&year=2027&day=8&calType=0
+ 1&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4548&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heritage Preservation Commission Meeting
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261208T223431Z
-UID:ee9dbe5a3fd016a541dcb5ed@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:ec18ed2e263e81eb7b4c73e5@arizona-regional
 DESCRIPTION:Heritage Preservation Commission Meeting January 20\, 2027\, 4
  :00 PM @ This is a hybrid meeting. The meeting will be held in Council Cha
  mbers in City Hall. The Teams link is available in the meeting agenda\, wh
@@ -673,16 +640,16 @@ DESCRIPTION:Heritage Preservation Commission Meeting January 20\, 2027\, 4
  2027-01-20T16:00:00 The Heritage Preservation Commission consists of seven
   citizens: At least two (2) members must be professionals in the areas \n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3993&month=1&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3993&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Flagstaff Housing Authority Meeting
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261208T223431Z
-UID:8fe852abde7693b23fbe003b@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:ee8b7be25fc17b8b24794ecb@arizona-regional
 DESCRIPTION:Flagstaff Housing Authority Meeting January 21\, 2027\, 9:00 A
  M @ This meeting is virtual only and can be joined at this Teams link (pas
  scode zrXFhy). The meeting agenda will be uploaded to flagstaff.az.gov/278
@@ -691,16 +658,16 @@ DESCRIPTION:Flagstaff Housing Authority Meeting January 21\, 2027\, 9:00 A
   of the Mayor and six citizens and oversees the functions of the Housing A
  uthority. One seat is set aside for a participant in the Section 8 or \n\n
  Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=2723&month=1&year=2
- 027&day=8&calType=0
+ 027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2723&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Water Commission Meeting
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261208T223431Z
-UID:a11c78d516433ef6ec6521d0@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:d4b5fbf208a4c1d0e9481817@arizona-regional
 DESCRIPTION:Water Commission Meeting January 21\, 2027\, 4:00 PM @ This is
   a hybrid meeting. The meeting will be held in Council Chambers at City Ha
  ll. The Teams link is available in the meeting agenda\, which will be uplo
@@ -709,16 +676,16 @@ DESCRIPTION:Water Commission Meeting January 21\, 2027\, 4:00 PM @ This is
  even citizens and a representative from the Planning and Zoning Commission
  . It reviews extensions of the water and sewer collection systems\, trea\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3087&month=1&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3087&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bicycle Advisory Committee Meeting
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261208T223431Z
-UID:a69b0f4c6fe5261e763273f7@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:8889c6af055e7b41a4efdfb1@arizona-regional
 DESCRIPTION:Bicycle Advisory Committee Meeting January 21\, 2027\, 4:30 PM
   @ This is a hybrid meeting. The meeting will be held in the Council Confe
  rence Room at the 1st floor of City Hall. The Teams link is available in t
@@ -727,29 +694,29 @@ DESCRIPTION:Bicycle Advisory Committee Meeting January 21\, 2027\, 4:30 PM
  ing 2027-01-21T16:30:00 Flagstaff's Bicycle Advisory Committee (BAC) is a 
  group of seven citizens who are appointed by and report to the City's T\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4254&month=1&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4254&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261208T223431Z
-UID:0f565cdb2da756d2355a208d@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:6cbcb5c3ec86f72cc5b0bc92@arizona-regional
 DESCRIPTION:The Knitting Hour January 22\, 2027\, 1:00 PM - 3:00 PM @ Nort
  hwest Corner The Knitting Hour 2027-01-22T13:00:00 Northwest Corner Downto
  wn Library Flagstaff AZ 86001 More Details\n\nSource: https://www.flagstaf
- f.az.gov/Calendar.aspx?EID=4354&month=1&year=2027&day=8&calType=0
+ f.az.gov/Calendar.aspx?EID=4354&month=1&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4354&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Open Spaces Commission
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261208T223431Z
-UID:8e5120ac45e47f87fe9c6f4a@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:d389f91f8fcefadd19f7faaa@arizona-regional
 DESCRIPTION:Open Spaces Commission January 25\, 2027\, 4:00 PM @ This is a
   hybrid meeting. The meeting will be held in Aquaplex Community Room. The 
  Teams link is available in the meeting agenda\, which will be uploaded to 
@@ -758,31 +725,31 @@ DESCRIPTION:Open Spaces Commission January 25\, 2027\, 4:00 PM @ This is a
  sion was established in 2003 to serve as an advisory body on the acquisiti
  on\, management\, use\, restoration\, enhancement\, protection\, and conse
  rva\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2931&month=1
- &year=2027&day=8&calType=0
+ &year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2931&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261208T223431Z
-UID:69a1d6e9948ecb0a00aec1be@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:9ee090a4fe5b956ca33833ed@arizona-regional
 DESCRIPTION:Wily Writers January 27\, 2027\, 5:30 PM - 7:00 PM @ Community
   Room Wily Writers 2027-01-27T17:30:00 Join our weekly writing group to pr
  actice your writing habit! Community Room Downtown Library Flagstaff AZ 86
  001 Join our weekly writing group to practice your writing habit! More Det
  ails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4549&month=
- 1&year=2027&day=8&calType=0
+ 1&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4549&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Commission on Inclusion and Adaptive Living Meeting
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261208T223431Z
-UID:65ce83ff49c80ec2288cccd9@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:bd77fc0d96e7ea618babe689@arizona-regional
 DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting January 27
  \, 2027\, 11:00 AM @ Hybrid Meeting\, the Teams meeting link is available 
  on the posted agenda flagstaff.az.gov/2784/Commission-on-Disability-Awaren
@@ -791,16 +758,16 @@ DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting January 27
  ns\, and serves the disabled community in Flagstaff. The commission's goal
  s are to expand educational opportunities\, improve access to housing\, bu
  \n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2671&month=1&ye
- ar=2027&day=8&calType=0
+ ar=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2671&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261208T223431Z
-UID:dea930446bc3249a0b8f2230@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:ce299ce1c6f4c1684d0d7d14@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting January 27\, 2027\, 4:0
  0 PM @ This is a hybrid meeting. The meeting will be held in Council Chamb
  ers at City Hall. The Teams link is available in the meeting agenda\, whic
@@ -809,32 +776,32 @@ DESCRIPTION:Planning and Zoning Commission Meeting January 27\, 2027\, 4:0
  :00 The Planning and Zoning Commission consists of seven citizen members\,
   and serves as an advisory board to the Council on matters relating to t\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3295&month=1&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3295&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Banned Book Club
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261208T223431Z
-UID:c6d559edf61109f9dfc167de@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:6797266aeabea7362ef33c71@arizona-regional
 DESCRIPTION:Banned Book Club January 28\, 2027\, 6:00 PM - 7:00 PM @ Commu
  nity Room Banned Book Club 2027-01-28T18:00:00 Celebrate the freedom to re
  ad with the Banned Book Club. This month's book is to be determined! Commu
  nity Room Downtown Library Flagstaff AZ 86001 Celebrate the freedom to rea
  d with the Banned Book Club. This month's book is to be determined! More D
  etails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4598&mont
- h=1&year=2027&day=8&calType=0
+ h=1&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4598&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Housing Commission
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261208T223431Z
-UID:2fbd065f943d1469432e4dd8@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:fb48c4d134c89b678b0d3568@arizona-regional
 DESCRIPTION:Housing Commission January 28\, 2027\, 1:00 PM - 3:00 PM @ Thi
  s is a virtual meeting. The Teams link is available on the meeting agenda.
   The meeting agenda will be uploaded to https://public.destinyhosted.com/a
@@ -842,17 +809,17 @@ DESCRIPTION:Housing Commission January 28\, 2027\, 1:00 PM - 3:00 PM @ Thi
  ard to City Council\, makes recommendations with respect to housing polici
  es\, needs\, and programs in Flagstaff\, and furnishes the Council with in
  formation through the Housing Director. More Details\n\nSource: https://ww
- w.flagstaff.az.gov/Calendar.aspx?EID=2827&month=1&year=2027&day=8&calType=
+ w.flagstaff.az.gov/Calendar.aspx?EID=2827&month=1&year=2027&day=9&calType=
  0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2827&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Library Board Meeting
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261208T223431Z
-UID:9b7a9b09168ceaa683e0b1aa@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:ce4f81583fbbd39bcc22b493@arizona-regional
 DESCRIPTION:Library Board Meeting January 28\, 2027\, 1:00 PM - 2:30 PM @ 
  This is a hybrid meeting. The meeting will be held in the Downtown Library
   conference room. The Teams link is available in the meeting agenda\, whic
@@ -861,16 +828,16 @@ DESCRIPTION:Library Board Meeting January 28\, 2027\, 1:00 PM - 2:30 PM @
  o County Public Library Board consists of two County residents\, four City
   residents\, and one each non-voting member of the City Council and Board\
  n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3619&month=1&yea
- r=2027&day=8&calType=0
+ r=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3619&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tourism Commission Meeting
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261208T223431Z
-UID:b7952a1b29c6831ea9cdbcbe@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:51724dbcc754dc50b4b3cfb7@arizona-regional
 DESCRIPTION:Tourism Commission Meeting January 28\, 2027\, 1:30 PM @ This 
  is a hybrid meeting. The meeting will be held in the Staff Conference Room
   on the 2nd floor of City Hall. The Teams link is available in the meeting
@@ -879,16 +846,16 @@ DESCRIPTION:Tourism Commission Meeting January 28\, 2027\, 1:30 PM @ This
  e Tourism Commission consists of seven citizens. The mission of the Touris
  m Commission is to develop\, promote\, and maintain Flagstaff as a year-r\
  n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3035&month=1&yea
- r=2027&day=8&calType=0
+ r=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3035&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pedestrian Advisory Committee Meeting
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261208T223431Z
-UID:009faf5701caec3dd4ffb6d9@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:7f5e8f0b80810472ba994a9f@arizona-regional
 DESCRIPTION:Pedestrian Advisory Committee Meeting January 28\, 2027\, 4:30
   PM @ This is a hybrid meeting. The meeting will be held in the Council Co
  nference Room at the 1st floor of City Hall. The Teams link is available i
@@ -897,16 +864,16 @@ DESCRIPTION:Pedestrian Advisory Committee Meeting January 28\, 2027\, 4:30
  ttee Meeting 2027-01-28T16:30:00 Flagstaff's Pedestrian Advisory Committee
   (PAC) is a group of seven citizens who are appointed by and report to \n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4150&month=1&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4150&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sustainability Commission Meeting
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261208T223431Z
-UID:469d68c9e29deff8c8616840@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:2b2fc97c36eadb322b93550e@arizona-regional
 DESCRIPTION:Sustainability Commission Meeting January 28\, 2027\, 4:30 PM 
  @ This is a hybrid meeting. The meeting will be held in the Staff Conferen
  ce Room on the 2nd floor of City Hall\, or on Teams. The Teams link can be
@@ -915,31 +882,31 @@ DESCRIPTION:Sustainability Commission Meeting January 28\, 2027\, 4:30 PM
  ommission consists of seven Council-appointed volunteer Flagstaff communit
  y members. The commission serves in an advisory and working capacity to\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2566&month=1&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2566&month=1&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261208T223431Z
-UID:454a15211c7c88d76f81e7f5@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:ea98f3ba0ab90eafd94ff888@arizona-regional
 DESCRIPTION:Wily Writers February 3\, 2027\, 5:30 PM - 7:00 PM @ Community
   Room Wily Writers 2027-02-03T17:30:00 Join our weekly writing group to pr
  actice your writing habit! Community Room Downtown Library Flagstaff AZ 86
  001 Join our weekly writing group to practice your writing habit! More Det
  ails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4550&month=
- 2&year=2027&day=8&calType=0
+ 2&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4550&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Transportation Commission
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261208T223431Z
-UID:f52b0400d94d8739ec704ee8@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:0f5552942466b7201ea9b86e@arizona-regional
 DESCRIPTION:Transportation Commission February 3\, 2027\, 4:00 PM @ This i
  s a hybrid meeting. The meeting will be held in Council Chambers in City H
  all. The Teams link is available in the meeting agenda\, which will be upl
@@ -948,16 +915,16 @@ DESCRIPTION:Transportation Commission February 3\, 2027\, 4:00 PM @ This i
  ission (TC) consists of seven voting members (a representative from the Fl
  agstaff Unified School District\, NAIPTA and five citizens) and two non-\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3384&month=2&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3384&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Poetry Book Club
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261208T223431Z
-UID:b89ae0ea3e57064616f3a11f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:9b3e4a88913bdd5dac7c0d68@arizona-regional
 DESCRIPTION:Poetry Book Club February 4\, 2027\, 5:30 PM - 7:00 PM @ Confe
  rence Room Poetry Book Club 2027-02-04T17:30:00 Join us for Poetry Book Cl
  ub! This month's book is to be determined We will meet in the Conference R
@@ -966,16 +933,16 @@ DESCRIPTION:Poetry Book Club February 4\, 2027\, 5:30 PM - 7:00 PM @ Confe
  Room Downtown Library Flagstaff AZ 86001 Join us for Poetry Book Club! Thi
  s month's book is to be determined We will meet in the Conference Room\n\n
  Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=4604&month=2&year=2
- 027&day=8&calType=0
+ 027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4604&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261208T223431Z
-UID:1f35ca4f4c66d21c1eabffd6@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:60f0ed1c9671e0da3e419b90@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting February 4\, 2027\, 11:00 AM - 1
  2:30 PM @ This meeting is virtual only. The Teams link is available on the
   meeting agenda. The meeting agenda will be uploaded to https://public.des
@@ -984,16 +951,16 @@ DESCRIPTION:Indigenous Commission Meeting February 4\, 2027\, 11:00 AM - 1
  as an advisory board to City Council\, makes recommendations with respect 
  to certain policies\, needs\, issues\, and methods in promoting the Strate
  \n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3782&month=2&ye
- ar=2027&day=8&calType=0
+ ar=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3782&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beautification & Public Art Commission Meeting
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-DTSTAMP:20261208T223431Z
-UID:1529b1f04a2d4a42ca5138a4@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:fe443dbeca406c236f6482a0@arizona-regional
 DESCRIPTION:Beautification & Public Art Commission Meeting February 8\, 20
  27\, 4:00 PM @ This is a hybrid meeting. The meeting will be held in the S
  taff Conference Room on the 2nd floor of City Hall\, or on Teams. The Team
@@ -1002,31 +969,31 @@ DESCRIPTION:Beautification & Public Art Commission Meeting February 8\, 20
  c-Art-Commission prior to the meeting. Beautification & Public Art Commiss
  ion Meeting 2027-02-08T16:00:00 The Beautification and Public Art Commi\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2619&month=2&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2619&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261208T223431Z
-UID:3fccd26ed27be4fc0575dd7d@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:ebebab35542849f3acfe8cdf@arizona-regional
 DESCRIPTION:Wily Writers February 10\, 2027\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2027-02-10T17:30:00 Join our weekly writing group to p
  ractice your writing habit! Community Room Downtown Library Flagstaff AZ 8
  6001 Join our weekly writing group to practice your writing habit! More De
  tails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4551&month
- =2&year=2027&day=8&calType=0
+ =2&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4551&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261208T223431Z
-UID:de7e6e0e74ff1c5817e9ac8b@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:8db819f793eb396b6a78dff4@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting February 10\, 2027\, 4:
  00 PM @ This is a hybrid meeting. The meeting will be held in Council Cham
  bers at City Hall. The Teams link is available in the meeting agenda\, whi
@@ -1035,32 +1002,32 @@ DESCRIPTION:Planning and Zoning Commission Meeting February 10\, 2027\, 4:
  0:00 The Planning and Zoning Commission consists of seven citizen members\
  , and serves as an advisory board to the Council on matters relating to \n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3244&month=2&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3244&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thursday Night Book Club
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261208T223431Z
-UID:bdcd8bf3c0fd4b0c805ead72@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:b242394a1d141e82dea12b12@arizona-regional
 DESCRIPTION:Thursday Night Book Club February 11\, 2027\, 6:00 PM - 7:00 P
  M @ Community Room Thursday Night Book Club 2027-02-11T18:00:00 Join the L
  ibrary's longest running book club on the 2nd Thursday of every month to d
  iscuss a new book! Community Room Downtown Library Flagstaff AZ 86001 Join
   the Library's longest running book club on the 2nd Thursday of every mont
  h to discuss a new book! More Details\n\nSource: https://www.flagstaff.az.
- gov/Calendar.aspx?EID=4319&month=2&year=2027&day=8&calType=0
+ gov/Calendar.aspx?EID=4319&month=2&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4319&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Airport Commission Meeting
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261208T223431Z
-UID:921d2e8d1c4405dbf7ec047f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:2ad465acfe8f1966c918f169@arizona-regional
 DESCRIPTION:Airport Commission Meeting February 11\, 2027\, 1:00 PM @ This
   is a hybrid meeting. The meeting will be held at the Airport Terminal Con
  ference Room. The Teams link is available in the meeting agenda\, which wi
@@ -1069,16 +1036,16 @@ DESCRIPTION:Airport Commission Meeting February 11\, 2027\, 1:00 PM @ This
  on consists of seven citizens\, and is responsible for reviewing and repor
  ting to the Council on the development of the Airpark and on matters aff\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3452&month=2&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3452&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Parks and Recreation Commission Meeting
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261208T223431Z
-UID:942ea16852be6a180e44a0e6@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:763de334aa407a2c1d10aade@arizona-regional
 DESCRIPTION:Parks and Recreation Commission Meeting February 15\, 2027\, 4
  :00 PM @ This is a hybrid meeting. The meeting will be held in the Aquaple
  x Community Room. The Teams link is available in the meeting agenda\, whic
@@ -1087,16 +1054,16 @@ DESCRIPTION:Parks and Recreation Commission Meeting February 15\, 2027\, 4
  7-02-15T16:00:00 The Flagstaff Parks and Recreation Commission consists of
   seven citizens\, and makes recommendations to the Council regarding Cit\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2984&month=2&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2984&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Senior Book Club
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261208T223431Z
-UID:44afb29181b15f3b78ffa9a0@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:a5a4b9f05616c1673404dd48@arizona-regional
 DESCRIPTION:Senior Book Club February 17\, 2027\, 2:00 PM Senior Book Club
   2027-02-17T14:00:00 The Senior Book Club meets on the 3rd Wednesday of ev
  ery month at the Joe C. Montoya Senior and Community Center. This Months B
@@ -1104,31 +1071,31 @@ DESCRIPTION:Senior Book Club February 17\, 2027\, 2:00 PM Senior Book Club
  enter Flagstaff AZ 86001 The Senior Book Club meets on the 3rd Wednesday o
  f every month at the Joe C. Montoya Senior and Community Center. This Mont
  hs Book it to be determined. More Details\n\nSource: https://www.flagstaff
- .az.gov/Calendar.aspx?EID=4610&month=2&year=2027&day=8&calType=0
+ .az.gov/Calendar.aspx?EID=4610&month=2&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4610&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261208T223431Z
-UID:cd1bb9cbc0a757ed9411ddc6@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:43e4a44bebd105577a2459e9@arizona-regional
 DESCRIPTION:Wily Writers February 17\, 2027\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2027-02-17T17:30:00 Join our weekly writing group to p
  ractice your writing habit! Community Room Downtown Library Flagstaff AZ 8
  6001 Join our weekly writing group to practice your writing habit! More De
  tails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4552&month
- =2&year=2027&day=8&calType=0
+ =2&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4552&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heritage Preservation Commission Meeting
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261208T223431Z
-UID:2d4272b0c6da1ed092f9e7cf@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:d1afeddf45d10b5f5c47dd5c@arizona-regional
 DESCRIPTION:Heritage Preservation Commission Meeting February 17\, 2027\, 
  4:00 PM @ This is a hybrid meeting. The meeting will be held in Council Ch
  ambers in City Hall. The Teams link is available in the meeting agenda\, w
@@ -1137,16 +1104,16 @@ DESCRIPTION:Heritage Preservation Commission Meeting February 17\, 2027\,
   2027-02-17T16:00:00 The Heritage Preservation Commission consists of seve
  n citizens: At least two (2) members must be professionals in the areas\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3994&month=2&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3994&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Flagstaff Housing Authority Meeting
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261208T223431Z
-UID:7651fdc33d356447db6c13f4@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:09e5d5dfe450cb0cb52866cc@arizona-regional
 DESCRIPTION:Flagstaff Housing Authority Meeting February 18\, 2027\, 9:00 
  AM @ This meeting is virtual only and can be joined at this Teams link (pa
  sscode zrXFhy). The meeting agenda will be uploaded to flagstaff.az.gov/27
@@ -1155,16 +1122,16 @@ DESCRIPTION:Flagstaff Housing Authority Meeting February 18\, 2027\, 9:00
  s of the Mayor and six citizens and oversees the functions of the Housing 
  Authority. One seat is set aside for a participant in the Section 8 or\n\n
  Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=2724&month=2&year=2
- 027&day=8&calType=0
+ 027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2724&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Water Commission Meeting
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261208T223431Z
-UID:7d7b8d2bd08962f3763a7ec5@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:35b1d438ae15664098140fe3@arizona-regional
 DESCRIPTION:Water Commission Meeting February 18\, 2027\, 4:00 PM @ This i
  s a hybrid meeting. The meeting will be held in Council Chambers at City H
  all. The Teams link is available in the meeting agenda\, which will be upl
@@ -1173,16 +1140,16 @@ DESCRIPTION:Water Commission Meeting February 18\, 2027\, 4:00 PM @ This i
  seven citizens and a representative from the Planning and Zoning Commissio
  n. It reviews extensions of the water and sewer collection systems\, tre\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3088&month=2&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3088&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Commission on Diversity Awareness
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20261208T223431Z
-UID:464265780140e06f4656829e@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:fa650bc3208c6bdeb462deca@arizona-regional
 DESCRIPTION:Commission on Diversity Awareness February 19\, 2027\, 1:30 PM
   @ Hybrid meeting\, Teams link is available on the meeting agenda. The mee
  ting agenda will be uploaded to https://public.destinyhosted.com Commissio
@@ -1190,16 +1157,16 @@ DESCRIPTION:Commission on Diversity Awareness February 19\, 2027\, 1:30 PM
  s available on the meeting agenda. The meeting agenda will be uploaded to 
  https://public.destinyhosted.com Flagstaff AZ 86001 More Details\n\nSource
  : https://www.flagstaff.az.gov/Calendar.aspx?EID=4045&month=2&year=2027&da
- y=8&calType=0
+ y=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4045&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Open Spaces Commission
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-DTSTAMP:20261208T223431Z
-UID:d131ae58d9180a2fdaa1c328@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:cbde7fa78da23b47057c88dd@arizona-regional
 DESCRIPTION:Open Spaces Commission February 22\, 2027\, 4:00 PM @ This is 
  a hybrid meeting. The meeting will be held in Aquaplex Community Room. The
   Teams link is available in the meeting agenda\, which will be uploaded to
@@ -1208,31 +1175,31 @@ DESCRIPTION:Open Spaces Commission February 22\, 2027\, 4:00 PM @ This is
  ssion was established in 2003 to serve as an advisory body on the acquisit
  ion\, management\, use\, restoration\, enhancement\, protection\, and cons
  erv\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2932&month=2
- &year=2027&day=8&calType=0
+ &year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2932&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261208T223431Z
-UID:ae365c45af87e1f22c69b7c3@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:ffa6467f769309c97772d0e9@arizona-regional
 DESCRIPTION:Wily Writers February 24\, 2027\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2027-02-24T17:30:00 Join our weekly writing group to p
  ractice your writing habit! Community Room Downtown Library Flagstaff AZ 8
  6001 Join our weekly writing group to practice your writing habit! More De
  tails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4553&month
- =2&year=2027&day=8&calType=0
+ =2&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4553&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Southwest Reads: Isaac's Storm
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261208T223431Z
-UID:4a6052da2f838751c275076e@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:01aa6aa2ae16226554eb878b@arizona-regional
 DESCRIPTION:Southwest Reads: Isaac's Storm February 24\, 2027\, 6:00 PM - 
  7:00 PM @ Northwest Corner Southwest Reads: Isaac's Storm 2027-02-24T18:00
  :00 Discuss the stories of the Southwest with the Southwest Reads book clu
@@ -1241,16 +1208,16 @@ DESCRIPTION:Southwest Reads: Isaac's Storm February 24\, 2027\, 6:00 PM -
  Larson. Northwest Corner Downtown Library Flagstaff AZ 86001 Discuss the s
  tories of the Southwest with the Southwest Reads book club on the fourth\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4633&month=2&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4633&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Commission on Inclusion and Adaptive Living Meeting
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261208T223431Z
-UID:980401d174a25f1a55e2b341@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:e8654a249ea8606c58eb5365@arizona-regional
 DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting February 2
  4\, 2027\, 11:00 AM @ Hybrid Meeting\, the Teams meeting link is available
   on the posted agenda flagstaff.az.gov/2784/Commission-on-Disability-Aware
@@ -1259,16 +1226,16 @@ DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting February 2
  ens\, and serves the disabled community in Flagstaff. The commission's goa
  ls are to expand educational opportunities\, improve access to housing\, b
  \n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2672&month=2&ye
- ar=2027&day=8&calType=0
+ ar=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2672&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261208T223431Z
-UID:90bdb91748e1523f8ca06d3e@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:1ce77c35c833466f321b424e@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting February 24\, 2027\, 4:
  00 PM @ This is a hybrid meeting. The meeting will be held in Council Cham
  bers at City Hall. The Teams link is available in the meeting agenda\, whi
@@ -1277,16 +1244,16 @@ DESCRIPTION:Planning and Zoning Commission Meeting February 24\, 2027\, 4:
  0:00 The Planning and Zoning Commission consists of seven citizen members\
  , and serves as an advisory board to the Council on matters relating to \n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3296&month=2&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3296&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Housing Commission
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261208T223431Z
-UID:473424673a191b35d520d966@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:fff351d7c60550c53c5f621b@arizona-regional
 DESCRIPTION:Housing Commission February 25\, 2027\, 1:00 PM - 3:00 PM @ Th
  is is a virtual meeting. The Teams link is available on the meeting agenda
  . The meeting agenda will be uploaded to https://public.destinyhosted.com/
@@ -1294,17 +1261,17 @@ DESCRIPTION:Housing Commission February 25\, 2027\, 1:00 PM - 3:00 PM @ Th
  oard to City Council\, makes recommendations with respect to housing polic
  ies\, needs\, and programs in Flagstaff\, and furnishes the Council with i
  nformation through the Housing Director. More Details\n\nSource: https://w
- ww.flagstaff.az.gov/Calendar.aspx?EID=2828&month=2&year=2027&day=8&calType
+ ww.flagstaff.az.gov/Calendar.aspx?EID=2828&month=2&year=2027&day=9&calType
  =0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2828&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Library Board Meeting
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261208T223431Z
-UID:a5b179b2484bf7a5a0373eb5@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:bf7c48a5f0619cde6feb9edb@arizona-regional
 DESCRIPTION:Library Board Meeting February 25\, 2027\, 1:00 PM - 2:30 PM @
   This is a hybrid meeting. The meeting will be held in the Downtown Librar
  y conference room. The Teams link is available in the meeting agenda\, whi
@@ -1313,16 +1280,16 @@ DESCRIPTION:Library Board Meeting February 25\, 2027\, 1:00 PM - 2:30 PM @
  no County Public Library Board consists of two County residents\, four Cit
  y residents\, and one each non-voting member of the City Council and Boar\
  n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3620&month=2&yea
- r=2027&day=8&calType=0
+ r=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3620&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tourism Commission Meeting
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261208T223431Z
-UID:ff7358db7ef4161d9fa31783@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:502abe96d1455837d66e227b@arizona-regional
 DESCRIPTION:Tourism Commission Meeting February 25\, 2027\, 1:30 PM @ This
   is a hybrid meeting. The meeting will be held in the Staff Conference Roo
  m on the 2nd floor of City Hall. The Teams link is available in the meetin
@@ -1331,16 +1298,16 @@ DESCRIPTION:Tourism Commission Meeting February 25\, 2027\, 1:30 PM @ This
  he Tourism Commission consists of seven citizens. The mission of the Touri
  sm Commission is to develop\, promote\, and maintain Flagstaff as a year-\
  n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3036&month=2&yea
- r=2027&day=8&calType=0
+ r=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3036&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sustainability Commission Meeting
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261208T223431Z
-UID:93d2f588760e163f1a249eeb@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:4ce1020a4bbb4eb73ab9f397@arizona-regional
 DESCRIPTION:Sustainability Commission Meeting February 25\, 2027\, 4:30 PM
   @ This is a hybrid meeting. The meeting will be held in the Staff Confere
  nce Room on the 2nd floor of City Hall\, or on Teams. The Teams link can b
@@ -1349,44 +1316,44 @@ DESCRIPTION:Sustainability Commission Meeting February 25\, 2027\, 4:30 PM
  Commission consists of seven Council-appointed volunteer Flagstaff communi
  ty members. The commission serves in an advisory and working capacity t\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2567&month=2&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2567&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-DTSTAMP:20261208T223431Z
-UID:95dc105b5ebb6ed71919157f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:48c48ef064da6536df7b92b3@arizona-regional
 DESCRIPTION:The Knitting Hour February 26\, 2027\, 1:00 PM - 3:00 PM @ Nor
  thwest Corner The Knitting Hour 2027-02-26T13:00:00 Northwest Corner Downt
  own Library Flagstaff AZ 86001 More Details\n\nSource: https://www.flagsta
- ff.az.gov/Calendar.aspx?EID=4355&month=2&year=2027&day=8&calType=0
+ ff.az.gov/Calendar.aspx?EID=4355&month=2&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4355&month=2&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261208T223431Z
-UID:6c81df4d635240658417221d@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:74d18dc141824c98db1ec43f@arizona-regional
 DESCRIPTION:Wily Writers March 3\, 2027\, 5:30 PM - 7:00 PM @ Community Ro
  om Wily Writers 2027-03-03T17:30:00 Join our weekly writing group to pract
  ice your writing habit! Community Room Downtown Library Flagstaff AZ 86001
   Join our weekly writing group to practice your writing habit! More Detail
  s\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4554&month=3&y
- ear=2027&day=8&calType=0
+ ear=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4554&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261208T223431Z
-UID:d1ea69ba5633d0cfb4dda159@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:8fb4e677e8aaf528ad796b7a@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting March 4\, 2027\, 11:00 AM - 12:3
  0 PM @ This meeting is virtual only. The Teams link is available on the me
  eting agenda. The meeting agenda will be uploaded to https://public.destin
@@ -1395,16 +1362,16 @@ DESCRIPTION:Indigenous Commission Meeting March 4\, 2027\, 11:00 AM - 12:3
  an advisory board to City Council\, makes recommendations with respect to 
  certain policies\, needs\, issues\, and methods in promoting the Strategic
  \n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3783&month=3&ye
- ar=2027&day=8&calType=0
+ ar=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3783&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beautification & Public Art Commission Meeting
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-DTSTAMP:20261208T223431Z
-UID:b51c766df8d69dde1fc3fd6b@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:a9e1f31344697cf7ccae0bd9@arizona-regional
 DESCRIPTION:Beautification & Public Art Commission Meeting March 8\, 2027\
  , 4:00 PM @ This is a hybrid meeting. The meeting will be held in the Staf
  f Conference Room on the 2nd floor of City Hall\, or on Teams. The Teams l
@@ -1413,31 +1380,31 @@ DESCRIPTION:Beautification & Public Art Commission Meeting March 8\, 2027\
  rt-Commission prior to the meeting. Beautification & Public Art Commission
   Meeting 2027-03-08T16:00:00 The Beautification and Public Art Commissi\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2620&month=3&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2620&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-DTSTAMP:20261208T223431Z
-UID:6cf4117c88551b1c27cb2250@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:c35c1813af3f2f855d796acc@arizona-regional
 DESCRIPTION:Wily Writers March 10\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-03-10T17:30:00 Join our weekly writing group to prac
  tice your writing habit! Community Room Downtown Library Flagstaff AZ 8600
  1 Join our weekly writing group to practice your writing habit! More Detai
  ls\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4555&month=3&
- year=2027&day=8&calType=0
+ year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4555&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-DTSTAMP:20261208T223431Z
-UID:8c030fd977f1c71ff2ef187b@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:afbfe81d222c97b2cbe37a84@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting March 10\, 2027\, 4:00 
  PM @ This is a hybrid meeting. The meeting will be held in Council Chamber
  s at City Hall. The Teams link is available in the meeting agenda\, which 
@@ -1446,32 +1413,32 @@ DESCRIPTION:Planning and Zoning Commission Meeting March 10\, 2027\, 4:00
  0 The Planning and Zoning Commission consists of seven citizen members\, a
  nd serves as an advisory board to the Council on matters relating to the\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3245&month=3&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3245&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thursday Night Book Club
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-DTSTAMP:20261208T223431Z
-UID:1a18fc3c42e67e736f281e6d@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:80cba696dcef010fc558a0c1@arizona-regional
 DESCRIPTION:Thursday Night Book Club March 11\, 2027\, 6:00 PM - 7:00 PM @
   Community Room Thursday Night Book Club 2027-03-11T18:00:00 Join the Libr
  ary's longest running book club on the 2nd Thursday of every month to disc
  uss a new book! Community Room Downtown Library Flagstaff AZ 86001 Join th
  e Library's longest running book club on the 2nd Thursday of every month t
  o discuss a new book! More Details\n\nSource: https://www.flagstaff.az.gov
- /Calendar.aspx?EID=4320&month=3&year=2027&day=8&calType=0
+ /Calendar.aspx?EID=4320&month=3&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4320&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Airport Commission Meeting
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-DTSTAMP:20261208T223431Z
-UID:586d4569a981e5a5aaed19c3@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:fc2774ff6dfd1b7d474d530f@arizona-regional
 DESCRIPTION:Airport Commission Meeting March 11\, 2027\, 1:00 PM @ This is
   a hybrid meeting. The meeting will be held at the Airport Terminal Confer
  ence Room. The Teams link is available in the meeting agenda\, which will 
@@ -1480,16 +1447,16 @@ DESCRIPTION:Airport Commission Meeting March 11\, 2027\, 1:00 PM @ This is
  consists of seven citizens\, and is responsible for reviewing and reportin
  g to the Council on the development of the Airpark and on matters affect\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3453&month=3&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3453&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Parks and Recreation Commission Meeting
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-DTSTAMP:20261208T223431Z
-UID:872c21dfb3fbe8741f6140cd@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:943ba0c44322ef53a3dc85b1@arizona-regional
 DESCRIPTION:Parks and Recreation Commission Meeting March 15\, 2027\, 4:00
   PM @ This is a hybrid meeting. The meeting will be held in the Aquaplex C
  ommunity Room. The Teams link is available in the meeting agenda\, which w
@@ -1498,16 +1465,16 @@ DESCRIPTION:Parks and Recreation Commission Meeting March 15\, 2027\, 4:00
  3-15T16:00:00 The Flagstaff Parks and Recreation Commission consists of se
  ven citizens\, and makes recommendations to the Council regarding City p\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2985&month=3&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2985&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Senior Book Club
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-DTSTAMP:20261208T223431Z
-UID:b6f861530128e7e5b630d768@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:8796ae69356d7a627e07080e@arizona-regional
 DESCRIPTION:Senior Book Club March 17\, 2027\, 2:00 PM Senior Book Club 20
  27-03-17T14:00:00 The Senior Book Club meets on the 3rd Wednesday of every
   month at the Joe C. Montoya Senior and Community Center. This Months Book
@@ -1515,31 +1482,31 @@ DESCRIPTION:Senior Book Club March 17\, 2027\, 2:00 PM Senior Book Club 20
  er Flagstaff AZ 86001 The Senior Book Club meets on the 3rd Wednesday of e
  very month at the Joe C. Montoya Senior and Community Center. This Months 
  Book it to be determined. More Details\n\nSource: https://www.flagstaff.az
- .gov/Calendar.aspx?EID=4611&month=3&year=2027&day=8&calType=0
+ .gov/Calendar.aspx?EID=4611&month=3&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4611&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-DTSTAMP:20261208T223431Z
-UID:83b7c4f7db530f90a89130f5@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:c8dd19404e8284c3ac6083bf@arizona-regional
 DESCRIPTION:Wily Writers March 17\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-03-17T17:30:00 Join our weekly writing group to prac
  tice your writing habit! Community Room Downtown Library Flagstaff AZ 8600
  1 Join our weekly writing group to practice your writing habit! More Detai
  ls\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4556&month=3&
- year=2027&day=8&calType=0
+ year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4556&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heritage Preservation Commission Meeting
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-DTSTAMP:20261208T223431Z
-UID:fdc627dde7d47e35c8d7dae1@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:7b99d0d25f8e83aa5b0e1d05@arizona-regional
 DESCRIPTION:Heritage Preservation Commission Meeting March 17\, 2027\, 4:0
  0 PM @ This is a hybrid meeting. The meeting will be held in Council Chamb
  ers in City Hall. The Teams link is available in the meeting agenda\, whic
@@ -1548,16 +1515,16 @@ DESCRIPTION:Heritage Preservation Commission Meeting March 17\, 2027\, 4:0
  27-03-17T16:00:00 The Heritage Preservation Commission consists of seven c
  itizens: At least two (2) members must be professionals in the areas of\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3995&month=3&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3995&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Flagstaff Housing Authority Meeting
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261208T223431Z
-UID:0abdb25c5dd7e510e6c97129@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:be970ecaac4bb2306ac91cfd@arizona-regional
 DESCRIPTION:Flagstaff Housing Authority Meeting March 18\, 2027\, 9:00 AM 
  @ This meeting is virtual only and can be joined at this Teams link (passc
  ode zrXFhy). The meeting agenda will be uploaded to flagstaff.az.gov/2785/
@@ -1566,16 +1533,16 @@ DESCRIPTION:Flagstaff Housing Authority Meeting March 18\, 2027\, 9:00 AM
  f the Mayor and six citizens and oversees the functions of the Housing Aut
  hority. One seat is set aside for a participant in the Section 8 or Lo\n\n
  Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=2725&month=3&year=2
- 027&day=8&calType=0
+ 027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2725&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Water Commission Meeting
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261208T223431Z
-UID:4a3f5658ee91e0bf729ebb7f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:cb99c74a8a9ea20da9b03ee4@arizona-regional
 DESCRIPTION:Water Commission Meeting March 18\, 2027\, 4:00 PM @ This is a
   hybrid meeting. The meeting will be held in Council Chambers at City Hall
  . The Teams link is available in the meeting agenda\, which will be upload
@@ -1584,16 +1551,16 @@ DESCRIPTION:Water Commission Meeting March 18\, 2027\, 4:00 PM @ This is a
  en citizens and a representative from the Planning and Zoning Commission. 
  It reviews extensions of the water and sewer collection systems\, treatm\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3089&month=3&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3089&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bicycle Advisory Committee Meeting
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261208T223431Z
-UID:cfedb27102645b2d47c4444a@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:1461f53faad157575a96b769@arizona-regional
 DESCRIPTION:Bicycle Advisory Committee Meeting March 18\, 2027\, 4:30 PM @
   This is a hybrid meeting. The meeting will be held in the Council Confere
  nce Room at the 1st floor of City Hall. The Teams link is available in the
@@ -1602,33 +1569,33 @@ DESCRIPTION:Bicycle Advisory Committee Meeting March 18\, 2027\, 4:30 PM @
  g 2027-03-18T16:30:00 Flagstaff's Bicycle Advisory Committee (BAC) is a gr
  oup of seven citizens who are appointed by and report to the City's Tra\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4255&month=3&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4255&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Commission on Diversity Awareness
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261208T223431Z
-UID:e9cc22f89fa8149d4d446f70@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:f91b76dbacf1c83986aca1da@arizona-regional
 DESCRIPTION:Commission on Diversity Awareness March 19\, 2027\, 1:30 PM @ 
  Hybrid meeting\, Teams link is available on the meeting agenda. The meetin
  g agenda will be uploaded to https://public.destinyhosted.com Commission o
  n Diversity Awareness 2027-03-19T13:30:00 Hybrid meeting\, Teams link is a
  vailable on the meeting agenda. The meeting agenda will be uploaded to htt
  ps://public.destinyhosted.com Flagstaff AZ 86001 More Details\n\nSource: h
- ttps://www.flagstaff.az.gov/Calendar.aspx?EID=4046&month=3&year=2027&day=8
+ ttps://www.flagstaff.az.gov/Calendar.aspx?EID=4046&month=3&year=2027&day=9
  &calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4046&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Open Spaces Commission
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-DTSTAMP:20261208T223431Z
-UID:880d06e96317213b70348eb0@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:3274d648719b910890cafd1d@arizona-regional
 DESCRIPTION:Open Spaces Commission March 22\, 2027\, 4:00 PM @ This is a h
  ybrid meeting. The meeting will be held in Aquaplex Community Room. The Te
  ams link is available in the meeting agenda\, which will be uploaded to ht
@@ -1637,31 +1604,31 @@ DESCRIPTION:Open Spaces Commission March 22\, 2027\, 4:00 PM @ This is a h
  on was established in 2003 to serve as an advisory body on the acquisition
  \, management\, use\, restoration\, enhancement\, protection\, and conserv
  ati\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2933&month=3
- &year=2027&day=8&calType=0
+ &year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2933&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-DTSTAMP:20261208T223431Z
-UID:4073a9fee403de0aeed8fe40@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:c77d1bf7754fdc1d2d90bdc2@arizona-regional
 DESCRIPTION:Wily Writers March 24\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-03-24T17:30:00 Join our weekly writing group to prac
  tice your writing habit! Community Room Downtown Library Flagstaff AZ 8600
  1 Join our weekly writing group to practice your writing habit! More Detai
  ls\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4557&month=3&
- year=2027&day=8&calType=0
+ year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4557&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Commission on Inclusion and Adaptive Living Meeting
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-DTSTAMP:20261208T223431Z
-UID:e4a843866154c619b9f330ef@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:b12267fdb508e1f614497c0d@arizona-regional
 DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting March 24\,
   2027\, 11:00 AM @ Hybrid Meeting\, the Teams meeting link is available on
   the posted agenda flagstaff.az.gov/2784/Commission-on-Disability-Awarenes
@@ -1670,16 +1637,16 @@ DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting March 24\,
  \, and serves the disabled community in Flagstaff. The commission's goals 
  are to expand educational opportunities\, improve access to housing\, buil
  \n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2673&month=3&ye
- ar=2027&day=8&calType=0
+ ar=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2673&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-DTSTAMP:20261208T223431Z
-UID:84f1d1c3b46beae33441901f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:5e8c2dd3177056a222887ca9@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting March 24\, 2027\, 4:00 
  PM @ This is a hybrid meeting. The meeting will be held in Council Chamber
  s at City Hall. The Teams link is available in the meeting agenda\, which 
@@ -1688,32 +1655,32 @@ DESCRIPTION:Planning and Zoning Commission Meeting March 24\, 2027\, 4:00
  0 The Planning and Zoning Commission consists of seven citizen members\, a
  nd serves as an advisory board to the Council on matters relating to the\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3297&month=3&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3297&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Banned Book Club
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261208T223431Z
-UID:6abd5d601ef5056970720f08@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:5c90e6c4f34bad4fefc858ad@arizona-regional
 DESCRIPTION:Banned Book Club March 25\, 2027\, 6:00 PM - 7:00 PM @ Communi
  ty Room Banned Book Club 2027-03-25T18:00:00 Celebrate the freedom to read
   with the Banned Book Club. This month's book is to be determined! Communi
  ty Room Downtown Library Flagstaff AZ 86001 Celebrate the freedom to read 
  with the Banned Book Club. This month's book is to be determined! More Det
  ails\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4599&month=
- 3&year=2027&day=8&calType=0
+ 3&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4599&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Housing Commission
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261208T223431Z
-UID:f88df60004d523eefbbf32f4@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:f0d122bb2bac3a0204c9f305@arizona-regional
 DESCRIPTION:Housing Commission March 25\, 2027\, 1:00 PM - 3:00 PM @ This 
  is a virtual meeting. The Teams link is available on the meeting agenda. T
  he meeting agenda will be uploaded to https://public.destinyhosted.com/age
@@ -1721,16 +1688,16 @@ DESCRIPTION:Housing Commission March 25\, 2027\, 1:00 PM - 3:00 PM @ This
  d to City Council\, makes recommendations with respect to housing policies
  \, needs\, and programs in Flagstaff\, and furnishes the Council with info
  rmation through the Housing Director. More Details\n\nSource: https://www.
- flagstaff.az.gov/Calendar.aspx?EID=2829&month=3&year=2027&day=8&calType=0
+ flagstaff.az.gov/Calendar.aspx?EID=2829&month=3&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2829&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Library Board Meeting
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261208T223431Z
-UID:98abcd464fa47f38fdeb268a@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:09978e19ee595573ac1985a9@arizona-regional
 DESCRIPTION:Library Board Meeting March 25\, 2027\, 1:00 PM - 2:30 PM @ Th
  is is a hybrid meeting. The meeting will be held in the Downtown Library c
  onference room. The Teams link is available in the meeting agenda\, which 
@@ -1739,16 +1706,16 @@ DESCRIPTION:Library Board Meeting March 25\, 2027\, 1:00 PM - 2:30 PM @ Th
  County Public Library Board consists of two County residents\, four City r
  esidents\, and one each non-voting member of the City Council and Board o\
  n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3621&month=3&yea
- r=2027&day=8&calType=0
+ r=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3621&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tourism Commission Meeting
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261208T223431Z
-UID:f72b82c27ea726e76a340da0@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:b79d07e878c708ea5f3b5df7@arizona-regional
 DESCRIPTION:Tourism Commission Meeting March 25\, 2027\, 1:30 PM @ This is
   a hybrid meeting. The meeting will be held in the Staff Conference Room o
  n the 2nd floor of City Hall. The Teams link is available in the meeting a
@@ -1757,16 +1724,16 @@ DESCRIPTION:Tourism Commission Meeting March 25\, 2027\, 1:30 PM @ This is
  Tourism Commission consists of seven citizens. The mission of the Tourism 
  Commission is to develop\, promote\, and maintain Flagstaff as a year-rou\
  n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3037&month=3&yea
- r=2027&day=8&calType=0
+ r=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3037&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pedestrian Advisory Committee Meeting
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261208T223431Z
-UID:4054ec9837f55ea0a8b77b2f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:b70965e72709b97443b1266e@arizona-regional
 DESCRIPTION:Pedestrian Advisory Committee Meeting March 25\, 2027\, 4:30 P
  M @ This is a hybrid meeting. The meeting will be held in the Council Conf
  erence Room at the 1st floor of City Hall. The Teams link is available in 
@@ -1775,16 +1742,16 @@ DESCRIPTION:Pedestrian Advisory Committee Meeting March 25\, 2027\, 4:30 P
  ee Meeting 2027-03-25T16:30:00 Flagstaff's Pedestrian Advisory Committee (
  PAC) is a group of seven citizens who are appointed by and report to th\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4151&month=3&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4151&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sustainability Commission Meeting
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261208T223431Z
-UID:ba884db1d19c67a9adcac61c@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:4fea74474ce0b729963d893b@arizona-regional
 DESCRIPTION:Sustainability Commission Meeting March 25\, 2027\, 4:30 PM @ 
  This is a hybrid meeting. The meeting will be held in the Staff Conference
   Room on the 2nd floor of City Hall\, or on Teams. The Teams link can be a
@@ -1793,44 +1760,44 @@ DESCRIPTION:Sustainability Commission Meeting March 25\, 2027\, 4:30 PM @
  mission consists of seven Council-appointed volunteer Flagstaff community 
  members. The commission serves in an advisory and working capacity to r\n\
  nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=2568&month=3&year=
- 2027&day=8&calType=0
+ 2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2568&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20261208T223431Z
-UID:e64885f9ec7b2db28d826ce1@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:c79f34e585ac3c47fe25d786@arizona-regional
 DESCRIPTION:The Knitting Hour March 26\, 2027\, 1:00 PM - 3:00 PM @ Northw
  est Corner The Knitting Hour 2027-03-26T13:00:00 Northwest Corner Downtown
   Library Flagstaff AZ 86001 More Details\n\nSource: https://www.flagstaff.
- az.gov/Calendar.aspx?EID=4356&month=3&year=2027&day=8&calType=0
+ az.gov/Calendar.aspx?EID=4356&month=3&year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4356&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-DTSTAMP:20261208T223431Z
-UID:beff251ac1003eaaf2e1ce4f@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:74ebdb2ba47b117f891a6500@arizona-regional
 DESCRIPTION:Wily Writers March 31\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-03-31T17:30:00 Join our weekly writing group to prac
  tice your writing habit! Community Room Downtown Library Flagstaff AZ 8600
  1 Join our weekly writing group to practice your writing habit! More Detai
  ls\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4558&month=3&
- year=2027&day=8&calType=0
+ year=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4558&month=3&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Poetry Book Club
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-DTSTAMP:20261208T223431Z
-UID:c261427e8ae79fbf24d1b183@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:1d11cc90d85cabe5d2026b1d@arizona-regional
 DESCRIPTION:Poetry Book Club April 1\, 2027\, 5:30 PM - 7:00 PM @ Conferen
  ce Room Poetry Book Club 2027-04-01T17:30:00 Join us for Poetry Book Club!
   This month's book is to be determined We will meet in the Conference Room
@@ -1839,16 +1806,16 @@ DESCRIPTION:Poetry Book Club April 1\, 2027\, 5:30 PM - 7:00 PM @ Conferen
  m Downtown Library Flagstaff AZ 86001 Join us for Poetry Book Club! This m
  onth's book is to be determined We will meet in the Conference Room fr\n\n
  Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=4605&month=4&year=2
- 027&day=8&calType=0
+ 027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4605&month=4&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-DTSTAMP:20261208T223431Z
-UID:8aad3e6b040d899ca47b0078@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:fd4d92a0f32245d2b5ca9b8d@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting April 1\, 2027\, 11:00 AM - 12:3
  0 PM @ This meeting is virtual only. The Teams link is available on the me
  eting agenda. The meeting agenda will be uploaded to https://public.destin
@@ -1857,31 +1824,31 @@ DESCRIPTION:Indigenous Commission Meeting April 1\, 2027\, 11:00 AM - 12:3
  an advisory board to City Council\, makes recommendations with respect to 
  certain policies\, needs\, issues\, and methods in promoting the Strategic
  \n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3784&month=4&ye
- ar=2027&day=8&calType=0
+ ar=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3784&month=4&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261208T223431Z
-UID:48536831b45a06c1874944b6@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:f254be9aa2caa91dfa3676de@arizona-regional
 DESCRIPTION:Wily Writers April 7\, 2027\, 5:30 PM - 7:00 PM @ Community Ro
  om Wily Writers 2027-04-07T17:30:00 Join our weekly writing group to pract
  ice your writing habit! Community Room Downtown Library Flagstaff AZ 86001
   Join our weekly writing group to practice your writing habit! More Detail
  s\n\nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=4559&month=4&y
- ear=2027&day=8&calType=0
+ ear=2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4559&month=4&year=2027&
- day=8&calType=0
+ day=9&calType=0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Transportation Commission
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261208T223431Z
-UID:d5cc4f99a7152447eab9e328@arizona-regional
+DTSTAMP:20261210T013501Z
+UID:e209523a46f47cf0bb28788c@arizona-regional
 DESCRIPTION:Transportation Commission April 7\, 2027\, 4:00 PM @ This is a
   hybrid meeting. The meeting will be held in Council Chambers in City Hall
  . The Teams link is available in the meeting agenda\, which will be upload
@@ -1890,8 +1857,42 @@ DESCRIPTION:Transportation Commission April 7\, 2027\, 4:00 PM @ This is a
  ion (TC) consists of seven voting members (a representative from the Flags
  taff Unified School District\, NAIPTA and five citizens) and two non-vot\n
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3385&month=4&year
- =2027&day=8&calType=0
+ =2027&day=9&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3385&month=4&year=2027&
- day=8&calType=0
+ day=9&calType=0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Thursday Night Book Club
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+DTSTAMP:20261210T013501Z
+UID:4060860be9bd398b51fc9b8f@arizona-regional
+DESCRIPTION:Thursday Night Book Club April 8\, 2027\, 6:00 PM - 7:00 PM @ 
+ Community Room Thursday Night Book Club 2027-04-08T18:00:00 Join the Libra
+ ry's longest running book club on the 2nd Thursday of every month to discu
+ ss a new book! Community Room Downtown Library Flagstaff AZ 86001 Join the
+  Library's longest running book club on the 2nd Thursday of every month to
+  discuss a new book! More Details\n\nSource: https://www.flagstaff.az.gov/
+ Calendar.aspx?EID=4321&month=4&year=2027&day=9&calType=0
+URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=4321&month=4&year=2027&
+ day=9&calType=0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Airport Commission Meeting
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+DTSTAMP:20261210T013501Z
+UID:f2161ef8b1777fe2dd9d5b2d@arizona-regional
+DESCRIPTION:Airport Commission Meeting April 8\, 2027\, 1:00 PM @ This is 
+ a hybrid meeting. The meeting will be held at the Airport Terminal Confere
+ nce Room. The Teams link is available in the meeting agenda\, which will b
+ e uploaded to flagstaff.az.gov/2778/Airport-Commission prior to the meetin
+ g. Airport Commission Meeting 2027-04-08T13:00:00 The Airport Commission c
+ onsists of seven citizens\, and is responsible for reviewing and reporting
+  to the Council on the development of the Airpark and on matters affecti\n
+ \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3454&month=4&year
+ =2027&day=9&calType=0
+URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3454&month=4&year=2027&
+ day=9&calType=0
 END:VEVENT
 END:VCALENDAR

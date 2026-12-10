@@ -5,427 +5,56 @@ CALSCALE:GREGORIAN
 X-WR-CALDESC:Events collected from VisitArizona.com
 X-WR-CALNAME:Visit Arizona Events
 BEGIN:VEVENT
-SUMMARY:The Magical Christmas Journey
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261208T223226Z
-UID:7abfa51f4e357e4d9e8de6b8@visitarizona-calendar
-DESCRIPTION:At the depot Santa’s elves tell of Princess Noel and Flurry\
- , the Christmas Eagle. Flurry\, a real live bald eagle\, greets children a
- nd gives “wing-flapping” lessons. At the tiny Bird’s-Eye Village\, c
- hildren can slip on eagle wings and soar through the miniature town featur
- ing 10 tiny houses surrounding a musical Christmas tree.Santa hops onboard
-  the train for the return trip to Clarkdale and gifts each with a little m
- emento signifying their North Pole Adventure.\n\nEvent website: https://ve
- rdecanyonrr.com/magical-christmas-journey/\n\nVisit Arizona listing: https
- ://www.visitarizona.com/events/the-magical-christmas-journey
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Verde Canyon Railroad Depot.
-URL:https://www.visitarizona.com/events/the-magical-christmas-journey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Snowflake Town Lighting
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-DTSTAMP:20261208T223226Z
-UID:de41bae987a231b17d921c77@visitarizona-calendar
-DESCRIPTION:Snowflake kicks off the holiday season with a traditional Town
-  Lighting Ceremony\, arrival of Santa\, entertainment and free cocoa to be
-  enjoyed by all.\n\nEvent website: https://snowflaketaylorchamber.org/annu
- al-events/\n\nVisit Arizona listing: https://www.visitarizona.com/events/s
- nowflake-town-lighting
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/snowflake-town-lighting
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Desert Bash & Off Road Poker Run
+SUMMARY:58th Annual Fall Festival of the Arts
 DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261208T223226Z
-UID:f06aaaccda3b1de3412923bd@visitarizona-calendar
-DESCRIPTION:A 64-mile course with five checkpoints for participants to bui
- ld the best poker hand possible and win cash. This event sells out every y
- ear with over 250 vehicles and 1\,000 participants. LIVE Entertainment\, 5
- 0/50 and drawing prizes.\n\nEvent website: https://www.golakehavasu.com/ev
- ents/desert-bash-off-road-poker-run/\n\nVisit Arizona listing: https://www
- .visitarizona.com/events/desert-bash-off-road-poker-run
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/desert-bash-off-road-poker-run
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Holiday Artist Market
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261208T223226Z
-UID:70cff132faf4edaf8678cff1@visitarizona-calendar
-DESCRIPTION:Features approximately 25 artists and makers from Sedona and a
- round Arizona\, offering unique\, handmade gifts and fine art. From cerami
- cs and jewelry to paintings\, textiles and more. The market highlights a c
- urated collection of beautiful and functional creations.\n\nEvent website:
-  https://sedonaartscenter.org/events/\n\nVisit Arizona listing: https://ww
- w.visitarizona.com/events/holiday-artist-market
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Sedona Arts Center.
-URL:https://www.visitarizona.com/events/holiday-artist-market
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Luminaria Nights de Tubac
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261206
-DTSTAMP:20261208T223226Z
-UID:86535c92a0279957306228b5@visitarizona-calendar
-DESCRIPTION:Takes place the first Friday and Saturday in December\, lighti
- ng up the Historic Village! Enjoy delicious treats\, shopping\, music\, an
- d more. Shops\, art galleries\, and restaurants are open late to explore a
- nd get some holiday shopping done.\n\nEvent website: https://www.tubacaz.c
- om/event-details/luminaria-nights\n\nVisit Arizona listing: https://www.vi
- sitarizona.com/events/luminaria-nights-de-tubac
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/luminaria-nights-de-tubac
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sparkling Surprise
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261208T223226Z
-UID:9f6d070ef7fe8485c8696438@visitarizona-calendar
-DESCRIPTION:Holiday light display surrounds the lake at Surprise Community
-  Park\, creating the ultimate holiday stroll. Wander through whimsical hol
- iday lands\, including: Magical Forest\, Polar Land\, Under the Sea\, Toyl
- and\, Lake of Surprises\, Candy Land\, New: Liberty Lane and New: Farm Lan
- d\n\nEvent website: https://surpriseaz.gov/1285/Sparkling-Surprise\n\nVisi
- t Arizona listing: https://www.visitarizona.com/events/sparkling-surprise
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Surprise Community Park\, North Bullard Avenue\, Surprise\, AZ\, 
- USA
-URL:https://www.visitarizona.com/events/sparkling-surprise
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tree Lighting
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261208T223226Z
-UID:95f6a53ef5b53496330ae5e3@visitarizona-calendar
-DESCRIPTION:The beloved holiday tradition returns as families and friends 
- gather at Tlaquepaque North. Enjoy festive entertainment\, children’s ac
- tivities\, and complimentary hot chocolate while awaiting Santa’s arriva
- l. A 26-foot Christmas tree sparkles\, filling the night with joy and wond
- er.\n\nEvent website: https://tlaq.com/events/#annual-events\n\nVisit Ariz
- ona listing: https://www.visitarizona.com/events/tree-lighting
-LAST-MODIFIED:20261208T223226Z
-LOCATION:TLAQUEPAQUE\, Arizona 179\, Sedona\, AZ\, USA
-URL:https://www.visitarizona.com/events/tree-lighting
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:40th Annual F.Q. Story Historic Home Tour & Holiday Street Market
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-DTSTAMP:20261208T223226Z
-UID:5996183fb95000512c91e979@visitarizona-calendar
-DESCRIPTION:Stroll through 10 beautiful homes and 6 gardens. Browse the vi
- brant street market\, and enjoy live music\, local bites\, and our new bee
- r & wine garden. Carolers\, luminaries\, and the iconic Cookie House.\n\nE
- vent website: https://www.fqstoryhometour.org/\n\nVisit Arizona listing: h
- ttps://www.visitarizona.com/events/40th-annual-f-q-story-historic-home-tou
- r-holiday-street-market
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/40th-annual-f-q-story-historic-hom
- e-tour-holiday-street-market
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Frontier Christmas Open House
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-DTSTAMP:20261208T223226Z
-UID:ae0b85a84e530580878b9eb9@visitarizona-calendar
-DESCRIPTION:An evening of classic holiday merrymaking\, immediately follow
- ing the Courthouse Lighting Ceremony. Stop by 6:00 p.m. – 8:30 p.m. for 
- cookies\, cider\, crafts\, and fun.\n\nEvent website: https://sharlothallm
- useum.org/frontier-christmas/\n\nVisit Arizona listing: https://www.visita
- rizona.com/events/frontier-christmas-open-house
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Sharlot Hall Museum\, West Gurley Street\, Prescott\, AZ\, USA
-URL:https://www.visitarizona.com/events/frontier-christmas-open-house
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Holiday Festival & Christmas Tree Lighting
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-DTSTAMP:20261208T223226Z
-UID:91f5a239aa862828787c89a3@visitarizona-calendar
-DESCRIPTION:The Christmas tree is 45 feet tall with 100\,000 lights! This 
- is the largest municipal tree in Arizona! More than 100\,000 additional Ch
- ristmas lights wrap the landscape trees that dance to holiday music. A tru
- e holiday winter wonderland. Live music\, performances from local bands an
- d dance organizations\, and activities for the kids along with more than 3
- 0 food trucks.\n\nEvent website: https://www.discovermarana.org/events/ann
- ual-events/holiday-festival-tree-lighting/\n\nVisit Arizona listing: https
- ://www.visitarizona.com/events/holiday-festival-christmas-tree-lighting
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Ed Honea Marana Municipal Complex
-URL:https://www.visitarizona.com/events/holiday-festival-christmas-tree-li
- ghting
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Oro Valley Holiday Festival of the Arts & Tree Lighting Celebratio
- n
-DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261208T223226Z
-UID:7f7a54d13e87749c8bad2b2b@visitarizona-calendar
-DESCRIPTION:The Oro Valley Marketplace transforms into a vibrant hub of cr
- eativity\, community\, and festive wonder. This cherished event is a corne
- rstone of the season\, inviting people of all ages to experience stunning 
- holiday décor\, live performances\, and Santa Claus’s much-anticipated 
- arrival.\n\nEvent website: https://artstateaz.org/oro-valley-holiday-festi
- val-of-lights-tree-lighting-celebration/\n\nVisit Arizona listing: https:/
- /www.visitarizona.com/events/oro-valley-holiday-festival-of-the-arts-tree-
- lighting-celebration
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/oro-valley-holiday-festival-of-the
- -arts-tree-lighting-celebration
+DTSTAMP:20261210T013313Z
+UID:f26771211e8c0e2d42a75162@visitarizona-calendar
+DESCRIPTION:One of Arizona's largest and oldest arts and fine crafts festi
+ vals\, it has been happening every December in downtown Tempe for the last
+  50 years. More than 350 national artists and craftspeople come from acros
+ s the country to sell their artwork. Food vendors\, musical entertainers a
+ nd people watching\, fill the streets.\n\nEvent website: https://www.tempe
+ festivalofthearts.com/\n\nVisit Arizona listing: https://www.visitarizona.
+ com/events/58th-annual-fall-festival-of-the-arts
+LAST-MODIFIED:20261210T013313Z
+URL:https://www.visitarizona.com/events/58th-annual-fall-festival-of-the-a
+ rts
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:38th Annual Acker Night
+SUMMARY:32nd Annual Christmas Parade of Lights
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261208T223226Z
-UID:cfac4ac61cea87c093554d93@visitarizona-calendar
-DESCRIPTION:Acker Night is an evening when participating downtown business
- es partner with local and national musical talent to bring you a fulfillin
- g evening of music\, food\, and fun during the Christmas season all while 
- donating to a worthy cause. More than 100 performers in more than 100 shop
- s.\n\nEvent website: https://www.ackernight.com/\n\nVisit Arizona listing:
-  https://www.visitarizona.com/events/38th-annual-acker-night
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/38th-annual-acker-night
+DTSTAMP:20261210T013313Z
+UID:4155c484c1cb488591868844@visitarizona-calendar
+DESCRIPTION:A free\, family-fun event. After the parade\, children can mee
+ t and take photos with Santa by the train on Frontier Street. Maverik gas 
+ station will provide hot chocolate and cookies for all. Visitors are encou
+ raged to shop and eat with local businesses before or after the event.\n\n
+ Event website: https://www.wickenburgchamber.com/annual-events#1764294707\
+ n\nVisit Arizona listing: https://www.visitarizona.com/events/32nd-annual-
+ christmas-parade-of-lights
+LAST-MODIFIED:20261210T013313Z
+URL:https://www.visitarizona.com/events/32nd-annual-christmas-parade-of-li
+ ghts
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:4th Annual Art at Anthem Holiday Festival
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261208T223226Z
-UID:af6cb8b8bfcb81b3732f6c22@visitarizona-calendar
-DESCRIPTION:Make holiday memories at the 4th Annual Art at Anthem Holiday 
- Arts Festival\, December 11–13\, 2026\, at Outlets North Phoenix! Spend 
- the day discovering unique\, handcrafted treasures from more than 60 jurie
- d artisans\, with everything from original paintings and photography to cu
- stom pottery\, handcrafted jewelry and authentic Native American art. Whet
- her you’re searching for a special gift or treating yourself to somethin
- g beautiful\, you’ll find plenty of one-of-a-kind pieces to love. Enjoy 
- a festive weekend filled with live music\, delicious food\, face painting\
- , balloon tricks\, train rides and gourmet cookies for the whole family. T
- ake in the magic of Arizona’s tallest fresh-cut Christmas tree while soa
- king up the sights\, sounds and spirit of the season. It’s the perfect w
- ay to enjoy holiday shopping\, support talented artisans and make lasting 
- memories with family and friends. Admission and parking are free! For more
-  information\, visit[https://oakcreekartsandcraftsshow.com](https://oakcre
- ekartsandcraftsshow.com/).\n\nEvent website: https://oakcreekartsandcrafts
- show.com/anthem-arts-craft-shows/\n\nVisit Arizona listing: https://www.vi
- sitarizona.com/events/4th-annual-art-at-anthem-holiday-festival
-LAST-MODIFIED:20261208T223226Z
-LOCATION:4250 W Anthem Way Phoenix\, AZ 85086
-URL:https://www.visitarizona.com/events/4th-annual-art-at-anthem-holiday-f
- estival
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:57th Annual Fourth Avenue Winter Street Fair
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261208T223226Z
-UID:11fed0c07ff44f5660a471e8@visitarizona-calendar
-DESCRIPTION:Recognized as one of the premier community celebrations in the
-  Southwest\, it is a Top 100 event both nationally and internationally. At
- tracts more than 350\,000 visitors. This family-friendly event promotes or
- iginal\, hand-made art\, with 350+ artists from around the world. Also liv
- e entertainment\, buskers\, 40+ food vendors\, beer\, and our local 4th Av
- enue merchants.\n\nEvent website: https://fourthavenue.org/fourth-avenue-w
- inter-street-fair/\n\nVisit Arizona listing: https://www.visitarizona.com/
- events/57th-annual-fourth-avenue-winter-street-fair
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/57th-annual-fourth-avenue-winter-s
- treet-fair
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:4th Annual Winter Wonderland and 36th annual Electric Light Parade
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261208T223226Z
-UID:d879fd8adcf0b6d11e41f4f5@visitarizona-calendar
-DESCRIPTION:Festive inflatables and games on the lawn. Santa will make an 
- appearance. Enjoy the picnic area and food vendors. Merchandise vendors on
-  site for those looking for the perfect Christmas gifts. Join Sonoran Swin
- g for live music. The ceremonial Christmas Tree Lighting followed by the b
- est Electric Light Parade around!\n\nEvent website: https://adventurepayso
- n.com/mec-category/signature-events/\n\nVisit Arizona listing: https://www
- .visitarizona.com/events/4th-annual-winter-wonderland-and-36th-annual-elec
- tric-light-parade
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Green Valley Park\, West Country Club Drive\, Payson\, AZ\, USA
-URL:https://www.visitarizona.com/events/4th-annual-winter-wonderland-and-3
- 6th-annual-electric-light-parade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dawn to Dusk
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261208T223226Z
-UID:f089163fdf76458441b69799@visitarizona-calendar
-DESCRIPTION:An endurance mountain bike event. Join Zia Rides at McDowell M
- ountain Regional Park to enjoy perfect December weather\, fun and fast tra
- ils\, and a great venue at the Four Peaks Staging area where you can enjoy
-  live music\, food trucks\, vendors\, and a lively beer garden. Sign up ea
- rly\, as this event always sells out!\n\nEvent website: https://ziarides.c
- om/dawn-to-dusk-arizona\n\nVisit Arizona listing: https://www.visitarizona
- .com/events/dawn-to-dusk
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/dawn-to-dusk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Holiday Boat Parade of Lights
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261208T223226Z
-UID:e98c503a79058c562ae94475@visitarizona-calendar
-DESCRIPTION:A dazzling display of festivity and creativity on water. Holid
- ay lights are expected to adorn more than 100 boats as they glitter and gl
- isten through the famed Bridgewater Channel under the London Bridge.\n\nEv
- ent website: https://www.golakehavasu.com/events/holiday-boat-parade-of-li
- ghts/\n\nVisit Arizona listing: https://www.visitarizona.com/events/holida
- y-boat-parade-of-lights
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/holiday-boat-parade-of-lights
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Peoria Holiday Festival
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261208T223226Z
-UID:9ff82489157a6bbd8571fdc3@visitarizona-calendar
-DESCRIPTION:Explore our lineup of food trucks\, sweet treats\, and artisan
-  vendors\, from comfort food to creative crafts\n\nEvent website: https://
- www.peoriaaz.gov/government/departments/arts-culture/special-events/peoria
- -holiday-festival\n\nVisit Arizona listing: https://www.visitarizona.com/e
- vents/peoria-holiday-festival
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/peoria-holiday-festival
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Phoenix Marathon
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261208T223226Z
-UID:aa8798c1a4db81f319abce64@visitarizona-calendar
-DESCRIPTION:The Phoenix Marathon boasts an all-new course that winds throu
- gh the city of Phoenix\, giving runners a unique tour of the Valley of the
-  Sun. Participants will enjoy the diverse scenery from the desert vistas d
- own to the beautiful finish near Papago Park.\n\nEvent website: https://ph
- xmarathon.com/\n\nVisit Arizona listing: https://www.visitarizona.com/even
- ts/phoenix-marathon
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/phoenix-marathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tucson Marathon
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261208T223226Z
-UID:3ee379f99edc5b58933fa2c3@visitarizona-calendar
-DESCRIPTION:Biosphere 2 to Oro Valley\, AZ. Net downhill courses along the
-  foothills of the Santa Catalina mountains run since 1969. The full Marath
- on\, 50K & Marathon Relay start at Biosphere 2 near Oracle and run down pa
- st Catalina\, through Oro Valley and finishing at Pima Community College N
- orthwest Campus. The Half Marathon starts at Golder Ranch Fire Administrat
- ion in Catalina and runs down through Oro Valley\, join The Loop Bike Path
-  next to the Cañada del Oro to the finish at Pima Community College. 50K 
- Ultra | Marathon | Half Marathon | Marathon Relay. [h](https://www.faceboo
- k.com/TucsonMarathon/)or\n\nEvent website: https://www.aravaiparunning.com
- /tucson/\n\nVisit Arizona listing: https://www.visitarizona.com/events/tuc
- son-marathon
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Biosphere 2\, South Biosphere Road\, Oracle\, AZ\, USA
-URL:https://www.visitarizona.com/events/tucson-marathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Desert Solstice Track Invitational
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261208T223226Z
-UID:66614e45356ac2339839a692@visitarizona-calendar
-DESCRIPTION:An elite-level event for record-setting and as an ideal qualif
- ier for the national 24 Hour team. [2025 USATF 24 Hour National Team Selec
- tion Procedures & Performance List](https://trailrunner.com/trail-news/202
- 5-iau-24-hour-world-championship-us-team-selection-criteria/?fbclid=IwAR0H
- ik6UhKIRXeJaWzIBx_LwlomV5bHS3iWHOvAkzgg3iX20smLnvjgVLEE). This event is by
-  invitation or qualification only. 24-hour\, 100 miles.\n\nEvent website: 
- https://svmfoundation.org/Indian-Market\n\nVisit Arizona listing: https://
- www.visitarizona.com/events/desert-solstice-track-invitational
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Camelback High School\, North 28th Street\, Phoenix\, AZ\, USA
-URL:https://www.visitarizona.com/events/desert-solstice-track-invitational
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Run Run Rudolph
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261208T223226Z
-UID:cc5879b6b0fffba9df67a020@visitarizona-calendar
-DESCRIPTION:Get Rudolph & the rest of the reindeer ready for delivery day 
- with a Half Marathon\, Quarter Marathon\, 5K\,and Reindeer Dash!The course
-  is on dedicated running trails (all asphalt and concrete) of the New Rive
- r Trail System\, starting and ending at Peoria Sports Complex.\n\nEvent we
- bsite: https://www.runguides.com/event/2495/phoenix-run-run-rudolph\n\nVis
- it Arizona listing: https://www.visitarizona.com/events/run-run-rudolph
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Rio Vista Community Park\, West Thunderbird Road\, Peoria\, AZ\, 
- USA
-URL:https://www.visitarizona.com/events/run-run-rudolph
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Across The Years
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270104
-DTSTAMP:20261208T223226Z
-UID:f86afa9eb082143eda9c0488@visitarizona-calendar
-DESCRIPTION:6 Day | 72-Hr | 48-Hr | 24-Hr | 12-Hr | 6-Hr | 200 Mile | 100 
- Mile | 100 Km | Last Person Standing | Marathon. The original fixed-time m
- ulti-day running event celebrating the New Year. The event will feature th
- e traditional 6-day race along with the 24-hour\, 48 hour\, and 72 hour ra
- ces plus multiple fixed distances\, and the ever-popular Last Person Stand
- ing event.\n\nEvent website: https://www.aravaiparunning.com/across-the-ye
- ars/\n\nVisit Arizona listing: https://www.visitarizona.com/events/across-
- the-years
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Peoria Sports Complex\, North 83rd Avenue\, Peoria\, AZ\, USA
-URL:https://www.visitarizona.com/events/across-the-years
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Deuce of Clubs Drop
+SUMMARY:2025 Taco Bell New Year’s Eve Downtown Bowl Bash
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261208T223226Z
-UID:8102ab3ec71d79d5663c2fd2@visitarizona-calendar
-DESCRIPTION:Entertainment\, music\, food and a countdown to midnight. The 
- drop of a giant electrified Deuce of Clubs from a crane\, with a giant fir
- eworks show follows.\n\nEvent website: https://showlowchamber.com/event/de
- uce-of-clubs-drop/\n\nVisit Arizona listing: https://www.visitarizona.com/
- events/deuce-of-clubs-drop
-LAST-MODIFIED:20261208T223226Z
-URL:https://www.visitarizona.com/events/deuce-of-clubs-drop
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New Year's Eve Pinecone Drop
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261208T223226Z
-UID:ea1eba5b8c7b2f395e11d122@visitarizona-calendar
-DESCRIPTION:A Flagstaff tradition\, a big countdown at 10 pm and 12 am. A 
- giant\, LED-lighted pinecone is lowered from the top of the Historic Weath
- erford Hotel.\n\nEvent website: https://www.flagstaffarizona.org/\n\nVisit
-  Arizona listing: https://www.visitarizona.com/events/new-year-s-eve-pinec
- one-drop
-LAST-MODIFIED:20261208T223226Z
-LOCATION:Weatherford Hotel\, North Leroux Street\, Flagstaff\, AZ\, USA
-URL:https://www.visitarizona.com/events/new-year-s-eve-pinecone-drop
+DTSTAMP:20261210T013313Z
+UID:d104c3721bf1bc4536858a03@visitarizona-calendar
+DESCRIPTION:Live music throughout the night\, headlined by the Lucky Devil
+ s Band! A Silent Disco\, presented by Tucson Federal Credit Union. Food tr
+ ucks and beer stations throughout the area to keep you fueled up for the b
+ ig countdown to the taco touchdown. When the clock strikes 12:00:00 a big 
+ taco is lowered from the sky to welcome 2026!\n\nEvent website: https://th
+ earizonabowl.com/event/2025-taco-bell-new-years-eve-downtown-bowl-bash/\n\
+ nVisit Arizona listing: https://www.visitarizona.com/events/2025-taco-bell
+ -new-year-s-eve-downtown-bowl-bash
+LAST-MODIFIED:20261210T013313Z
+LOCATION:Jácome Plaza\, North Stone Avenue\, Tucson\, AZ\, USA
+URL:https://www.visitarizona.com/events/2025-taco-bell-new-year-s-eve-down
+ town-bowl-bash
 END:VEVENT
 END:VCALENDAR
