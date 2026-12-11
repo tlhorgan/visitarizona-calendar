@@ -5,27 +5,10 @@ CALSCALE:GREGORIAN
 X-WR-CALDESC:Events collected from VisitArizona.com
 X-WR-CALNAME:Visit Arizona Events
 BEGIN:VEVENT
-SUMMARY:58th Annual Fall Festival of the Arts
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-DTSTAMP:20261210T013313Z
-UID:f26771211e8c0e2d42a75162@visitarizona-calendar
-DESCRIPTION:One of Arizona's largest and oldest arts and fine crafts festi
- vals\, it has been happening every December in downtown Tempe for the last
-  50 years. More than 350 national artists and craftspeople come from acros
- s the country to sell their artwork. Food vendors\, musical entertainers a
- nd people watching\, fill the streets.\n\nEvent website: https://www.tempe
- festivalofthearts.com/\n\nVisit Arizona listing: https://www.visitarizona.
- com/events/58th-annual-fall-festival-of-the-arts
-LAST-MODIFIED:20261210T013313Z
-URL:https://www.visitarizona.com/events/58th-annual-fall-festival-of-the-a
- rts
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:32nd Annual Christmas Parade of Lights
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261210T013313Z
+DTSTAMP:20261211T042705Z
 UID:4155c484c1cb488591868844@visitarizona-calendar
 DESCRIPTION:A free\, family-fun event. After the parade\, children can mee
  t and take photos with Santa by the train on Frontier Street. Maverik gas 
@@ -34,27 +17,8 @@ DESCRIPTION:A free\, family-fun event. After the parade\, children can mee
  Event website: https://www.wickenburgchamber.com/annual-events#1764294707\
  n\nVisit Arizona listing: https://www.visitarizona.com/events/32nd-annual-
  christmas-parade-of-lights
-LAST-MODIFIED:20261210T013313Z
+LAST-MODIFIED:20261211T042705Z
 URL:https://www.visitarizona.com/events/32nd-annual-christmas-parade-of-li
  ghts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:2025 Taco Bell New Year’s Eve Downtown Bowl Bash
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261210T013313Z
-UID:d104c3721bf1bc4536858a03@visitarizona-calendar
-DESCRIPTION:Live music throughout the night\, headlined by the Lucky Devil
- s Band! A Silent Disco\, presented by Tucson Federal Credit Union. Food tr
- ucks and beer stations throughout the area to keep you fueled up for the b
- ig countdown to the taco touchdown. When the clock strikes 12:00:00 a big 
- taco is lowered from the sky to welcome 2026!\n\nEvent website: https://th
- earizonabowl.com/event/2025-taco-bell-new-years-eve-downtown-bowl-bash/\n\
- nVisit Arizona listing: https://www.visitarizona.com/events/2025-taco-bell
- -new-year-s-eve-downtown-bowl-bash
-LAST-MODIFIED:20261210T013313Z
-LOCATION:Jácome Plaza\, North Stone Avenue\, Tucson\, AZ\, USA
-URL:https://www.visitarizona.com/events/2025-taco-bell-new-year-s-eve-down
- town-bowl-bash
 END:VEVENT
 END:VCALENDAR
