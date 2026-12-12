@@ -4,10 +4,10 @@ PRODID:-//Arizona Regional Events//EN
 X-WR-CALNAME:Visit Mesa
 BEGIN:VEVENT
 SUMMARY:Community Open Studio (every Wed & Sat)
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261211T042835Z
-UID:1a6450f9a6f34dd6b20c2c8e@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:928bf88cddbc57d71eac499a@arizona-regional
 DESCRIPTION:Sol CIty Clay Mesa 943 S Gilbert Rd\, Suite 102 Mesa\, Arizona
   85204\n\nSource: https://www.visitmesa.com/events/community-open-studio-e
  very-wed-sat/
@@ -16,10 +16,10 @@ URL:https://www.visitmesa.com/events/community-open-studio-every-wed-sat/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thieves Market
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270404
-DTSTAMP:20261211T042835Z
-UID:1a06385f9c285eb25f89c36c@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:6507ad82e1a9f1432aa5ee25@arizona-regional
 DESCRIPTION:EVIT Main St. Campus 1601 W Main ST Mesa\, Arizona 85201\n\nSo
  urce: https://www.visitmesa.com/events/thieves-market/
 LOCATION:1601 W Main ST Mesa\, Arizona 85201
@@ -27,10 +27,10 @@ URL:https://www.visitmesa.com/events/thieves-market/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beginner/âIntermediate Drawing: Animal Portraits
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261211T042835Z
-UID:35409ae4bb0b11d65e5342f0@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:7b43b3ed19317138dcc3d596@arizona-regional
 DESCRIPTION:Drawing/Painting Studio 1 E Main St Mesa\, Arizona\n\nSource: 
  https://www.visitmesa.com/events/beginner-intermediate-drawing-animal-port
  raits/
@@ -39,10 +39,10 @@ URL:https://www.visitmesa.com/events/beginner-intermediate-drawing-animal-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Celebration
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20271108
-DTSTAMP:20261211T042835Z
-UID:4e6754883189aca5e79af67f@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:22f03e8979e6b7fedfa18b37@arizona-regional
 DESCRIPTION:Mesa Arts Center - Ikeda Theater 1 West Main Street Mesa\, Ari
  zona 85201\n\nSource: https://www.visitmesa.com/events/celebration/
 LOCATION:1 West Main Street Mesa\, Arizona 85201
@@ -50,10 +50,10 @@ URL:https://www.visitmesa.com/events/celebration/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Winter 6wk Session BOOKING NOW
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261211T042835Z
-UID:79b59027e0c846744d7e0c69@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:626fcf4962c7c8ccc6257f0a@arizona-regional
 DESCRIPTION:943 S Gilbert Rd STE 102 943 S Gilbert Rd STE 102 Mesa\, Arizo
  na 85204\n\nSource: https://www.visitmesa.com/events/winter-6wk-session-bo
  oking-now/
@@ -63,20 +63,20 @@ URL:https://www.visitmesa.com/events/winter-6wk-session-booking-now/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Saturday Speakers Program
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261211T042835Z
-UID:9d69482fff5abf046cb1c130@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:ad44e5c11ad49685ab875641@arizona-regional
 DESCRIPTION:2017 N Greenfield Rd Mesa\, Arizona\n\nSource: https://www.vis
  itmesa.com/events/saturday-speakers-program/
 URL:https://www.visitmesa.com/events/saturday-speakers-program/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ZooLights: Timeless tradition. Endless wonder. Presented by SRP
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261211T042835Z
-UID:6cbc24caae4b955f1d2d8bee@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:c302cb32a00a4c5ba1f7ea3c@arizona-regional
 DESCRIPTION:Phoenix Zoo 455 North Galvin Parkway Phoenix\, AZ 85008\n\nSou
  rce: https://www.visitmesa.com/events/zoolights-timeless-tradition-endless
  -wonder-presented-by-srp/
@@ -86,10 +86,10 @@ URL:https://www.visitmesa.com/events/zoolights-timeless-tradition-endless-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Winter Wonderland Ice Rink
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261211T042835Z
-UID:648b19bb6e4936fa2f299481@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:ea48fa69350a95be36d237e4@arizona-regional
 DESCRIPTION:Mesa City Center 56 E Main St Mesa\, AZ 85201\n\nSource: https
  ://www.visitmesa.com/events/winter-wonderland-ice-rink/
 LOCATION:56 E Main St Mesa\, AZ 85201
@@ -97,10 +97,10 @@ URL:https://www.visitmesa.com/events/winter-wonderland-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mesa Arizona Temple Lights
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261211T042835Z
-UID:e54390b1c011a0faee7ae88b@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:9d676d6f5c129452ef2e4871@arizona-regional
 DESCRIPTION:Mesa Temple & Visitors Center 455 E. main St Mesa\, Arizona 85
  204\n\nSource: https://www.visitmesa.com/events/mesa-arizona-temple-lights
  /
@@ -109,10 +109,10 @@ URL:https://www.visitmesa.com/events/mesa-arizona-temple-lights/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Christmas Carol
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261211T042835Z
-UID:04ee804b805e12be547130a8@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:44dd999a7c048da8305771cd@arizona-regional
 DESCRIPTION:Hale Centre Theatre 50 W Page Ave Gilbert\, AZ 85233\n\nSource
  : https://www.visitmesa.com/events/a-christmas-carol-play-with-music/
 LOCATION:50 W Page Ave Gilbert\, AZ 85233
@@ -120,10 +120,10 @@ URL:https://www.visitmesa.com/events/a-christmas-carol-play-with-music/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visits with Santa
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261211T042835Z
-UID:f8dd28f81f25c57c656b6286@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:681c5683fd33aad2648f88a1@arizona-regional
 DESCRIPTION:The Post 26 N Macdonald Mesa\, AZ 85201\n\nSource: https://www
  .visitmesa.com/events/visits-with-santa-2/
 LOCATION:26 N Macdonald Mesa\, AZ 85201
@@ -131,10 +131,10 @@ URL:https://www.visitmesa.com/events/visits-with-santa-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MLS Next Fest
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261211T042835Z
-UID:f2dd954ef1dbfac635203a44@arizona-regional
+DTSTAMP:20261212T041655Z
+UID:124e0990ca248a2105191404@arizona-regional
 DESCRIPTION:Arizona Athletic Grounds 6321 S Ellsworth Rd Mesa\, AZ 85212\n
  \nSource: https://www.visitmesa.com/events/mls-next-fest/
 LOCATION:6321 S Ellsworth Rd Mesa\, AZ 85212
