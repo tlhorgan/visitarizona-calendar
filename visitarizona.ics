@@ -5,53 +5,17 @@ CALSCALE:GREGORIAN
 X-WR-CALDESC:Events collected from VisitArizona.com
 X-WR-CALNAME:Visit Arizona Events
 BEGIN:VEVENT
-SUMMARY:33rd Annual Glendale Glitters
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20270102
-DTSTAMP:20261213T025930Z
-UID:cda2bccac1679cf2e11fa26d@visitarizona-calendar
-DESCRIPTION:Exquisite arrangement of lights\, complimented by interactive 
- features and holiday displays! Products from vendors\, holiday songs from 
- carolers\, and a visit with Santa!The Light display remains up until Janua
- ry 1st.\n\nEvent website: https://www.glendaleaz.gov/Play/Special-Events\n
- \nVisit Arizona listing: https://www.visitarizona.com/events/33rd-annual-g
- lendale-glitters
-LAST-MODIFIED:20261213T025930Z
-LOCATION:Murphy Park\, West Glendale Avenue\, Glendale\, AZ\, USA
-URL:https://www.visitarizona.com/events/33rd-annual-glendale-glitters
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:21st Annual Vail Jingle Trail
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261213T025930Z
-UID:c4c8669eb2e069795e1cf1b2@visitarizona-calendar
-DESCRIPTION:Enjoy a holiday themed race with course decorations\, cheering
-  and motivation from Mica Mountain Cross Country\, themed shirts\, and awa
- rds.\n\nEvent website: https://runsignup.com/Race/AZ/Tucson/VailJingleTrai
- l\n\nVisit Arizona listing: https://www.visitarizona.com/events/21st-annua
- l-vail-jingle-trail
-LAST-MODIFIED:20261213T025930Z
-LOCATION:Mica Mountain High School
-URL:https://www.visitarizona.com/events/21st-annual-vail-jingle-trail
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:2025 Taco Bell New Year’s Eve Downtown Bowl Bash
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261213T025930Z
-UID:d104c3721bf1bc4536858a03@visitarizona-calendar
-DESCRIPTION:Live music throughout the night\, headlined by the Lucky Devil
- s Band! A Silent Disco\, presented by Tucson Federal Credit Union. Food tr
- ucks and beer stations throughout the area to keep you fueled up for the b
- ig countdown to the taco touchdown. When the clock strikes 12:00:00 a big 
- taco is lowered from the sky to welcome 2026!\n\nEvent website: https://th
- earizonabowl.com/event/2025-taco-bell-new-years-eve-downtown-bowl-bash/\n\
- nVisit Arizona listing: https://www.visitarizona.com/events/2025-taco-bell
- -new-year-s-eve-downtown-bowl-bash
-LAST-MODIFIED:20261213T025930Z
-LOCATION:Jácome Plaza\, North Stone Avenue\, Tucson\, AZ\, USA
-URL:https://www.visitarizona.com/events/2025-taco-bell-new-year-s-eve-down
- town-bowl-bash
+SUMMARY:Million Lights 5K Fun Run
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261215T084300Z
+UID:54d14c8ac9caab8f6fd6843c@visitarizona-calendar
+DESCRIPTION:Along the course\, recharge at our water and peppermint statio
+ n\, then celebrate at the finish line with hot chocolate\, holiday cookies
+ \, chocolate treats\, and a commemorative finisher mug for every participa
+ nt.\n\nEvent website: https://www.millionlights5k.com/\n\nVisit Arizona li
+ sting: https://www.visitarizona.com/events/million-lights-5k-fun-run
+LAST-MODIFIED:20261215T084300Z
+URL:https://www.visitarizona.com/events/million-lights-5k-fun-run
 END:VEVENT
 END:VCALENDAR
