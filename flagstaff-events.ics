@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Senior Book Club
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:c0f69f9190e6ae092f032251@arizona-regional
 DESCRIPTION:Senior Book Club December 16\, 2026\, 2:00 PM Senior Book Club
   2026-12-16T14:00:00 The Senior Book Club meets on the 3rd Wednesday of ev
@@ -23,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:74b706bdf6803e3319269620@arizona-regional
 DESCRIPTION:Wily Writers December 16\, 2026\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2026-12-16T17:30:00 Join our weekly writing group to p
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:Southwest Reads: The Monkey Wrench Gang
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:bee21a02ad480b10625b0780@arizona-regional
 DESCRIPTION:Southwest Reads: The Monkey Wrench Gang December 16\, 2026\, 6
  :00 PM - 7:00 PM @ Northwest Corner Southwest Reads: The Monkey Wrench Gan
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:Heritage Preservation Commission Meeting
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:bcb1d428b3d7c79de636f95d@arizona-regional
 DESCRIPTION:Heritage Preservation Commission Meeting December 16\, 2026\, 
  4:00 PM @ This is a hybrid meeting. The meeting will be held in Council Ch
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Sustainability Commission Meeting
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:33c392e92268c21e2add0f5d@arizona-regional
 DESCRIPTION:Sustainability Commission Meeting December 16\, 2026\, 4:30 PM
   @ This is a hybrid meeting. The meeting will be held in the Staff Confere
@@ -92,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:Flagstaff Housing Authority Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:6ee34ae4e7cc016ded1dd14a@arizona-regional
 DESCRIPTION:Flagstaff Housing Authority Meeting December 17\, 2026\, 9:00 
  AM @ This meeting is virtual only and can be joined at this Teams link (pa
@@ -110,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:Water Commission Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:bdfba1de243788d228d25b2b@arizona-regional
 DESCRIPTION:Water Commission Meeting December 17\, 2026\, 4:00 PM @ This i
  s a hybrid meeting. The meeting will be held in Council Chambers at City H
@@ -128,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:Southside Community Flooding Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:2dc86174701d2b02b11b4491@arizona-regional
 DESCRIPTION:Southside Community Flooding Meeting December 17\, 2026\, 6:00
   PM - 7:00 PM @ Council Chambers Southside Community Flooding Meeting 2026
@@ -146,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:Commission on Diversity Awareness
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:ab554699b9a17be3c0ba7b20@arizona-regional
 DESCRIPTION:Commission on Diversity Awareness December 18\, 2026\, 1:30 PM
   @ Hybrid meeting\, Teams link is available on the meeting agenda. The mee
@@ -163,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:Saturday Story Stop
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:0432b46157ee2db14faf039c@arizona-regional
 DESCRIPTION:Saturday Story Stop December 19\, 2026\, 10:30 AM - 11:00 AM @
   Community Room Saturday Story Stop 2026-12-19T10:30:00 Come to a fun-fill
@@ -178,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:Parks and Recreation Commission Meeting
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:5cb72438103753d29a0c5e44@arizona-regional
 DESCRIPTION:Parks and Recreation Commission Meeting December 21\, 2026\, 4
  :00 PM @ This is a hybrid meeting. The meeting will be held in the Aquaple
@@ -196,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:a08e5901fe486b283f9effe5@arizona-regional
 DESCRIPTION:Wily Writers December 23\, 2026\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2026-12-23T17:30:00 Join our weekly writing group to p
@@ -211,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:Commission on Inclusion and Adaptive Living Meeting
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:1f5b43220e134f17d0850e47@arizona-regional
 DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting December 2
  3\, 2026\, 11:00 AM @ Hybrid Meeting\, the Teams meeting link is available
@@ -229,7 +229,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:161ac027840513d4c9b161bf@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting December 23\, 2026\, 4:
  00 PM @ This is a hybrid meeting. The meeting will be held in Council Cham
@@ -247,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:Library Board Meeting
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:18f7109f2429795075a45037@arizona-regional
 DESCRIPTION:Library Board Meeting December 24\, 2026\, 1:00 PM - 2:30 PM @
   This is a hybrid meeting. The meeting will be held in the Downtown Librar
@@ -265,7 +265,7 @@ BEGIN:VEVENT
 SUMMARY:Tourism Commission Meeting
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:270bc6f26fd0ca841706b1a4@arizona-regional
 DESCRIPTION:Tourism Commission Meeting December 24\, 2026\, 1:30 PM @ This
   is a hybrid meeting. The meeting will be held in the Staff Conference Roo
@@ -283,7 +283,7 @@ BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:0732cf0eabf80c566672b0f9@arizona-regional
 DESCRIPTION:The Knitting Hour December 25\, 2026\, 1:00 PM - 3:00 PM @ Nor
  thwest Corner The Knitting Hour 2026-12-25T13:00:00 Northwest Corner Downt
@@ -296,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:Saturday Story Stop
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:71744c99e707d98db8ae53c0@arizona-regional
 DESCRIPTION:Saturday Story Stop December 26\, 2026\, 10:30 AM - 11:00 AM @
   Community Room Saturday Story Stop 2026-12-26T10:30:00 Come to a fun-fill
@@ -311,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:Open Spaces Commission
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:49642ef09c319192f12c87ed@arizona-regional
 DESCRIPTION:Open Spaces Commission December 28\, 2026\, 4:00 PM @ This is 
  a hybrid meeting. The meeting will be held in Aquaplex Community Room. The
@@ -329,7 +329,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:7d2b8e8e47fe5eb295ab589d@arizona-regional
 DESCRIPTION:Wily Writers December 30\, 2026\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2026-12-30T17:30:00 Join our weekly writing group to p
@@ -344,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:b6494f2b3a33c7a2517008e1@arizona-regional
 DESCRIPTION:Wily Writers January 6\, 2027\, 5:30 PM - 7:00 PM @ Community 
  Room Wily Writers 2027-01-06T17:30:00 Join our weekly writing group to pra
@@ -359,7 +359,7 @@ BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:68ce6fdd7c2974a1b2706e71@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting January 7\, 2027\, 11:00 AM - 12
  :30 PM @ This meeting is virtual only. The Teams link is available on the 
@@ -377,7 +377,7 @@ BEGIN:VEVENT
 SUMMARY:Beautification & Public Art Commission Meeting
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:8fcd4640b4d557401d2623fb@arizona-regional
 DESCRIPTION:Beautification & Public Art Commission Meeting January 11\, 20
  27\, 4:00 PM @ This is a hybrid meeting. The meeting will be held in the S
@@ -395,7 +395,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:ddc226e5175017e256bb40d5@arizona-regional
 DESCRIPTION:Wily Writers January 13\, 2027\, 5:30 PM - 7:00 PM @ Community
   Room Wily Writers 2027-01-13T17:30:00 Join our weekly writing group to pr
@@ -410,7 +410,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:82b369afa74df9e828fdddb8@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting January 13\, 2027\, 4:0
  0 PM @ This is a hybrid meeting. The meeting will be held in Council Chamb
@@ -428,7 +428,7 @@ BEGIN:VEVENT
 SUMMARY:Thursday Night Book Club
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:e9d934337cee386b6d9c3536@arizona-regional
 DESCRIPTION:Thursday Night Book Club January 14\, 2027\, 6:00 PM - 7:00 PM
   @ Community Room Thursday Night Book Club 2027-01-14T18:00:00 Join the Li
@@ -444,7 +444,7 @@ BEGIN:VEVENT
 SUMMARY:Airport Commission Meeting
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:97d0f5d62f74914229c0c232@arizona-regional
 DESCRIPTION:Airport Commission Meeting January 14\, 2027\, 1:00 PM @ This 
  is a hybrid meeting. The meeting will be held at the Airport Terminal Conf
@@ -462,7 +462,7 @@ BEGIN:VEVENT
 SUMMARY:Commission on Diversity Awareness
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:c8d99b4a017afaa86ba958be@arizona-regional
 DESCRIPTION:Commission on Diversity Awareness January 15\, 2027\, 1:30 PM 
  @ Hybrid meeting\, Teams link is available on the meeting agenda. The meet
@@ -479,7 +479,7 @@ BEGIN:VEVENT
 SUMMARY:Parks and Recreation Commission Meeting
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:bee7bb710a0c7effd7f30eb9@arizona-regional
 DESCRIPTION:Parks and Recreation Commission Meeting January 18\, 2027\, 4:
  00 PM @ This is a hybrid meeting. The meeting will be held in the Aquaplex
@@ -497,7 +497,7 @@ BEGIN:VEVENT
 SUMMARY:Senior Book Club
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:e5bd5340a6dbf24b2f6e4f36@arizona-regional
 DESCRIPTION:Senior Book Club January 20\, 2027\, 2:00 PM - 3:00 PM Senior 
  Book Club 2027-01-20T14:00:00 The Senior Book Club meets on the 3rd Wednes
@@ -514,7 +514,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:8847a1e3a5311abf1a3ec1ca@arizona-regional
 DESCRIPTION:Wily Writers January 20\, 2027\, 5:30 PM - 7:00 PM @ Community
   Room Wily Writers 2027-01-20T17:30:00 Join our weekly writing group to pr
@@ -529,7 +529,7 @@ BEGIN:VEVENT
 SUMMARY:Heritage Preservation Commission Meeting
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:72d9fba3aceba52402708b5a@arizona-regional
 DESCRIPTION:Heritage Preservation Commission Meeting January 20\, 2027\, 4
  :00 PM @ This is a hybrid meeting. The meeting will be held in Council Cha
@@ -547,7 +547,7 @@ BEGIN:VEVENT
 SUMMARY:Flagstaff Housing Authority Meeting
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:cbd6939ffda927301d9825c5@arizona-regional
 DESCRIPTION:Flagstaff Housing Authority Meeting January 21\, 2027\, 9:00 A
  M @ This meeting is virtual only and can be joined at this Teams link (pas
@@ -565,7 +565,7 @@ BEGIN:VEVENT
 SUMMARY:Water Commission Meeting
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:56d3e5d72753a18de1f4383f@arizona-regional
 DESCRIPTION:Water Commission Meeting January 21\, 2027\, 4:00 PM @ This is
   a hybrid meeting. The meeting will be held in Council Chambers at City Ha
@@ -583,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:Bicycle Advisory Committee Meeting
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:c851cf1fc2dbc144045c9e8c@arizona-regional
 DESCRIPTION:Bicycle Advisory Committee Meeting January 21\, 2027\, 4:30 PM
   @ This is a hybrid meeting. The meeting will be held in the Council Confe
@@ -601,7 +601,7 @@ BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:02806841aea069f6d9ef9cd7@arizona-regional
 DESCRIPTION:The Knitting Hour January 22\, 2027\, 1:00 PM - 3:00 PM @ Nort
  hwest Corner The Knitting Hour 2027-01-22T13:00:00 Northwest Corner Downto
@@ -614,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:Open Spaces Commission
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:2fc9ba9400af88843ac62de1@arizona-regional
 DESCRIPTION:Open Spaces Commission January 25\, 2027\, 4:00 PM @ This is a
   hybrid meeting. The meeting will be held in Aquaplex Community Room. The 
@@ -632,7 +632,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:1dcde65d17403c8e3ff5635d@arizona-regional
 DESCRIPTION:Wily Writers January 27\, 2027\, 5:30 PM - 7:00 PM @ Community
   Room Wily Writers 2027-01-27T17:30:00 Join our weekly writing group to pr
@@ -647,7 +647,7 @@ BEGIN:VEVENT
 SUMMARY:Commission on Inclusion and Adaptive Living Meeting
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:1b2bbdbd0343d0befa6db0b3@arizona-regional
 DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting January 27
  \, 2027\, 11:00 AM @ Hybrid Meeting\, the Teams meeting link is available 
@@ -665,7 +665,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:44a8cf8c6130bb076c8a6128@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting January 27\, 2027\, 4:0
  0 PM @ This is a hybrid meeting. The meeting will be held in Council Chamb
@@ -683,7 +683,7 @@ BEGIN:VEVENT
 SUMMARY:Banned Book Club
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:6c2c561016941fda979d5f1f@arizona-regional
 DESCRIPTION:Banned Book Club January 28\, 2027\, 6:00 PM - 7:00 PM @ Commu
  nity Room Banned Book Club 2027-01-28T18:00:00 Celebrate the freedom to re
@@ -699,7 +699,7 @@ BEGIN:VEVENT
 SUMMARY:Housing Commission
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:7bcbfc6faf8382f565930b43@arizona-regional
 DESCRIPTION:Housing Commission January 28\, 2027\, 1:00 PM - 3:00 PM @ Thi
  s is a virtual meeting. The Teams link is available on the meeting agenda.
@@ -717,7 +717,7 @@ BEGIN:VEVENT
 SUMMARY:Library Board Meeting
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:776f298de6fc1600f2cf6840@arizona-regional
 DESCRIPTION:Library Board Meeting January 28\, 2027\, 1:00 PM - 2:30 PM @ 
  This is a hybrid meeting. The meeting will be held in the Downtown Library
@@ -735,7 +735,7 @@ BEGIN:VEVENT
 SUMMARY:Tourism Commission Meeting
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:faac5eb11c9854e0b284cd8f@arizona-regional
 DESCRIPTION:Tourism Commission Meeting January 28\, 2027\, 1:30 PM @ This 
  is a hybrid meeting. The meeting will be held in the Staff Conference Room
@@ -753,7 +753,7 @@ BEGIN:VEVENT
 SUMMARY:Pedestrian Advisory Committee Meeting
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:0a2ab389769030ae5a78d44a@arizona-regional
 DESCRIPTION:Pedestrian Advisory Committee Meeting January 28\, 2027\, 4:30
   PM @ This is a hybrid meeting. The meeting will be held in the Council Co
@@ -771,7 +771,7 @@ BEGIN:VEVENT
 SUMMARY:Sustainability Commission Meeting
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:c05ed70b0cd9acf69385408d@arizona-regional
 DESCRIPTION:Sustainability Commission Meeting January 28\, 2027\, 4:30 PM 
  @ This is a hybrid meeting. The meeting will be held in the Staff Conferen
@@ -789,7 +789,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:d0f5551f108c7dd12aafed72@arizona-regional
 DESCRIPTION:Wily Writers February 3\, 2027\, 5:30 PM - 7:00 PM @ Community
   Room Wily Writers 2027-02-03T17:30:00 Join our weekly writing group to pr
@@ -804,7 +804,7 @@ BEGIN:VEVENT
 SUMMARY:Transportation Commission
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:0990ef465883eb553ff17471@arizona-regional
 DESCRIPTION:Transportation Commission February 3\, 2027\, 4:00 PM @ This i
  s a hybrid meeting. The meeting will be held in Council Chambers in City H
@@ -822,7 +822,7 @@ BEGIN:VEVENT
 SUMMARY:Poetry Book Club
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:98cde65214df9087d8f6ce67@arizona-regional
 DESCRIPTION:Poetry Book Club February 4\, 2027\, 5:30 PM - 7:00 PM @ Confe
  rence Room Poetry Book Club 2027-02-04T17:30:00 Join us for Poetry Book Cl
@@ -840,7 +840,7 @@ BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:f3730304448ca3cb77a5dae2@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting February 4\, 2027\, 11:00 AM - 1
  2:30 PM @ This meeting is virtual only. The Teams link is available on the
@@ -858,7 +858,7 @@ BEGIN:VEVENT
 SUMMARY:Beautification & Public Art Commission Meeting
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:6679eb9a7f58781d7dff4be1@arizona-regional
 DESCRIPTION:Beautification & Public Art Commission Meeting February 8\, 20
  27\, 4:00 PM @ This is a hybrid meeting. The meeting will be held in the S
@@ -876,7 +876,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:d282e591fa45af5be64bf510@arizona-regional
 DESCRIPTION:Wily Writers February 10\, 2027\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2027-02-10T17:30:00 Join our weekly writing group to p
@@ -891,7 +891,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:1b65f982ba72f345950caa73@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting February 10\, 2027\, 4:
  00 PM @ This is a hybrid meeting. The meeting will be held in Council Cham
@@ -909,7 +909,7 @@ BEGIN:VEVENT
 SUMMARY:Thursday Night Book Club
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:5a78aaef53558eeeae24c818@arizona-regional
 DESCRIPTION:Thursday Night Book Club February 11\, 2027\, 6:00 PM - 7:00 P
  M @ Community Room Thursday Night Book Club 2027-02-11T18:00:00 Join the L
@@ -925,7 +925,7 @@ BEGIN:VEVENT
 SUMMARY:Airport Commission Meeting
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:136459e2474a4652749437be@arizona-regional
 DESCRIPTION:Airport Commission Meeting February 11\, 2027\, 1:00 PM @ This
   is a hybrid meeting. The meeting will be held at the Airport Terminal Con
@@ -943,7 +943,7 @@ BEGIN:VEVENT
 SUMMARY:Parks and Recreation Commission Meeting
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:8a0a28aa4f1c966a489a6d00@arizona-regional
 DESCRIPTION:Parks and Recreation Commission Meeting February 15\, 2027\, 4
  :00 PM @ This is a hybrid meeting. The meeting will be held in the Aquaple
@@ -961,7 +961,7 @@ BEGIN:VEVENT
 SUMMARY:Senior Book Club
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:ee963f5dd0e656aa423f7927@arizona-regional
 DESCRIPTION:Senior Book Club February 17\, 2027\, 2:00 PM Senior Book Club
   2027-02-17T14:00:00 The Senior Book Club meets on the 3rd Wednesday of ev
@@ -978,7 +978,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:624e887600350ddd21872b50@arizona-regional
 DESCRIPTION:Wily Writers February 17\, 2027\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2027-02-17T17:30:00 Join our weekly writing group to p
@@ -993,7 +993,7 @@ BEGIN:VEVENT
 SUMMARY:Heritage Preservation Commission Meeting
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:85ee84cf009d17412fd93309@arizona-regional
 DESCRIPTION:Heritage Preservation Commission Meeting February 17\, 2027\, 
  4:00 PM @ This is a hybrid meeting. The meeting will be held in Council Ch
@@ -1011,7 +1011,7 @@ BEGIN:VEVENT
 SUMMARY:Flagstaff Housing Authority Meeting
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:43f1fcb7c44682db6e9e8553@arizona-regional
 DESCRIPTION:Flagstaff Housing Authority Meeting February 18\, 2027\, 9:00 
  AM @ This meeting is virtual only and can be joined at this Teams link (pa
@@ -1029,7 +1029,7 @@ BEGIN:VEVENT
 SUMMARY:Water Commission Meeting
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:667e9516acecf560689e7de3@arizona-regional
 DESCRIPTION:Water Commission Meeting February 18\, 2027\, 4:00 PM @ This i
  s a hybrid meeting. The meeting will be held in Council Chambers at City H
@@ -1047,7 +1047,7 @@ BEGIN:VEVENT
 SUMMARY:Commission on Diversity Awareness
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:d0b011cdd389116206645153@arizona-regional
 DESCRIPTION:Commission on Diversity Awareness February 19\, 2027\, 1:30 PM
   @ Hybrid meeting\, Teams link is available on the meeting agenda. The mee
@@ -1064,7 +1064,7 @@ BEGIN:VEVENT
 SUMMARY:Open Spaces Commission
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:b7cf9363f3543a40287fab5e@arizona-regional
 DESCRIPTION:Open Spaces Commission February 22\, 2027\, 4:00 PM @ This is 
  a hybrid meeting. The meeting will be held in Aquaplex Community Room. The
@@ -1082,7 +1082,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:2d0a8cf8a2ecca6f88480b25@arizona-regional
 DESCRIPTION:Wily Writers February 24\, 2027\, 5:30 PM - 7:00 PM @ Communit
  y Room Wily Writers 2027-02-24T17:30:00 Join our weekly writing group to p
@@ -1097,7 +1097,7 @@ BEGIN:VEVENT
 SUMMARY:Southwest Reads: Isaac's Storm
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:c20dcb37c2f92cdde798ac01@arizona-regional
 DESCRIPTION:Southwest Reads: Isaac's Storm February 24\, 2027\, 6:00 PM - 
  7:00 PM @ Northwest Corner Southwest Reads: Isaac's Storm 2027-02-24T18:00
@@ -1115,7 +1115,7 @@ BEGIN:VEVENT
 SUMMARY:Commission on Inclusion and Adaptive Living Meeting
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:84684df3de4ad9f60907552a@arizona-regional
 DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting February 2
  4\, 2027\, 11:00 AM @ Hybrid Meeting\, the Teams meeting link is available
@@ -1133,7 +1133,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:12b46f4f40bfada61391f579@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting February 24\, 2027\, 4:
  00 PM @ This is a hybrid meeting. The meeting will be held in Council Cham
@@ -1151,7 +1151,7 @@ BEGIN:VEVENT
 SUMMARY:Housing Commission
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:848be5ff17591eb3bc4e9c74@arizona-regional
 DESCRIPTION:Housing Commission February 25\, 2027\, 1:00 PM - 3:00 PM @ Th
  is is a virtual meeting. The Teams link is available on the meeting agenda
@@ -1169,7 +1169,7 @@ BEGIN:VEVENT
 SUMMARY:Library Board Meeting
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:d7b5456401f8c3c5ae27e9a2@arizona-regional
 DESCRIPTION:Library Board Meeting February 25\, 2027\, 1:00 PM - 2:30 PM @
   This is a hybrid meeting. The meeting will be held in the Downtown Librar
@@ -1187,7 +1187,7 @@ BEGIN:VEVENT
 SUMMARY:Tourism Commission Meeting
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:e2ba79e79418c1c10fbcbe2b@arizona-regional
 DESCRIPTION:Tourism Commission Meeting February 25\, 2027\, 1:30 PM @ This
   is a hybrid meeting. The meeting will be held in the Staff Conference Roo
@@ -1205,7 +1205,7 @@ BEGIN:VEVENT
 SUMMARY:Sustainability Commission Meeting
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:a921dbd58f6be55ead2b5893@arizona-regional
 DESCRIPTION:Sustainability Commission Meeting February 25\, 2027\, 4:30 PM
   @ This is a hybrid meeting. The meeting will be held in the Staff Confere
@@ -1223,7 +1223,7 @@ BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:4699f300ae1fd2f421b642f9@arizona-regional
 DESCRIPTION:The Knitting Hour February 26\, 2027\, 1:00 PM - 3:00 PM @ Nor
  thwest Corner The Knitting Hour 2027-02-26T13:00:00 Northwest Corner Downt
@@ -1236,7 +1236,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:0e119fde8f864989714bf50f@arizona-regional
 DESCRIPTION:Wily Writers March 3\, 2027\, 5:30 PM - 7:00 PM @ Community Ro
  om Wily Writers 2027-03-03T17:30:00 Join our weekly writing group to pract
@@ -1251,7 +1251,7 @@ BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:5bb40f9b0a87cd95990329a5@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting March 4\, 2027\, 11:00 AM - 12:3
  0 PM @ This meeting is virtual only. The Teams link is available on the me
@@ -1269,7 +1269,7 @@ BEGIN:VEVENT
 SUMMARY:Beautification & Public Art Commission Meeting
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:61661236a402daf2dfa0af3c@arizona-regional
 DESCRIPTION:Beautification & Public Art Commission Meeting March 8\, 2027\
  , 4:00 PM @ This is a hybrid meeting. The meeting will be held in the Staf
@@ -1287,7 +1287,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:5bc9f1c6442364a80ba8e5d7@arizona-regional
 DESCRIPTION:Wily Writers March 10\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-03-10T17:30:00 Join our weekly writing group to prac
@@ -1302,7 +1302,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:d2b43fe7db03c7334a84a334@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting March 10\, 2027\, 4:00 
  PM @ This is a hybrid meeting. The meeting will be held in Council Chamber
@@ -1320,7 +1320,7 @@ BEGIN:VEVENT
 SUMMARY:Thursday Night Book Club
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:845519596a5b280088716cdc@arizona-regional
 DESCRIPTION:Thursday Night Book Club March 11\, 2027\, 6:00 PM - 7:00 PM @
   Community Room Thursday Night Book Club 2027-03-11T18:00:00 Join the Libr
@@ -1336,7 +1336,7 @@ BEGIN:VEVENT
 SUMMARY:Airport Commission Meeting
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:daba0941209ad4ce78043eea@arizona-regional
 DESCRIPTION:Airport Commission Meeting March 11\, 2027\, 1:00 PM @ This is
   a hybrid meeting. The meeting will be held at the Airport Terminal Confer
@@ -1354,7 +1354,7 @@ BEGIN:VEVENT
 SUMMARY:Parks and Recreation Commission Meeting
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:a3d94ff6c5b1b7c114bd9503@arizona-regional
 DESCRIPTION:Parks and Recreation Commission Meeting March 15\, 2027\, 4:00
   PM @ This is a hybrid meeting. The meeting will be held in the Aquaplex C
@@ -1372,7 +1372,7 @@ BEGIN:VEVENT
 SUMMARY:Senior Book Club
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:65ce516e361494be9223940c@arizona-regional
 DESCRIPTION:Senior Book Club March 17\, 2027\, 2:00 PM Senior Book Club 20
  27-03-17T14:00:00 The Senior Book Club meets on the 3rd Wednesday of every
@@ -1389,7 +1389,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:b83ba1d9cefe000efd940a12@arizona-regional
 DESCRIPTION:Wily Writers March 17\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-03-17T17:30:00 Join our weekly writing group to prac
@@ -1404,7 +1404,7 @@ BEGIN:VEVENT
 SUMMARY:Heritage Preservation Commission Meeting
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:72eb9f70e7ce04b6d868dc76@arizona-regional
 DESCRIPTION:Heritage Preservation Commission Meeting March 17\, 2027\, 4:0
  0 PM @ This is a hybrid meeting. The meeting will be held in Council Chamb
@@ -1422,7 +1422,7 @@ BEGIN:VEVENT
 SUMMARY:Flagstaff Housing Authority Meeting
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:c3edd7f4cd5c520b3724cf18@arizona-regional
 DESCRIPTION:Flagstaff Housing Authority Meeting March 18\, 2027\, 9:00 AM 
  @ This meeting is virtual only and can be joined at this Teams link (passc
@@ -1440,7 +1440,7 @@ BEGIN:VEVENT
 SUMMARY:Water Commission Meeting
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:304b99a2bb53df14a83c0661@arizona-regional
 DESCRIPTION:Water Commission Meeting March 18\, 2027\, 4:00 PM @ This is a
   hybrid meeting. The meeting will be held in Council Chambers at City Hall
@@ -1458,7 +1458,7 @@ BEGIN:VEVENT
 SUMMARY:Bicycle Advisory Committee Meeting
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:ff06de2d08897a06b0abda6c@arizona-regional
 DESCRIPTION:Bicycle Advisory Committee Meeting March 18\, 2027\, 4:30 PM @
   This is a hybrid meeting. The meeting will be held in the Council Confere
@@ -1476,7 +1476,7 @@ BEGIN:VEVENT
 SUMMARY:Commission on Diversity Awareness
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:b07321af8f351d3e18c1d0bb@arizona-regional
 DESCRIPTION:Commission on Diversity Awareness March 19\, 2027\, 1:30 PM @ 
  Hybrid meeting\, Teams link is available on the meeting agenda. The meetin
@@ -1493,7 +1493,7 @@ BEGIN:VEVENT
 SUMMARY:Open Spaces Commission
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:430ede92b7ee351e7922c2a9@arizona-regional
 DESCRIPTION:Open Spaces Commission March 22\, 2027\, 4:00 PM @ This is a h
  ybrid meeting. The meeting will be held in Aquaplex Community Room. The Te
@@ -1511,7 +1511,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:901a751d2466f51518938494@arizona-regional
 DESCRIPTION:Wily Writers March 24\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-03-24T17:30:00 Join our weekly writing group to prac
@@ -1526,7 +1526,7 @@ BEGIN:VEVENT
 SUMMARY:Commission on Inclusion and Adaptive Living Meeting
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:be00636b7d6f5812435b8cde@arizona-regional
 DESCRIPTION:Commission on Inclusion and Adaptive Living Meeting March 24\,
   2027\, 11:00 AM @ Hybrid Meeting\, the Teams meeting link is available on
@@ -1544,7 +1544,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:e8cfcd026a4395e66602f151@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting March 24\, 2027\, 4:00 
  PM @ This is a hybrid meeting. The meeting will be held in Council Chamber
@@ -1562,7 +1562,7 @@ BEGIN:VEVENT
 SUMMARY:Banned Book Club
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:21f6c45738fcc189a6d3ae01@arizona-regional
 DESCRIPTION:Banned Book Club March 25\, 2027\, 6:00 PM - 7:00 PM @ Communi
  ty Room Banned Book Club 2027-03-25T18:00:00 Celebrate the freedom to read
@@ -1578,7 +1578,7 @@ BEGIN:VEVENT
 SUMMARY:Housing Commission
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:7f841b327da289f469b2baf2@arizona-regional
 DESCRIPTION:Housing Commission March 25\, 2027\, 1:00 PM - 3:00 PM @ This 
  is a virtual meeting. The Teams link is available on the meeting agenda. T
@@ -1595,7 +1595,7 @@ BEGIN:VEVENT
 SUMMARY:Library Board Meeting
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:e5339a9d10e2b447cc4bbefc@arizona-regional
 DESCRIPTION:Library Board Meeting March 25\, 2027\, 1:00 PM - 2:30 PM @ Th
  is is a hybrid meeting. The meeting will be held in the Downtown Library c
@@ -1613,7 +1613,7 @@ BEGIN:VEVENT
 SUMMARY:Tourism Commission Meeting
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:02a879b33d0801243b0e464b@arizona-regional
 DESCRIPTION:Tourism Commission Meeting March 25\, 2027\, 1:30 PM @ This is
   a hybrid meeting. The meeting will be held in the Staff Conference Room o
@@ -1631,7 +1631,7 @@ BEGIN:VEVENT
 SUMMARY:Pedestrian Advisory Committee Meeting
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:ba94a0f7f2d44372cb46abad@arizona-regional
 DESCRIPTION:Pedestrian Advisory Committee Meeting March 25\, 2027\, 4:30 P
  M @ This is a hybrid meeting. The meeting will be held in the Council Conf
@@ -1649,7 +1649,7 @@ BEGIN:VEVENT
 SUMMARY:Sustainability Commission Meeting
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:ad86f4a1187d60bed8db44b9@arizona-regional
 DESCRIPTION:Sustainability Commission Meeting March 25\, 2027\, 4:30 PM @ 
  This is a hybrid meeting. The meeting will be held in the Staff Conference
@@ -1667,7 +1667,7 @@ BEGIN:VEVENT
 SUMMARY:The Knitting Hour
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:ad28227af155871f425455de@arizona-regional
 DESCRIPTION:The Knitting Hour March 26\, 2027\, 1:00 PM - 3:00 PM @ Northw
  est Corner The Knitting Hour 2027-03-26T13:00:00 Northwest Corner Downtown
@@ -1680,7 +1680,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:b58ddc21818e10ef27f4745e@arizona-regional
 DESCRIPTION:Wily Writers March 31\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-03-31T17:30:00 Join our weekly writing group to prac
@@ -1695,7 +1695,7 @@ BEGIN:VEVENT
 SUMMARY:Poetry Book Club
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:7a375ad076bf8baf744448ef@arizona-regional
 DESCRIPTION:Poetry Book Club April 1\, 2027\, 5:30 PM - 7:00 PM @ Conferen
  ce Room Poetry Book Club 2027-04-01T17:30:00 Join us for Poetry Book Club!
@@ -1713,7 +1713,7 @@ BEGIN:VEVENT
 SUMMARY:Indigenous Commission Meeting
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:eeba6aea90ffe9fcdd686040@arizona-regional
 DESCRIPTION:Indigenous Commission Meeting April 1\, 2027\, 11:00 AM - 12:3
  0 PM @ This meeting is virtual only. The Teams link is available on the me
@@ -1731,7 +1731,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:4cac6282d3f9a4d9bf56ec38@arizona-regional
 DESCRIPTION:Wily Writers April 7\, 2027\, 5:30 PM - 7:00 PM @ Community Ro
  om Wily Writers 2027-04-07T17:30:00 Join our weekly writing group to pract
@@ -1746,7 +1746,7 @@ BEGIN:VEVENT
 SUMMARY:Transportation Commission
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:545507f800c4e82ee9e4b6d3@arizona-regional
 DESCRIPTION:Transportation Commission April 7\, 2027\, 4:00 PM @ This is a
   hybrid meeting. The meeting will be held in Council Chambers in City Hall
@@ -1764,7 +1764,7 @@ BEGIN:VEVENT
 SUMMARY:Thursday Night Book Club
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:261b3196ddb289c63bd2fc3f@arizona-regional
 DESCRIPTION:Thursday Night Book Club April 8\, 2027\, 6:00 PM - 7:00 PM @ 
  Community Room Thursday Night Book Club 2027-04-08T18:00:00 Join the Libra
@@ -1780,7 +1780,7 @@ BEGIN:VEVENT
 SUMMARY:Airport Commission Meeting
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:c6e71c1b0404c1cccdbe7296@arizona-regional
 DESCRIPTION:Airport Commission Meeting April 8\, 2027\, 1:00 PM @ This is 
  a hybrid meeting. The meeting will be held at the Airport Terminal Confere
@@ -1798,7 +1798,7 @@ BEGIN:VEVENT
 SUMMARY:Beautification & Public Art Commission Meeting
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:b981842b10c7abad18f679f6@arizona-regional
 DESCRIPTION:Beautification & Public Art Commission Meeting April 12\, 2027
  \, 4:00 PM @ This is a hybrid meeting. The meeting will be held in the Sta
@@ -1816,7 +1816,7 @@ BEGIN:VEVENT
 SUMMARY:Wily Writers
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:7833444604e02f502eb404b7@arizona-regional
 DESCRIPTION:Wily Writers April 14\, 2027\, 5:30 PM - 7:00 PM @ Community R
  oom Wily Writers 2027-04-14T17:30:00 Join our weekly writing group to prac
@@ -1831,7 +1831,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Zoning Commission Meeting
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261215T084428Z
+DTSTAMP:20261216T050411Z
 UID:59c2ccbde3b12697eda605f3@arizona-regional
 DESCRIPTION:Planning and Zoning Commission Meeting April 14\, 2027\, 4:00 
  PM @ This is a hybrid meeting. The meeting will be held in Council Chamber
@@ -1843,6 +1843,42 @@ DESCRIPTION:Planning and Zoning Commission Meeting April 14\, 2027\, 4:00
  \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3246&month=4&year
  =2027&day=15&calType=0
 URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3246&month=4&year=2027&
+ day=15&calType=0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Flagstaff Housing Authority Meeting
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DTSTAMP:20261216T050411Z
+UID:f4cd758647161b1c4cdcde25@arizona-regional
+DESCRIPTION:Flagstaff Housing Authority Meeting April 15\, 2027\, 9:00 AM 
+ @ This meeting is virtual only and can be joined at this Teams link (passc
+ ode zrXFhy). The meeting agenda will be uploaded to flagstaff.az.gov/2785/
+ Flagstaff-Housing-Authority prior to the meeting. Flagstaff Housing Author
+ ity Meeting 2027-04-15T09:00:00 The Flagstaff Housing Authority consists o
+ f the Mayor and six citizens and oversees the functions of the Housing Aut
+ hority. One seat is set aside for a participant in the Section 8 or Lo\n\n
+ Source: https://www.flagstaff.az.gov/Calendar.aspx?EID=2726&month=4&year=2
+ 027&day=15&calType=0
+URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=2726&month=4&year=2027&
+ day=15&calType=0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Water Commission Meeting
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DTSTAMP:20261216T050411Z
+UID:62425fa25c8e0ed09facbea2@arizona-regional
+DESCRIPTION:Water Commission Meeting April 15\, 2027\, 4:00 PM @ This is a
+  hybrid meeting. The meeting will be held in Council Chambers at City Hall
+ . The Teams link is available in the meeting agenda\, which will be upload
+ ed to flagstaff.az.gov/2821/Water-Commission prior to the meeting. Water C
+ ommission Meeting 2027-04-15T16:00:00 The Water Commission consists of sev
+ en citizens and a representative from the Planning and Zoning Commission. 
+ It reviews extensions of the water and sewer collection systems\, treatm\n
+ \nSource: https://www.flagstaff.az.gov/Calendar.aspx?EID=3090&month=4&year
+ =2027&day=15&calType=0
+URL:https://www.flagstaff.az.gov/Calendar.aspx?EID=3090&month=4&year=2027&
  day=15&calType=0
 END:VEVENT
 END:VCALENDAR
