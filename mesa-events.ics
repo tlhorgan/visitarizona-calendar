@@ -4,10 +4,10 @@ PRODID:-//Arizona Regional Events//EN
 X-WR-CALNAME:Visit Mesa
 BEGIN:VEVENT
 SUMMARY:Community Open Studio (every Wed & Sat)
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261216T202648Z
-UID:be4a916d233eb0a6137545ee@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:05f68bf80b7370e8e855f090@arizona-regional
 DESCRIPTION:Sol CIty Clay Mesa 943 S Gilbert Rd\, Suite 102 Mesa\, Arizona
   85204\n\nSource: https://www.visitmesa.com/events/community-open-studio-e
  very-wed-sat/
@@ -16,10 +16,10 @@ URL:https://www.visitmesa.com/events/community-open-studio-every-wed-sat/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thieves Market
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270404
-DTSTAMP:20261216T202648Z
-UID:e08b93120f5f67f48a15fa58@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:75fa1c29faac6364ca216f29@arizona-regional
 DESCRIPTION:EVIT Main St. Campus 1601 W Main ST Mesa\, Arizona 85201\n\nSo
  urce: https://www.visitmesa.com/events/thieves-market/
 LOCATION:1601 W Main ST Mesa\, Arizona 85201
@@ -27,10 +27,10 @@ URL:https://www.visitmesa.com/events/thieves-market/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Celebration
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20271108
-DTSTAMP:20261216T202648Z
-UID:e2af410e49e8aba7fe5a5ec0@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:8bef022c7ade8a72b0831455@arizona-regional
 DESCRIPTION:Mesa Arts Center - Ikeda Theater 1 West Main Street Mesa\, Ari
  zona 85201\n\nSource: https://www.visitmesa.com/events/celebration/
 LOCATION:1 West Main Street Mesa\, Arizona 85201
@@ -38,20 +38,20 @@ URL:https://www.visitmesa.com/events/celebration/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Saturday Speakers Program
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T202648Z
-UID:f8cb2e4aa18896953941d24c@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:eb8cf3076869bb4e0ebf20f2@arizona-regional
 DESCRIPTION:2017 N Greenfield Rd Mesa\, Arizona\n\nSource: https://www.vis
  itmesa.com/events/saturday-speakers-program/
 URL:https://www.visitmesa.com/events/saturday-speakers-program/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ZooLights: Timeless tradition. Endless wonder. Presented by SRP
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261216T202648Z
-UID:1cd4eded4addb8bd6f0d9203@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:c585a687e2d678c98b14d582@arizona-regional
 DESCRIPTION:Phoenix Zoo 455 North Galvin Parkway Phoenix\, AZ 85008\n\nSou
  rce: https://www.visitmesa.com/events/zoolights-timeless-tradition-endless
  -wonder-presented-by-srp/
@@ -61,10 +61,10 @@ URL:https://www.visitmesa.com/events/zoolights-timeless-tradition-endless-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Winter Wonderland Ice Rink
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261216T202648Z
-UID:f675cc0c274130c6b671e354@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:0f4aeee1bcc6d7c872abbfb8@arizona-regional
 DESCRIPTION:Mesa City Center 56 E Main St Mesa\, AZ 85201\n\nSource: https
  ://www.visitmesa.com/events/winter-wonderland-ice-rink/
 LOCATION:56 E Main St Mesa\, AZ 85201
@@ -72,10 +72,10 @@ URL:https://www.visitmesa.com/events/winter-wonderland-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mesa Arizona Temple Lights
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261216T202648Z
-UID:fa68aa21335d7b47b040b66d@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:d955698461d67c1adad85fe5@arizona-regional
 DESCRIPTION:Mesa Temple & Visitors Center 455 E. main St Mesa\, Arizona 85
  204\n\nSource: https://www.visitmesa.com/events/mesa-arizona-temple-lights
  /
@@ -84,10 +84,10 @@ URL:https://www.visitmesa.com/events/mesa-arizona-temple-lights/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Christmas Carol
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261216T202648Z
-UID:c94f068fae15ad3a39785c85@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:f7bbbd87bc0350255fcdf445@arizona-regional
 DESCRIPTION:Hale Centre Theatre 50 W Page Ave Gilbert\, AZ 85233\n\nSource
  : https://www.visitmesa.com/events/a-christmas-carol-play-with-music/
 LOCATION:50 W Page Ave Gilbert\, AZ 85233
@@ -95,10 +95,10 @@ URL:https://www.visitmesa.com/events/a-christmas-carol-play-with-music/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visits with Santa
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T202648Z
-UID:d0c1d8929e5ce840489dee71@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:31a9e1574835959f2b6125d4@arizona-regional
 DESCRIPTION:The Post 26 N Macdonald Mesa\, AZ 85201\n\nSource: https://www
  .visitmesa.com/events/visits-with-santa-2/
 LOCATION:26 N Macdonald Mesa\, AZ 85201
@@ -106,10 +106,10 @@ URL:https://www.visitmesa.com/events/visits-with-santa-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vertuccio Farms Christmas Fest
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261216T202648Z
-UID:dc8a2bb4d3a2d22c7dfaf4f2@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:8f771405f5fb45c97931c83a@arizona-regional
 DESCRIPTION:Vertuccio Farms 4011 S. Power Rd.\, Mesa\, AZ 85212\n\nSource:
   https://www.visitmesa.com/events/vertuccio-farms-christmas-fest-2/
 LOCATION:4011 S. Power Rd.\, Mesa\, AZ 85212
@@ -117,13 +117,26 @@ URL:https://www.visitmesa.com/events/vertuccio-farms-christmas-fest-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tiny Town Holiday Village
-DTSTART;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261216T202648Z
-UID:358997bce306cffbebc152d1@arizona-regional
+DTSTAMP:20261217T171644Z
+UID:be5b6cf127f1d7b6bc092335@arizona-regional
 DESCRIPTION:Tiny Town Holiday Village 16025 S 222nd St mesa\, Arizona 8521
  2\n\nSource: https://www.visitmesa.com/events/tiny-town-holiday-village/
 LOCATION:16025 S 222nd St mesa\, Arizona 85212
 URL:https://www.visitmesa.com/events/tiny-town-holiday-village/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Westie Movement Lab: Tuesday West Coast Swing Social Dance
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270526
+DTSTAMP:20261217T171644Z
+UID:57066b9e497b12585bbdfbee@arizona-regional
+DESCRIPTION:Jolie's Secret at Stage 12 West 12 W Main St Mesa\, Arizona 85
+ 201\n\nSource: https://www.visitmesa.com/events/westie-movement-lab-tuesda
+ y-west-coast-swing-social-dance/
+LOCATION:12 West 12 W Main St Mesa\, Arizona 85201
+URL:https://www.visitmesa.com/events/westie-movement-lab-tuesday-west-coas
+ t-swing-social-dance/
 END:VEVENT
 END:VCALENDAR
