@@ -5,20 +5,51 @@ CALSCALE:GREGORIAN
 X-WR-CALDESC:Events collected from VisitArizona.com
 X-WR-CALNAME:Visit Arizona Events
 BEGIN:VEVENT
-SUMMARY:32nd Annual Christmas Parade of Lights
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-DTSTAMP:20261218T164850Z
-UID:4155c484c1cb488591868844@visitarizona-calendar
-DESCRIPTION:A free\, family-fun event. After the parade\, children can mee
- t and take photos with Santa by the train on Frontier Street. Maverik gas 
- station will provide hot chocolate and cookies for all. Visitors are encou
- raged to shop and eat with local businesses before or after the event.\n\n
- Event website: https://www.wickenburgchamber.com/annual-events#1764294707\
- n\nVisit Arizona listing: https://www.visitarizona.com/events/32nd-annual-
- christmas-parade-of-lights
-LAST-MODIFIED:20261218T164850Z
-URL:https://www.visitarizona.com/events/32nd-annual-christmas-parade-of-li
- ghts
+SUMMARY:Desert Solstice Track Invitational
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T202840Z
+UID:66614e45356ac2339839a692@visitarizona-calendar
+DESCRIPTION:An elite-level event for record-setting and as an ideal qualif
+ ier for the national 24 Hour team. [2025 USATF 24 Hour National Team Selec
+ tion Procedures & Performance List](https://trailrunner.com/trail-news/202
+ 5-iau-24-hour-world-championship-us-team-selection-criteria/?fbclid=IwAR0H
+ ik6UhKIRXeJaWzIBx_LwlomV5bHS3iWHOvAkzgg3iX20smLnvjgVLEE). This event is by
+  invitation or qualification only. 24-hour\, 100 miles.\n\nEvent website: 
+ https://svmfoundation.org/Indian-Market\n\nVisit Arizona listing: https://
+ www.visitarizona.com/events/desert-solstice-track-invitational
+LAST-MODIFIED:20261221T202840Z
+LOCATION:Camelback High School\, North 28th Street\, Phoenix\, AZ\, USA
+URL:https://www.visitarizona.com/events/desert-solstice-track-invitational
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vrbo Fiesta Bowl Football Classic
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261221T202840Z
+UID:1406510439e86d6853056bb6@visitarizona-calendar
+DESCRIPTION:An annual American college football bowl game. The Vrbo Fiesta
+  Bowl is a must-see postseason game\, with some of college football’s mo
+ st memorable moments and signature games\, taking place in the Valley of t
+ he Sun.\n\nEvent website: https://www.fiestasportsfoundation.org/\n\nVisit
+  Arizona listing: https://www.visitarizona.com/events/vrbo-fiesta-bowl-foo
+ tball-classic
+LAST-MODIFIED:20261221T202840Z
+LOCATION:State Farm Stadium\, Cardinals Drive\, Glendale\, AZ\, USA
+URL:https://www.visitarizona.com/events/vrbo-fiesta-bowl-football-classic
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deuce of Clubs Drop
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261221T202840Z
+UID:8102ab3ec71d79d5663c2fd2@visitarizona-calendar
+DESCRIPTION:Entertainment\, music\, food and a countdown to midnight. The 
+ drop of a giant electrified Deuce of Clubs from a crane\, with a giant fir
+ eworks show follows.\n\nEvent website: https://showlowchamber.com/event/de
+ uce-of-clubs-drop/\n\nVisit Arizona listing: https://www.visitarizona.com/
+ events/deuce-of-clubs-drop
+LAST-MODIFIED:20261221T202840Z
+URL:https://www.visitarizona.com/events/deuce-of-clubs-drop
 END:VEVENT
 END:VCALENDAR
