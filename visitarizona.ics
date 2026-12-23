@@ -5,51 +5,40 @@ CALSCALE:GREGORIAN
 X-WR-CALDESC:Events collected from VisitArizona.com
 X-WR-CALNAME:Visit Arizona Events
 BEGIN:VEVENT
-SUMMARY:Desert Solstice Track Invitational
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261221T202840Z
-UID:66614e45356ac2339839a692@visitarizona-calendar
-DESCRIPTION:An elite-level event for record-setting and as an ideal qualif
- ier for the national 24 Hour team. [2025 USATF 24 Hour National Team Selec
- tion Procedures & Performance List](https://trailrunner.com/trail-news/202
- 5-iau-24-hour-world-championship-us-team-selection-criteria/?fbclid=IwAR0H
- ik6UhKIRXeJaWzIBx_LwlomV5bHS3iWHOvAkzgg3iX20smLnvjgVLEE). This event is by
-  invitation or qualification only. 24-hour\, 100 miles.\n\nEvent website: 
- https://svmfoundation.org/Indian-Market\n\nVisit Arizona listing: https://
- www.visitarizona.com/events/desert-solstice-track-invitational
-LAST-MODIFIED:20261221T202840Z
-LOCATION:Camelback High School\, North 28th Street\, Phoenix\, AZ\, USA
-URL:https://www.visitarizona.com/events/desert-solstice-track-invitational
+SUMMARY:The Magical Christmas Journey
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261225
+DTSTAMP:20261223T180530Z
+UID:7abfa51f4e357e4d9e8de6b8@visitarizona-calendar
+DESCRIPTION:At the depot Santa’s elves tell of Princess Noel and Flurry\
+ , the Christmas Eagle. Flurry\, a real live bald eagle\, greets children a
+ nd gives “wing-flapping” lessons. At the tiny Bird’s-Eye Village\, c
+ hildren can slip on eagle wings and soar through the miniature town featur
+ ing 10 tiny houses surrounding a musical Christmas tree.Santa hops onboard
+  the train for the return trip to Clarkdale and gifts each with a little m
+ emento signifying their North Pole Adventure.\n\nEvent website: https://ve
+ rdecanyonrr.com/magical-christmas-journey/\n\nVisit Arizona listing: https
+ ://www.visitarizona.com/events/the-magical-christmas-journey
+LAST-MODIFIED:20261223T180530Z
+LOCATION:Verde Canyon Railroad Depot.
+URL:https://www.visitarizona.com/events/the-magical-christmas-journey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vrbo Fiesta Bowl Football Classic
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261221T202840Z
-UID:1406510439e86d6853056bb6@visitarizona-calendar
-DESCRIPTION:An annual American college football bowl game. The Vrbo Fiesta
-  Bowl is a must-see postseason game\, with some of college football’s mo
- st memorable moments and signature games\, taking place in the Valley of t
- he Sun.\n\nEvent website: https://www.fiestasportsfoundation.org/\n\nVisit
-  Arizona listing: https://www.visitarizona.com/events/vrbo-fiesta-bowl-foo
- tball-classic
-LAST-MODIFIED:20261221T202840Z
-LOCATION:State Farm Stadium\, Cardinals Drive\, Glendale\, AZ\, USA
-URL:https://www.visitarizona.com/events/vrbo-fiesta-bowl-football-classic
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Deuce of Clubs Drop
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261221T202840Z
-UID:8102ab3ec71d79d5663c2fd2@visitarizona-calendar
-DESCRIPTION:Entertainment\, music\, food and a countdown to midnight. The 
- drop of a giant electrified Deuce of Clubs from a crane\, with a giant fir
- eworks show follows.\n\nEvent website: https://showlowchamber.com/event/de
- uce-of-clubs-drop/\n\nVisit Arizona listing: https://www.visitarizona.com/
- events/deuce-of-clubs-drop
-LAST-MODIFIED:20261221T202840Z
-URL:https://www.visitarizona.com/events/deuce-of-clubs-drop
+SUMMARY:Across The Years
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261223T180530Z
+UID:f86afa9eb082143eda9c0488@visitarizona-calendar
+DESCRIPTION:6 Day | 72-Hr | 48-Hr | 24-Hr | 12-Hr | 6-Hr | 200 Mile | 100 
+ Mile | 100 Km | Last Person Standing | Marathon. The original fixed-time m
+ ulti-day running event celebrating the New Year. The event will feature th
+ e traditional 6-day race along with the 24-hour\, 48 hour\, and 72 hour ra
+ ces plus multiple fixed distances\, and the ever-popular Last Person Stand
+ ing event.\n\nEvent website: https://www.aravaiparunning.com/across-the-ye
+ ars/\n\nVisit Arizona listing: https://www.visitarizona.com/events/across-
+ the-years
+LAST-MODIFIED:20261223T180530Z
+LOCATION:Peoria Sports Complex\, North 83rd Avenue\, Peoria\, AZ\, USA
+URL:https://www.visitarizona.com/events/across-the-years
 END:VEVENT
 END:VCALENDAR
