@@ -3,79 +3,10 @@ VERSION:2.0
 PRODID:-//Arizona Regional Events//EN
 X-WR-CALNAME:Visit Sedona
 BEGIN:VEVENT
-SUMMARY:Aerial Sound Healing in Sedona
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261225T175000Z
-UID:0d4e600baf985544f1f0a0a8@arizona-regional
-DESCRIPTION:Get details about Aerial Sound Healing in Sedona and explore S
- edona attractions\, restaurants\, places to stay\, events\, live music and
-  more with the official Sedona Chamber of Commerce Event Calendar.\n\nSour
- ce: https://visitsedona.com/events-calendar/aerial-sound-healing-in-sedona
-LOCATION:1785 W. State Route 89A\, Suite 1B Sedona\, Arizona
-URL:https://visitsedona.com/events-calendar/aerial-sound-healing-in-sedona
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas Sound Bath
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261225T175000Z
-UID:21fb213cdb11a85487b06a20@arizona-regional
-DESCRIPTION:Get details about Christmas Sound Bath and explore Sedona attr
- actions\, restaurants\, places to stay\, events\, live music and more with
-  the official Sedona Chamber of Commerce Event Calendar.\n\nSource: https:
- //visitsedona.com/events-calendar/christmas-sound-bath
-LOCATION:340 Jordan Rd Sedona\, Arizona
-URL:https://visitsedona.com/events-calendar/christmas-sound-bath
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Layered - A Solo Exhibition by Lana Nguyen
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261225T175000Z
-UID:5458c7714ac8763a9016b647@arizona-regional
-DESCRIPTION:Get details about Layered - A Solo Exhibition by Lana Nguyen a
- nd explore Sedona attractions\, restaurants\, places to stay\, events\, li
- ve music and more with the official Sedona Chamber of Commerce Event Calen
- dar.\n\nSource: https://visitsedona.com/events-calendar/layered-a-solo-exh
- ibition-by-lana-nguyen
-LOCATION:55 Shelby Drive\, Suite A1 Sedona\, Arizona
-URL:https://visitsedona.com/events-calendar/layered-a-solo-exhibition-by-l
- ana-nguyen
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Meditate in the Sedona Vortex Energy
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261225T175000Z
-UID:36fcc65360e988bb8c992f17@arizona-regional
-DESCRIPTION:Get details about Meditate in the Sedona Vortex Energy and exp
- lore Sedona attractions\, restaurants\, places to stay\, events\, live mus
- ic and more with the official Sedona Chamber of Commerce Event Calendar.\n
- \nSource: https://visitsedona.com/events-calendar/meditate-in-the-sedona-v
- ortex-energy
-LOCATION:230 Sunset Dr. Sedona\, Arizona
-URL:https://visitsedona.com/events-calendar/meditate-in-the-sedona-vortex-
- energy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sky Rock Sedona - Live Music
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261225T175000Z
-UID:03739708b7f834a3567ab23d@arizona-regional
-DESCRIPTION:Get details about Sky Rock Sedona - Live Music and explore Sed
- ona attractions\, restaurants\, places to stay\, events\, live music and m
- ore with the official Sedona Chamber of Commerce Event Calendar.\n\nSource
- : https://visitsedona.com/events-calendar/sky-rock-inn-live-music
-LOCATION:1200 SR89A Sedona\, Arizona
-URL:https://visitsedona.com/events-calendar/sky-rock-inn-live-music
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:‘Club Kid’ Film Premiere
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:143d50fcb1abfc5cce384cae@arizona-regional
 DESCRIPTION:Get details about ‘Club Kid’ Film Premiere and explore Sed
  ona attractions\, restaurants\, places to stay\, events\, live music and m
@@ -88,7 +19,7 @@ BEGIN:VEVENT
 SUMMARY:Doors of Deception with Paul Vigil
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:be665ff17a247fec86943b39@arizona-regional
 DESCRIPTION:Get details about Doors of Deception with Paul Vigil and explo
  re Sedona attractions\, restaurants\, places to stay\, events\, live music
@@ -103,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:‘George Michael: The Faith Tour’ Film Premiere
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:e496595bdcb12cf94ee980a1@arizona-regional
 DESCRIPTION:Get details about ‘George Michael: The Faith Tour’ Film Pr
  emiere and explore Sedona attractions\, restaurants\, places to stay\, eve
@@ -118,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:Guided Red Rock Hike
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:975428c87dd8adc1d30e0db5@arizona-regional
 DESCRIPTION:Get details about Guided Red Rock Hike and explore Sedona attr
  actions\, restaurants\, places to stay\, events\, live music and more with
@@ -130,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Hoedown at the Blazin’ M Ranch
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:3e305eb2b600fa44391a7ba3@arizona-regional
 DESCRIPTION:Get details about Holiday Hoedown at the Blazin’ M Ranch and
   explore Sedona attractions\, restaurants\, places to stay\, events\, live
@@ -142,10 +73,25 @@ URL:https://visitsedona.com/events-calendar/holiday-hoedown-at-the-blazin-
  m-ranch
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Layered - A Solo Exhibition by Lana Nguyen
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+DTSTAMP:20261226T165316Z
+UID:6c698715f1a7d0ba4f939373@arizona-regional
+DESCRIPTION:Get details about Layered - A Solo Exhibition by Lana Nguyen a
+ nd explore Sedona attractions\, restaurants\, places to stay\, events\, li
+ ve music and more with the official Sedona Chamber of Commerce Event Calen
+ dar.\n\nSource: https://visitsedona.com/events-calendar/layered-a-solo-exh
+ ibition-by-lana-nguyen
+LOCATION:55 Shelby Drive\, Suite A1 Sedona\, Arizona
+URL:https://visitsedona.com/events-calendar/layered-a-solo-exhibition-by-l
+ ana-nguyen
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:‘Magic Hour’ Film Premiere
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:01daedb64954135c471214d9@arizona-regional
 DESCRIPTION:Get details about ‘Magic Hour’ Film Premiere and explore S
  edona attractions\, restaurants\, places to stay\, events\, live music and
@@ -158,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:Oak Creek Arts and Craft Show
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:b52ec65b7ef3d8cd6ba82ed2@arizona-regional
 DESCRIPTION:Arts and crafts lovers\, Oak Creek Arts and Craft Show at Tres
   Amigos West Sedona\, Bell Rock Plaza and Sedona Vista Village\, artists\,
@@ -174,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:Oak Creek Arts and Crafts Show
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:1dc8fb22c133ccc9384798e0@arizona-regional
 DESCRIPTION:Arts and crafts lovers\, Oak Creek Arts and Craft Show at Tres
   Amigos West Sedona\, Bell Rock Plaza and Sedona Vista Village\, artists\,
@@ -190,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:Paint Your Pet! (on canvas)
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:ee13cf7807cd9af6ddb4b862@arizona-regional
 DESCRIPTION:Get details about Paint Your Pet! (on canvas) and explore Sedo
  na attractions\, restaurants\, places to stay\, events\, live music and mo
@@ -202,10 +148,23 @@ URL:https://visitsedona.com/events-calendar/paint-your-pet-on-canvas-early
  -start-saturday
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sky Rock Sedona - Live Music
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+DTSTAMP:20261226T165316Z
+UID:bfbb4c3186ecb3636f64e938@arizona-regional
+DESCRIPTION:Get details about Sky Rock Sedona - Live Music and explore Sed
+ ona attractions\, restaurants\, places to stay\, events\, live music and m
+ ore with the official Sedona Chamber of Commerce Event Calendar.\n\nSource
+ : https://visitsedona.com/events-calendar/sky-rock-inn-live-music
+LOCATION:1200 SR89A Sedona\, Arizona
+URL:https://visitsedona.com/events-calendar/sky-rock-inn-live-music
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sound Healing Ceremony with Devani Paige
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:c801ba4aab75a754c91b1196@arizona-regional
 DESCRIPTION:Get details about Sound Healing Ceremony with Devani Paige and
   explore Sedona attractions\, restaurants\, places to stay\, events\, live
@@ -220,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:Ancestral Healing Experience
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:9d8a32559076d83c9aaa98b5@arizona-regional
 DESCRIPTION:Get details about Ancestral Healing Experience and explore Sed
  ona attractions\, restaurants\, places to stay\, events\, live music and m
@@ -233,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:Ecstatic Dance Sedona Sundays
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:42f93a7b1082f9c768960a4a@arizona-regional
 DESCRIPTION:Get details about Ecstatic Dance Sedona Sundays and explore Se
  dona attractions\, restaurants\, places to stay\, events\, live music and 
@@ -246,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:‘Paper Tiger’ Film Premiere
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:31730a0fdd64d91827e2dd64@arizona-regional
 DESCRIPTION:Get details about ‘Paper Tiger’ Film Premiere and explore 
  Sedona attractions\, restaurants\, places to stay\, events\, live music an
@@ -259,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:Mondays at the Museum: Verde Valley Fiber Artisans
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:f03f92662f3fe94630e21490@arizona-regional
 DESCRIPTION:Get details about Mondays at the Museum: Verde Valley Fiber Ar
  tisans and explore Sedona attractions\, restaurants\, places to stay\, eve
@@ -274,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:Sound Healing
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:e12a01d249c5b25ab2982c06@arizona-regional
 DESCRIPTION:Experience transformative sound healing at Down Dog Sedona. Re
  lax\, restore\, and rebalance with crystal bowls\, guided meditation\, and
@@ -287,7 +246,7 @@ BEGIN:VEVENT
 SUMMARY:Energy Clearing & Chakra Balancing Session with Nichole Nash
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:a524983b22c866a877602a68@arizona-regional
 DESCRIPTION:Get details about Energy Clearing & Chakra Balancing Session w
  ith Nichole Nash and explore Sedona attractions\, restaurants\, places to 
@@ -302,7 +261,7 @@ BEGIN:VEVENT
 SUMMARY:Sound Healing Ceremony with Devani Paige
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:6abc22b9fdbe0d94243c5bd6@arizona-regional
 DESCRIPTION:Get details about Sound Healing Ceremony with Devani Paige and
   explore Sedona attractions\, restaurants\, places to stay\, events\, live
@@ -318,7 +277,7 @@ SUMMARY:Goal Setting\, Envisioning & Manifesting in the New Year with Anah
  ata Ananda
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:3af557b21244499bb0877969@arizona-regional
 DESCRIPTION:Get details about Goal Setting\, Envisioning & Manifesting in 
  the New Year with Anahata Ananda and explore Sedona attractions\, restaura
@@ -335,7 +294,7 @@ SUMMARY:New Year\, New You Shamangelic Breathwork Ceremony with Anahata An
  anda
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:50dac2b62c588dbbab902e26@arizona-regional
 DESCRIPTION:Get details about New Year\, New You Shamangelic Breathwork Ce
  remony with Anahata Ananda and explore Sedona attractions\, restaurants\, 
@@ -351,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:New Year Renewal Retreat
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:01b7e672cba73201d636b802@arizona-regional
 DESCRIPTION:Get details about New Year Renewal Retreat and explore Sedona 
  attractions\, restaurants\, places to stay\, events\, live music and more 
@@ -364,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:Wine Wednesday
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:5601c9d3cf090d6986d6d841@arizona-regional
 DESCRIPTION:Wine Wednesday\n\nSource: https://visitsedona.com/events-calen
  dar/wine-wednesday
@@ -374,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:New Year\, New You Organic Group Facial Experience
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:6b74654a07700186c10abe24@arizona-regional
 DESCRIPTION:Get details about New Year\, New You Organic Group Facial Expe
  rience and explore Sedona attractions\, restaurants\, places to stay\, eve
@@ -389,7 +348,7 @@ BEGIN:VEVENT
 SUMMARY:Sacred Qi Acupuncture Healing with Margarita Alcantara
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:890c99ca1dd0428a4a121042@arizona-regional
 DESCRIPTION:Get details about Sacred Qi Acupuncture Healing with Margarita
   Alcantara and explore Sedona attractions\, restaurants\, places to stay\,
@@ -404,7 +363,7 @@ BEGIN:VEVENT
 SUMMARY:Sequins & Spurs 2026
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:1fb0501b070f3708d0aedfc5@arizona-regional
 DESCRIPTION:Get details about Sequins & Spurs 2026 and explore Sedona attr
  actions\, restaurants\, places to stay\, events\, live music and more with
@@ -417,7 +376,7 @@ BEGIN:VEVENT
 SUMMARY:Sound Bath / Tai Chi / Qigong / Yoga
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:6b17039292188aa143180e7a@arizona-regional
 DESCRIPTION:Get details about Sound Bath / Tai Chi / Qigong / Yoga and exp
  lore Sedona attractions\, restaurants\, places to stay\, events\, live mus
@@ -431,7 +390,7 @@ BEGIN:VEVENT
 SUMMARY:UQUALLA in CEREMONY ​
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:b6266067275c9a4d89974918@arizona-regional
 DESCRIPTION:Get details about UQUALLA in CEREMONY ​ and explore Sedona a
  ttractions\, restaurants\, places to stay\, events\, live music and more w
@@ -444,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:1:1 Energy Clearing & Healing Session with Gentle Thunder
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:b07119e8d3b79bf776363ad0@arizona-regional
 DESCRIPTION:Get details about 1:1 Energy Clearing & Healing Session with G
  entle Thunder and explore Sedona attractions\, restaurants\, places to sta
@@ -456,10 +415,23 @@ URL:https://visitsedona.com/events-calendar/11-energy-clearing-healing-ses
  sion-with-gentle-thunder
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Aerial Sound Healing in Sedona
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20261226T165316Z
+UID:bf7e22083ca316cbbdf5408e@arizona-regional
+DESCRIPTION:Get details about Aerial Sound Healing in Sedona and explore S
+ edona attractions\, restaurants\, places to stay\, events\, live music and
+  more with the official Sedona Chamber of Commerce Event Calendar.\n\nSour
+ ce: https://visitsedona.com/events-calendar/aerial-sound-healing-in-sedona
+LOCATION:1785 W. State Route 89A\, Suite 1B Sedona\, Arizona
+URL:https://visitsedona.com/events-calendar/aerial-sound-healing-in-sedona
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:First Day Hike at Slide Rock State Park
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:24785f421996080e5432d7d7@arizona-regional
 DESCRIPTION:Get details about First Day Hike at Slide Rock State Park and 
  explore Sedona attractions\, restaurants\, places to stay\, events\, live 
@@ -474,7 +446,7 @@ BEGIN:VEVENT
 SUMMARY:Fiddler on the Rock - Legends of the Fiddle
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:f52598e9c0c6fa966abb6ed6@arizona-regional
 DESCRIPTION:Get details about Fiddler on the Rock - Legends of the Fiddle 
  and explore Sedona attractions\, restaurants\, places to stay\, events\, l
@@ -488,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:New Year\, New You Crystal Intention Ceremony on the Land
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:dc93b0f56a0a428fbf1d1749@arizona-regional
 DESCRIPTION:Get details about New Year\, New You Crystal Intention Ceremon
  y on the Land and explore Sedona attractions\, restaurants\, places to sta
@@ -503,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:Opening Night: Light on the Horizon by Khrystyna Kozyuk
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:fa3823394b762951d7e0e6e4@arizona-regional
 DESCRIPTION:Get details about Opening Night: Light on the Horizon by Khrys
  tyna Kozyuk and explore Sedona attractions\, restaurants\, places to stay\
@@ -518,7 +490,7 @@ BEGIN:VEVENT
 SUMMARY:Spiritual Group Retreat
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:d7fc959fdec0a44ffac070a2@arizona-regional
 DESCRIPTION:Get details about Spiritual Group Retreat and explore Sedona a
  ttractions\, restaurants\, places to stay\, events\, live music and more w
@@ -532,7 +504,7 @@ SUMMARY:Visioning Retreat : Design the Life of Your Dreams for the New Yea
  r!
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:8b1ccb692a4cdc7c2db85045@arizona-regional
 DESCRIPTION:Get details about Visioning Retreat : Design the Life of Your 
  Dreams for the New Year! and explore Sedona attractions\, restaurants\, pl
@@ -547,7 +519,7 @@ BEGIN:VEVENT
 SUMMARY:Anthony Mazzella in Concert
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:13dc4813e61fc976b4972787@arizona-regional
 DESCRIPTION:Get details about Anthony Mazzella in Concert and explore Sedo
  na attractions\, restaurants\, places to stay\, events\, live music and mo
@@ -560,7 +532,7 @@ BEGIN:VEVENT
 SUMMARY:‘Birds of War’ Film Premiere
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:11e0675b4992f415d83d0565@arizona-regional
 DESCRIPTION:Get details about ‘Birds of War’ Film Premiere and explore
   Sedona attractions\, restaurants\, places to stay\, events\, live music a
@@ -573,7 +545,7 @@ BEGIN:VEVENT
 SUMMARY:‘Elsinore’ Film Premiere
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:c223cb54162d4e74534f8ce5@arizona-regional
 DESCRIPTION:Get details about ‘Elsinore’ Film Premiere and explore Sed
  ona attractions\, restaurants\, places to stay\, events\, live music and m
@@ -586,7 +558,7 @@ BEGIN:VEVENT
 SUMMARY:‘The Gallerist’ Film Premiere
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:0367f26bf38e514a458d21fc@arizona-regional
 DESCRIPTION:Get details about ‘The Gallerist’ Film Premiere and explor
  e Sedona attractions\, restaurants\, places to stay\, events\, live music 
@@ -599,7 +571,7 @@ BEGIN:VEVENT
 SUMMARY:Vision & Vibration Journey for the New Year led by Cheryl Bailey
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:89e81fc1f0f1b3bbcd41f3fe@arizona-regional
 DESCRIPTION:Get details about Vision & Vibration Journey for the New Year 
  led by Cheryl Bailey and explore Sedona attractions\, restaurants\, places
@@ -614,7 +586,7 @@ BEGIN:VEVENT
 SUMMARY:Hans Zimmer in Surround Sound
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:991575e59b3cb7f73c5f12db@arizona-regional
 DESCRIPTION:Get details about Hans Zimmer in Surround Sound and explore Se
  dona attractions\, restaurants\, places to stay\, events\, live music and 
@@ -627,7 +599,7 @@ BEGIN:VEVENT
 SUMMARY:‘What Dreams May Come’ Film Screening
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:00765fe27bbff3ac5d4f2fa4@arizona-regional
 DESCRIPTION:Get details about ‘What Dreams May Come’ Film Screening an
  d explore Sedona attractions\, restaurants\, places to stay\, events\, liv
@@ -642,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:Boyd Meets Girl - Phenomenal Chamber Music Concert
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:18c67db49b3dae473054b34e@arizona-regional
 DESCRIPTION:Get details about Boyd Meets Girl - Phenomenal Chamber Music C
  oncert and explore Sedona attractions\, restaurants\, places to stay\, eve
@@ -657,7 +629,7 @@ BEGIN:VEVENT
 SUMMARY:Revitalizing Detox Retreat
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:782f9c4eb4d8e5e1727ecec1@arizona-regional
 DESCRIPTION:Get details about Revitalizing Detox Retreat and explore Sedon
  a attractions\, restaurants\, places to stay\, events\, live music and mor
@@ -670,7 +642,7 @@ BEGIN:VEVENT
 SUMMARY:33rd Annual Red Rock Quilter’s Quilt Show
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:39dd3a2da0c948b591389c96@arizona-regional
 DESCRIPTION:Get details about 33rd Annual Red Rock Quilter’s Quilt Show 
  and explore Sedona attractions\, restaurants\, places to stay\, events\, l
@@ -685,7 +657,7 @@ BEGIN:VEVENT
 SUMMARY:ABBA Gold Tour with ABRA Cadabra
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:aad01e8867b7a698551003a6@arizona-regional
 DESCRIPTION:Get details about ABBA Gold Tour with ABRA Cadabra and explore
   Sedona attractions\, restaurants\, places to stay\, events\, live music a
@@ -700,7 +672,7 @@ BEGIN:VEVENT
 SUMMARY:Healing Group Retreat
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:f7c6f131cb1f7df4c3b0ced2@arizona-regional
 DESCRIPTION:Get details about Healing Group Retreat and explore Sedona att
  ractions\, restaurants\, places to stay\, events\, live music and more wit
@@ -713,7 +685,7 @@ BEGIN:VEVENT
 SUMMARY:Oak Creek Arts and Crafts Show
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:016fedd595801388cd2ee79e@arizona-regional
 DESCRIPTION:Arts and crafts lovers\, Oak Creek Arts and Craft Show at Tres
   Amigos West Sedona\, Bell Rock Plaza and Sedona Vista Village\, artists\,
@@ -730,7 +702,7 @@ BEGIN:VEVENT
 SUMMARY:Sacred Sedona Healing Retreat: A Three-Day Journey of Renewal
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:041d0685b4fa9d320a272427@arizona-regional
 DESCRIPTION:Get details about Sacred Sedona Healing Retreat: A Three-Day J
  ourney of Renewal and explore Sedona attractions\, restaurants\, places to
@@ -745,7 +717,7 @@ BEGIN:VEVENT
 SUMMARY:Chakra Healing Retreat
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:d16f86b97e23ea63d2e30d36@arizona-regional
 DESCRIPTION:Get details about Chakra Healing Retreat and explore Sedona at
  tractions\, restaurants\, places to stay\, events\, live music and more wi
@@ -758,7 +730,7 @@ BEGIN:VEVENT
 SUMMARY:Annual Events
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:efcc545b8ac5164bbed9534e@arizona-regional
 DESCRIPTION:Learn more about Annual Events in Sedona and explore attractio
  ns\, places to stay\, events\, restaurants\, and more with the Sedona Cham
@@ -771,7 +743,7 @@ SUMMARY:The 26th Annual Magic of Jin Shin Jyutsu in the Red Rocks Seminar
  and Health & Wellness Retreat
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:ea1f603babdc40fb39a96333@arizona-regional
 DESCRIPTION:Get details about The 26th Annual Magic of Jin Shin Jyutsu in 
  the Red Rocks Seminar and Health & Wellness Retreat and explore Sedona att
@@ -786,7 +758,7 @@ BEGIN:VEVENT
 SUMMARY:Finding True Self
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:c03967ad4bc4f1c84aebc694@arizona-regional
 DESCRIPTION:Get details about Finding True Self and explore Sedona attract
  ions\, restaurants\, places to stay\, events\, live music and more with th
@@ -800,7 +772,7 @@ SUMMARY:One Man Show | Full Band Sound - Tyler Carson - Fiddler on the Roc
  k
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:7f3f50b723a67344e57d9a1f@arizona-regional
 DESCRIPTION:Get details about One Man Show | Full Band Sound - Tyler Carso
  n - Fiddler on the Rock and explore Sedona attractions\, restaurants\, pla
@@ -815,7 +787,7 @@ BEGIN:VEVENT
 SUMMARY:Sedona Tao Yoga Retreat
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:044e988e0d1c199a7523e74e@arizona-regional
 DESCRIPTION:Get details about Sedona Tao Yoga Retreat and explore Sedona a
  ttractions\, restaurants\, places to stay\, events\, live music and more w
@@ -828,7 +800,7 @@ BEGIN:VEVENT
 SUMMARY:Fiddler on the Rock Concerts
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:07ff2ab55f5e6abd9cb27f87@arizona-regional
 DESCRIPTION:Experience Tyler Carson’s Fiddler on the Rock in Sedona\, Ar
  izona. Enjoy captivating live violin music\, innovative performances\, and
@@ -841,7 +813,7 @@ BEGIN:VEVENT
 SUMMARY:Surprise Party! with Carson Ling-Efird\, Cello
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:ae059d3eef50cdf4bf334b2b@arizona-regional
 DESCRIPTION:Get details about Surprise Party! with Carson Ling-Efird\, Cel
  lo and explore Sedona attractions\, restaurants\, places to stay\, events\
@@ -856,7 +828,7 @@ BEGIN:VEVENT
 SUMMARY:Women’s Group Retreat
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:29b185d12fd4e622ae854b45@arizona-regional
 DESCRIPTION:Get details about Women’s Group Retreat and explore Sedona a
  ttractions\, restaurants\, places to stay\, events\, live music and more w
@@ -869,7 +841,7 @@ BEGIN:VEVENT
 SUMMARY:RunSedona Half Marathon/10K/5K\, 5K walk
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:0dc7c805d4ffec02711622d4@arizona-regional
 DESCRIPTION:Get details about RunSedona Half Marathon/10K/5K\, 5K walk and
   explore Sedona attractions\, restaurants\, places to stay\, events\, live
@@ -883,7 +855,7 @@ SUMMARY:The Sedona SpiritFlow Weekend Retreat: 2-Day Vortex & Energy Align
  ment Retreat
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:47b8f3fe46daf3b21fa513b6@arizona-regional
 DESCRIPTION:Get details about The Sedona SpiritFlow Weekend Retreat: 2-Day
   Vortex & Energy Alignment Retreat and explore Sedona attractions\, restau
@@ -899,7 +871,7 @@ BEGIN:VEVENT
 SUMMARY:BeeGees Gold from Las Vegas
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:3422fbc0ceaa519e874853c8@arizona-regional
 DESCRIPTION:Get details about BeeGees Gold from Las Vegas and explore Sedo
  na attractions\, restaurants\, places to stay\, events\, live music and mo
@@ -912,7 +884,7 @@ BEGIN:VEVENT
 SUMMARY:Relax & Recharge Retreat
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:2a21ff5bf7cc85788ea1b1e0@arizona-regional
 DESCRIPTION:Get details about Relax & Recharge Retreat and explore Sedona 
  attractions\, restaurants\, places to stay\, events\, live music and more 
@@ -925,7 +897,7 @@ BEGIN:VEVENT
 SUMMARY:Sedona Poetry Slam
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:fbd44b849ce6b060db33ac7b@arizona-regional
 DESCRIPTION:Get details about Sedona Poetry Slam and explore Sedona attrac
  tions\, restaurants\, places to stay\, events\, live music and more with t
@@ -938,7 +910,7 @@ BEGIN:VEVENT
 SUMMARY:Sedona Wellness Retreat
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:2d26815ec4480fcb8f070cb6@arizona-regional
 DESCRIPTION:Get details about Sedona Wellness Retreat and explore Sedona a
  ttractions\, restaurants\, places to stay\, events\, live music and more w
@@ -951,7 +923,7 @@ BEGIN:VEVENT
 SUMMARY:Men’s Group Retreat
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20261225T175000Z
+DTSTAMP:20261226T165316Z
 UID:0001d7059ca8a2c3b3a66f65@arizona-regional
 DESCRIPTION:Get details about Men’s Group Retreat and explore Sedona att
  ractions\, restaurants\, places to stay\, events\, live music and more wit
