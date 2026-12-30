@@ -4,10 +4,10 @@ PRODID:-//Arizona Regional Events//EN
 X-WR-CALNAME:Visit Mesa
 BEGIN:VEVENT
 SUMMARY:Community Open Studio (every Wed & Sat)
-DTSTART;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261229T185929Z
-UID:837227ce0ce16aabc40c652a@arizona-regional
+DTSTAMP:20261230T183012Z
+UID:64d62ed68b5348c1fa8e4bd0@arizona-regional
 DESCRIPTION:Sol CIty Clay Mesa 943 S Gilbert Rd\, Suite 102 Mesa\, Arizona
   85204\n\nSource: https://www.visitmesa.com/events/community-open-studio-e
  very-wed-sat/
@@ -16,10 +16,10 @@ URL:https://www.visitmesa.com/events/community-open-studio-every-wed-sat/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thieves Market
-DTSTART;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270404
-DTSTAMP:20261229T185929Z
-UID:11bdf833c9fa991452ce3afe@arizona-regional
+DTSTAMP:20261230T183012Z
+UID:8702f8dca5f43ebf54327d20@arizona-regional
 DESCRIPTION:EVIT Main St. Campus 1601 W Main ST Mesa\, Arizona 85201\n\nSo
  urce: https://www.visitmesa.com/events/thieves-market/
 LOCATION:1601 W Main ST Mesa\, Arizona 85201
@@ -27,10 +27,10 @@ URL:https://www.visitmesa.com/events/thieves-market/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Celebration
-DTSTART;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20271108
-DTSTAMP:20261229T185929Z
-UID:dcf1d06bb4a57561e56e0660@arizona-regional
+DTSTAMP:20261230T183012Z
+UID:c05d83fa95507de0f0acf872@arizona-regional
 DESCRIPTION:Mesa Arts Center - Ikeda Theater 1 West Main Street Mesa\, Ari
  zona 85201\n\nSource: https://www.visitmesa.com/events/celebration/
 LOCATION:1 West Main Street Mesa\, Arizona 85201
@@ -38,10 +38,10 @@ URL:https://www.visitmesa.com/events/celebration/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ZooLights: Timeless tradition. Endless wonder. Presented by SRP
-DTSTART;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261229T185929Z
-UID:b77bd2796fb12defa9b0971b@arizona-regional
+DTSTAMP:20261230T183012Z
+UID:957a889feafd4ec06ecc19f2@arizona-regional
 DESCRIPTION:Phoenix Zoo 455 North Galvin Parkway Phoenix\, AZ 85008\n\nSou
  rce: https://www.visitmesa.com/events/zoolights-timeless-tradition-endless
  -wonder-presented-by-srp/
@@ -51,33 +51,21 @@ URL:https://www.visitmesa.com/events/zoolights-timeless-tradition-endless-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Winter Wonderland Ice Rink
-DTSTART;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261229T185929Z
-UID:4d72621cbc1a534c775a0461@arizona-regional
+DTSTAMP:20261230T183012Z
+UID:031d91de8894b17b36e5614b@arizona-regional
 DESCRIPTION:Mesa City Center 56 E Main St Mesa\, AZ 85201\n\nSource: https
  ://www.visitmesa.com/events/winter-wonderland-ice-rink/
 LOCATION:56 E Main St Mesa\, AZ 85201
 URL:https://www.visitmesa.com/events/winter-wonderland-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mesa Arizona Temple Lights
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261229T185929Z
-UID:9faa33c915f0766ea8d28517@arizona-regional
-DESCRIPTION:Mesa Temple & Visitors Center 455 E. main St Mesa\, Arizona 85
- 204\n\nSource: https://www.visitmesa.com/events/mesa-arizona-temple-lights
- /
-LOCATION:455 E. main St Mesa\, Arizona 85204
-URL:https://www.visitmesa.com/events/mesa-arizona-temple-lights/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Tiny Town Holiday Village
-DTSTART;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261229T185929Z
-UID:8b14133631bb48096b9d7dc9@arizona-regional
+DTSTAMP:20261230T183012Z
+UID:282827c0f67d89081ae39a71@arizona-regional
 DESCRIPTION:Tiny Town Holiday Village 16025 S 222nd St mesa\, Arizona 8521
  2\n\nSource: https://www.visitmesa.com/events/tiny-town-holiday-village/
 LOCATION:16025 S 222nd St mesa\, Arizona 85212
@@ -85,10 +73,10 @@ URL:https://www.visitmesa.com/events/tiny-town-holiday-village/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Westie Movement Lab: Tuesday West Coast Swing Social Dance
-DTSTART;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270526
-DTSTAMP:20261229T185929Z
-UID:74e3721b3feb5afbb9c82908@arizona-regional
+DTSTAMP:20261230T183012Z
+UID:aa14b74a8a874d2993a937eb@arizona-regional
 DESCRIPTION:Jolie's Secret at Stage 12 West 12 W Main St Mesa\, Arizona 85
  201\n\nSource: https://www.visitmesa.com/events/westie-movement-lab-tuesda
  y-west-coast-swing-social-dance/
@@ -97,22 +85,21 @@ URL:https://www.visitmesa.com/events/westie-movement-lab-tuesday-west-coas
  t-swing-social-dance/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Trivia Tuesday
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261229T185929Z
-UID:805a037862d45dca27a1bb44@arizona-regional
-DESCRIPTION:Beer Barn 3150 E Ray Rd Suite 150\, Gilbert\, AZ 85296 \, Ariz
- ona\n\nSource: https://www.visitmesa.com/events/trivia-tuesday/
-LOCATION:3150 E Ray Rd Suite 150\, Gilbert\, AZ 85296
-URL:https://www.visitmesa.com/events/trivia-tuesday/
+SUMMARY:Paint and Sip
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261230T183012Z
+UID:322ee54e040a1cb75bf221f8@arizona-regional
+DESCRIPTION:Beer Barn 3150 E. Ray Rd. Gilbert\, Arizona\n\nSource: https:/
+ /www.visitmesa.com/events/paint-and-sip/
+URL:https://www.visitmesa.com/events/paint-and-sip/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:KaraÅke
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261229T185929Z
-UID:3535bccd8c91b44deaef240f@arizona-regional
+SUMMARY:Karaōke
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261230T183012Z
+UID:941629432a99f8b5e3a36c23@arizona-regional
 DESCRIPTION:414 Pizza Mesa 706 W Southern Ave #106 Mesa\, AZ 85210\n\nSour
  ce: https://www.visitmesa.com/events/karaoke/
 LOCATION:414 Pizza Mesa 706 W Southern Ave #106 Mesa\, AZ 85210
@@ -120,10 +107,10 @@ URL:https://www.visitmesa.com/events/karaoke/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Afternoon High Tea
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261229T185929Z
-UID:e7fd7e143b032bc20d508d59@arizona-regional
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261230T183012Z
+UID:7ddb996c8be3232be52b3e98@arizona-regional
 DESCRIPTION:Elysian Fields Artisan Bakery & Dainties 6727 E McDowell Rd #1
  04\, Mesa\, AZ 85215\n\nSource: https://www.visitmesa.com/events/enjoy-aft
  ernoon-high-tea/
@@ -131,15 +118,14 @@ LOCATION:6727 E McDowell Rd #104\, Mesa\, AZ 85215
 URL:https://www.visitmesa.com/events/enjoy-afternoon-high-tea/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Las Noches de las Luminarias
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261229T185929Z
-UID:6d6c5804324f9f386bc61db9@arizona-regional
-DESCRIPTION:Desert Botanical Garden 1201 N. Galvin Parkway Phoenix\, AZ 85
- 008\n\nSource: https://www.visitmesa.com/events/las-noches-de-las-luminari
- as-6/
+SUMMARY:Seedlings Program
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261230T183012Z
+UID:43f7bd40085c47c55f237ffa@arizona-regional
+DESCRIPTION:1201 N. Galvin Parkway Phoenix\, AZ 85008 \, Arizona\n\nSource
+ : https://www.visitmesa.com/events/seedlings-program/
 LOCATION:1201 N. Galvin Parkway Phoenix\, AZ 85008
-URL:https://www.visitmesa.com/events/las-noches-de-las-luminarias-6/
+URL:https://www.visitmesa.com/events/seedlings-program/
 END:VEVENT
 END:VCALENDAR
