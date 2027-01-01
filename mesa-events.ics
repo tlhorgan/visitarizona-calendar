@@ -4,10 +4,10 @@ PRODID:-//Arizona Regional Events//EN
 X-WR-CALNAME:Visit Mesa
 BEGIN:VEVENT
 SUMMARY:Community Open Studio (every Wed & Sat)
-DTSTART;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261231T185012Z
-UID:484951bfc26d4b5f92fa020a@arizona-regional
+DTSTAMP:20270101T185424Z
+UID:6c2e5c65ed0c78cb881e7b71@arizona-regional
 DESCRIPTION:Sol CIty Clay Mesa 943 S Gilbert Rd\, Suite 102 Mesa\, Arizona
   85204\n\nSource: https://www.visitmesa.com/events/community-open-studio-e
  very-wed-sat/
@@ -16,10 +16,10 @@ URL:https://www.visitmesa.com/events/community-open-studio-every-wed-sat/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thieves Market
-DTSTART;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270404
-DTSTAMP:20261231T185012Z
-UID:e854d873046760eded6d9382@arizona-regional
+DTSTAMP:20270101T185424Z
+UID:2dd05ed3ce0aebc6170bba23@arizona-regional
 DESCRIPTION:EVIT Main St. Campus 1601 W Main ST Mesa\, Arizona 85201\n\nSo
  urce: https://www.visitmesa.com/events/thieves-market/
 LOCATION:1601 W Main ST Mesa\, Arizona 85201
@@ -27,10 +27,10 @@ URL:https://www.visitmesa.com/events/thieves-market/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Celebration
-DTSTART;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20271108
-DTSTAMP:20261231T185012Z
-UID:7986349aa15e3717b02e29f6@arizona-regional
+DTSTAMP:20270101T185424Z
+UID:14afd4f29e057163963e2932@arizona-regional
 DESCRIPTION:Mesa Arts Center - Ikeda Theater 1 West Main Street Mesa\, Ari
  zona 85201\n\nSource: https://www.visitmesa.com/events/celebration/
 LOCATION:1 West Main Street Mesa\, Arizona 85201
@@ -38,10 +38,10 @@ URL:https://www.visitmesa.com/events/celebration/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ZooLights: Timeless tradition. Endless wonder. Presented by SRP
-DTSTART;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261231T185012Z
-UID:097b45b0861d9a7ab619f62b@arizona-regional
+DTSTAMP:20270101T185424Z
+UID:c86ecd0acc21bda1f07ba90f@arizona-regional
 DESCRIPTION:Phoenix Zoo 455 North Galvin Parkway Phoenix\, AZ 85008\n\nSou
  rce: https://www.visitmesa.com/events/zoolights-timeless-tradition-endless
  -wonder-presented-by-srp/
@@ -51,10 +51,10 @@ URL:https://www.visitmesa.com/events/zoolights-timeless-tradition-endless-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Winter Wonderland Ice Rink
-DTSTART;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261231T185012Z
-UID:7e6626da9f6330e61f6b8e7c@arizona-regional
+DTSTAMP:20270101T185424Z
+UID:8f7ea55e79a413c3303fe3bc@arizona-regional
 DESCRIPTION:Mesa City Center 56 E Main St Mesa\, AZ 85201\n\nSource: https
  ://www.visitmesa.com/events/winter-wonderland-ice-rink/
 LOCATION:56 E Main St Mesa\, AZ 85201
@@ -62,10 +62,10 @@ URL:https://www.visitmesa.com/events/winter-wonderland-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tiny Town Holiday Village
-DTSTART;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261231T185012Z
-UID:9af3953a14a2daa4e08e9a5f@arizona-regional
+DTSTAMP:20270101T185424Z
+UID:f65ddf4bc692716af8364059@arizona-regional
 DESCRIPTION:Tiny Town Holiday Village 16025 S 222nd St mesa\, Arizona 8521
  2\n\nSource: https://www.visitmesa.com/events/tiny-town-holiday-village/
 LOCATION:16025 S 222nd St mesa\, Arizona 85212
@@ -73,10 +73,10 @@ URL:https://www.visitmesa.com/events/tiny-town-holiday-village/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Westie Movement Lab: Tuesday West Coast Swing Social Dance
-DTSTART;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270526
-DTSTAMP:20261231T185012Z
-UID:1b06813d932713047efeca8d@arizona-regional
+DTSTAMP:20270101T185424Z
+UID:981d9768e494cf6175d64a02@arizona-regional
 DESCRIPTION:Jolie's Secret at Stage 12 West 12 W Main St Mesa\, Arizona 85
  201\n\nSource: https://www.visitmesa.com/events/westie-movement-lab-tuesda
  y-west-coast-swing-social-dance/
@@ -86,10 +86,10 @@ URL:https://www.visitmesa.com/events/westie-movement-lab-tuesday-west-coas
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CLUE
-DTSTART;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261231T185012Z
-UID:e7f386a9917f4944d89b3a10@arizona-regional
+DTSTAMP:20270101T185424Z
+UID:cae15abf7f1317f4bc831c0c@arizona-regional
 DESCRIPTION:Hale Centre Theatre 50 W Page Ave Gilbert\, AZ 85233\n\nSource
  : https://www.visitmesa.com/events/clue/
 LOCATION:50 W Page Ave Gilbert\, AZ 85233
@@ -97,10 +97,10 @@ URL:https://www.visitmesa.com/events/clue/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KaraÅke
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261231T185012Z
-UID:fbd7609de85bc37f5806c3db@arizona-regional
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T185424Z
+UID:fa4761ea313b1c467dbe4760@arizona-regional
 DESCRIPTION:414 Pizza Mesa 706 W Southern Ave #106 Mesa\, AZ 85210\n\nSour
  ce: https://www.visitmesa.com/events/karaoke/
 LOCATION:414 Pizza Mesa 706 W Southern Ave #106 Mesa\, AZ 85210
@@ -108,36 +108,14 @@ URL:https://www.visitmesa.com/events/karaoke/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Afternoon High Tea
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261231T185012Z
-UID:3c532d71899c2436692ffda2@arizona-regional
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T185424Z
+UID:1690d44e65fb0a8b6734aa8e@arizona-regional
 DESCRIPTION:Elysian Fields Artisan Bakery & Dainties 6727 E McDowell Rd #1
  04\, Mesa\, AZ 85215\n\nSource: https://www.visitmesa.com/events/enjoy-aft
  ernoon-high-tea/
 LOCATION:6727 E McDowell Rd #104\, Mesa\, AZ 85215
 URL:https://www.visitmesa.com/events/enjoy-afternoon-high-tea/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Noon Yearâs Eve Celebration
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261231T185012Z
-UID:b20cc2ceca4b8f2a02e28a97@arizona-regional
-DESCRIPTION:Source: https://www.visitmesa.com/events/noon-years-eve-celebr
- ation/
-URL:https://www.visitmesa.com/events/noon-years-eve-celebration/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hot Baked Kolache Thursdays
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261231T185012Z
-UID:c0a971ded33feb5115398839@arizona-regional
-DESCRIPTION:The Kitchen's Market 2655 West Guadalupe Road Ste. 13 Mesa\, A
- Z 85202\n\nSource: https://www.visitmesa.com/events/hot-baked-kolache-thur
- sdays/
-LOCATION:2655 West Guadalupe Road Ste. 13 Mesa\, AZ 85202
-URL:https://www.visitmesa.com/events/hot-baked-kolache-thursdays/
 END:VEVENT
 END:VCALENDAR
